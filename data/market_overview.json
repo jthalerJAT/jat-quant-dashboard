@@ -1,228 +1,234 @@
 {
-  "digest_type": "midday",
-  "digest_dt": "2026-11-30T12:00:00-05:00",
-  "saved_at": "2026-11-30T17:23:07.121098+00:00",
+  "digest_type": "eod",
+  "digest_dt": "2026-11-30T18:00:00-05:00",
+  "saved_at": "2026-11-30T23:14:21.314109+00:00",
   "bullets": [
     {
-      "title": "MS CIO Wilson calls market lows in, adds cyclicals/semis to Buy List",
-      "body": "Morgan Stanley CIO Mike Wilson argues the S&P correction from June is complete \u2014 retested lows on lower volume/less downside momentum \u2014 with sentiment at \u22121.6, VIX at 36, and hedge fund net exposure at 39%. Equities are pricing negative 2027 EPS growth vs. MS's +14% forecast, with the S&P multiple ~3 turns below fair value. Wilson adds AVGO, TSM, ASML, STX, LRCX, GOOGL, LOW, BE, HUT, and GEV to the Fresh Money Buy List, calling the semiconductor correction 'largely complete.'",
+      "title": "S&P 500 November recap: AI selloff dominated; late rebound narrowly led by Mag 7",
+      "body": "The S&P 500 rose 3.1% in November but masked severe intra-month damage \u2014 a 7-day losing streak (longest since Feb 2020), SOX -11.7%, NVDA -25.5%, MU -22%. NVDA CEO Jensen Huang was forced to resign Nov 11 over personal scandal, then reinstated 11 days later; Democratic midterm sweep triggered data center buildout fears. Month ended with a tech-led rebound: Nasdaq +1.45% on Nov 30, but over 60% of SPX names closed lower on the day, equal-weight underperforming cap-weight by ~95bp \u2014 signaling narrow, low-conviction breadth.",
       "tickers": [
-        "AVGO",
+        "NVDA",
+        "MU",
+        "MSFT",
         "GOOGL",
-        "STX",
-        "TSM",
-        "BE",
-        "HUT",
-        "GEV"
-      ],
-      "source_item_ids": [
-        "gmail:1a22ce74e88d5b40",
-        "gmail:1a22ce10eb3db8b9"
-      ]
-    },
-    {
-      "title": "Year-end rebound setup: hedge fund re-exposure, systematic flows flipping bullish",
-      "body": "Last week's 5.6% S&P rebound (best since April 2025) recovered 60% of the prior decline. Global systematic exposure collapsed to ~$130B from ~$300B with estimated flows flipping from $39B selling to ~$10B buying. Three consecutive down months (Sep\u2013Nov) historically precede a 3.9% average December gain; hedge fund net exposure is down 30% from its 12-month high, comparable to late 2018 and March 2020. However, 22V cautions that an S&P rally to 7,700 would undo most Fed tightening since October, limiting upside.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a22cbc053e35e19",
-        "gmail:1a22cc9768cfc3da"
-      ]
-    },
-    {
-      "title": "Goldman: AI CapEx slowdown + flipped rate-equity correlation restores duration value",
-      "body": "Goldman's macro overlay flags that markets are adjusting to moderating AI investment expectations and tighter financial conditions. The one-month correlation between US 10-year rates and the S&P 500 has shifted sharply positive after being deeply negative, restoring duration diversification value. Global equity issuance is up 65% to $1.2tn in 2026 with AI-related offerings representing over half of volumes; lower AI CapEx could reduce issuance pressure and support lower real rates as inflation moves toward 2%.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a22d53b40ef2f60"
-      ]
-    },
-    {
-      "title": "NVDA facing existential export control storm: SE Asia shipment halt, congressional testimony, board overhaul",
-      "body": "NVIDIA halted AI server shipments to Malaysia, Singapore, Thailand, and Indonesia following new Commerce Dept. export control rules, and CEO Jensen Huang is set for congressional testimony (closed-door Tuesday, public hearing Thursday) over alleged China chip smuggling. NVIDIA is creating three new senior compliance roles \u2014 Chief Compliance Officer, Chief Security Officer, and VP of Global Intelligence \u2014 and requires the Fleet Intelligence tracking tool for non-US Neocloud providers covering 100,000+ datacenter GPUs. Separately, NVIDIA is weighing expanding or replacing its board in response to criticism over Huang's handling.",
-      "tickers": [
-        "NVDA"
-      ],
-      "source_item_ids": [
-        "gmail:1a22cc596a67402c",
-        "gmail:1a22d482fbf8f04b"
-      ]
-    },
-    {
-      "title": "Semis earnings week: NDX +7% rebound real but SOX drawdown debate ongoing",
-      "body": "The NDX posted its third-best week in 5 years (+7%), driven by oversold technicals, trough valuations, and clean positioning \u2014 partly aided by government support signals in South Korea and Taiwan. SNDK surged +40% since last Wednesday; the debate now centers on whether the 40%+ SOX drawdown has pre-traded enough EPS downside for 2028+. Revision breadth is stabilizing at 35\u201340% and sentiment has reversed with quality names potentially making new highs in 2027. Key earnings this week: CRM (2027 guidance), OKTA, SNOW, MRVL, MDB.",
-      "tickers": [
-        "NVDA",
-        "SNDK",
-        "STX",
-        "WDC",
-        "MU",
-        "SNOW",
-        "CRM",
-        "MRVL",
-        "MDB"
-      ],
-      "source_item_ids": [
-        "gmail:1a22cce8e3656f2a",
-        "gmail:1a22cd7f718f324e"
-      ]
-    },
-    {
-      "title": "Memory: KeyBanc bullish (75% of MU 2027 supply sold out) vs. BNP warning of looming oversupply",
-      "body": "KeyBanc maintains MU Overweight with $1,750 PT: DRAM pricing +13% Q/Q, NAND flat M/M, and 75% of 2027 supply already under SCAs with tight conditions expected into 2028. In contrast, BNP Paribas downgraded Micron warning of looming oversupply \u2014 DRAM spot prices fell 2.4\u20139.5% week-over-week and NAND spot prices fell over 20% this week, with Chinese producers CXMT/YMTC combined at ~250K wafers/month. HBM remains scarce (SK Hynix sees yield issues on 12-high stacks through 2030) but conventional DRAM is being squeezed by >3x HBM trade ratio.",
-      "tickers": [
-        "MU",
-        "SNDK"
-      ],
-      "source_item_ids": [
-        "gmail:1a22d0e45094edc1",
-        "gmail:1a22d27c1af082b8"
-      ]
-    },
-    {
-      "title": "Post-quantum encryption rumor roils cybersecurity: Anthropic preparing announcement",
-      "body": "Weekend rumors \u2014 amplified by Elon Musk \u2014 that leading AI labs may have cracked RSA encryption triggered StreetAccount cybersecurity watchlist alerts for CRWD, NET, FFIV, and others. Quantum computing stocks (LAES, ARQQ, IQMX, QNC) rallied sharply on the headlines. Anthropic is separately preparing an announcement related to post-quantum encryption security per Reuters.",
-      "tickers": [
-        "NET"
-      ],
-      "source_item_ids": [
-        "gmail:1a22d199d8185de9",
-        "gmail:1a22d45f5126d143"
-      ]
-    },
-    {
-      "title": "Black Friday data confirms resilient consumer: online +11\u201313% YoY, electronics +7.9%",
-      "body": "Mastercard SpendingPulse showed Black Friday retail sales +5.8% YoY, while Adobe Analytics reported online spending +11% YoY to $13.1B with Cyber Monday projected to exceed $15B. Electronics and software spending rose +7.9% YoY; in-store traffic declined 2.2\u20132.9% despite sales growth as basket sizes expanded. Notably, websites with AI agents saw +11% YoY sales growth vs +4.8% for non-AI sites. GenAI traffic is forecast +130% YoY for November\u2013December 2026.",
-      "tickers": [
-        "ADBE",
-        "AAPL"
-      ],
-      "source_item_ids": [
-        "gmail:1a22d2de0adc6ad9",
-        "gmail:1a22cdb53841827c"
-      ]
-    },
-    {
-      "title": "Shopify Black Friday +21% YoY but stock -4.7%; market reads results as already in the price",
-      "body": "Shopify merchants generated $7.6B in Black Friday sales (+21% YoY, +23% constant currency), yet SHOP fell 4.7% in premarket \u2014 illustrating that strong operational prints don't necessarily translate to stock gains when elevated expectations are embedded.",
-      "tickers": [
-        "SHOP"
-      ],
-      "source_item_ids": [
-        "gmail:1a22cdb1e4ae44fe",
-        "gmail:1a22d17a71d0a1da"
-      ]
-    },
-    {
-      "title": "US inflation trajectory: JPM sees PCE at 3.6% by Dec 2026; BofA expects rate hikes in Dec/Jan/Mar",
-      "body": "JPMorgan forecasts US headline CPI at 3.6% YoY and PCE at 3.6% YoY for December 2026, with 3-month annualized headline CPI decelerating sharply to 2.0% by year-end. BofA's macro team expects the Fed to hike in December, January, and March 2027 \u2014 noting the Fed put exists but the strike has moved lower given sticky inflation. Morgan Stanley's Wilson sees financial conditions near 2022 tightness giving the Fed room to moderate its hawkish tone into 2027.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a22cc942ccb08e1",
-        "gmail:1a22cbc053e35e19"
-      ]
-    },
-    {
-      "title": "Regional PMIs signal steady ISM but forward orders/capex plans point to manufacturing headwinds",
-      "body": "PSC Macro expects November national manufacturing ISM to hold roughly flat near 55.0%, bucking consensus for a 0.5 ppt decline, but notes regional Fed forward-looking components (new orders, capex plans) are flashing caution. The Dallas Fed headline index fell 6.6 ppt to 6.8 on an unadjusted basis; 16% of Dallas Fed respondents were involved in building, equipping, or operating data centers, underscoring AI infrastructure as a key manufacturing demand driver.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a22d4c45e4d4d40"
-      ]
-    },
-    {
-      "title": "Cross-asset signals not confirming equity rally: dollar at cycle highs, curve flattening, vol discount",
-      "body": "OPCO macro notes the dollar is making new cycle highs, 2-year yields rising faster than 10-year (curve flattening), and SPX implied volatility at a 13% discount to 30-day realized vol \u2014 signaling potential complacency. 22V adds that one-month SPX realized vol is at 28% vs. 24% implied, creating a negative volatility risk premium, while dealer short gamma and depleted liquidity are amplifying equity volatility.",
-      "tickers": [
-        "SPY"
-      ],
-      "source_item_ids": [
-        "gmail:1a22cd3c53aa27ab",
-        "gmail:1a22cc9768cfc3da"
-      ]
-    },
-    {
-      "title": "TSMC 2027 capex guidance ($85\u201390B) is key AI demand proxy for 2028\u201329; investors turning bearish",
-      "body": "Global semis investors are increasingly focused on 2028\u201329 AI spending outlooks rather than 2027 and expecting a potential mid-cycle correction. Credit markets may have only a $1.5tn limit by 2028, insufficient for all AI capex needs; Nvidia is halting Southeast Asia shipments and banks are pulling funding from neoclouds. TSMC's expected 2027 capex target of $85\u201390B is viewed as the key leading indicator for 2028\u201329 demand. A significant bearish shift in investor surveys was noted vs. 3 months ago.",
-      "tickers": [
-        "TSEM",
-        "NVDA"
-      ],
-      "source_item_ids": [
-        "gmail:1a22cdd6e225c242",
-        "gmail:1a22d47576960be5"
-      ]
-    },
-    {
-      "title": "Polymarket GPU compute futures go live: B300 at $11.17/hr, curve downward-sloping into 2028",
-      "body": "Polymarket launched compute futures for H100/H200/B200/B300 GPUs with $1.66M open interest and $17M volume in the first week; front-end contracts (Dec 26/Jan 27) hold 63% of OI. Current implied rental prices: B300 $11.17/GPU-hr, B200 $9.29, H200 $6.63, H100 $3.08 \u2014 with the curve sloping downward into December 2028. The launch puts regulatory pressure on the CFTC to approve US-based compute futures (CME, ICE, Kalshi) by January 7.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a22d4942aabd896"
-      ]
-    },
-    {
-      "title": "NVDA export controls escalation: US-China AI competition raising rare earth retaliation risk",
-      "body": "The new Congress intends to scale back Trump's tariff authority while pressing for a more aggressive China/Russia stance; the Nvidia episode is cited as heightening US-China AI competition tensions. Rising tech tensions increase the risk of Beijing retaliating through rare earth restrictions, which could rattle US semiconductor supply chains. The MATCH Act tied to the Defense Spending Authorization bill could also reduce ASML 2028 revenue by up to 10% via tighter China DUV tool restrictions.",
-      "tickers": [
-        "NVDA",
-        "INTC",
-        "AMD"
-      ],
-      "source_item_ids": [
-        "gmail:1a22d2684ac25f72",
-        "gmail:1a22cb403a7d1141"
-      ]
-    },
-    {
-      "title": "MCHP spins out data center unit (PMC Solutions) for IPO; raises Dec quarter guidance",
-      "body": "Microchip Technology is separating its Data Center Solutions business into PMC Solutions with standalone operations starting April 1, 2027, and an IPO expected in 12\u201318 months while retaining 80%+ ownership. DCS is tracking $500M CY26 revenue (+74% YoY from $288M in CY25); PMC now has 27 Gen 6 PCIe switch/retimer design wins (up from 24). December quarter guidance was raised to flat QoQ vs. prior \u22121%, with March 2027 expected to show above-seasonal growth.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a22d367c6619c49",
-        "gmail:1a22cf66e17ee791"
-      ]
-    },
-    {
-      "title": "Hardline retail traffic deteriorating into 4Q; Home Depot/Lowe's seeing sharp sequential slowdowns",
-      "body": "KeyBanc geolocation data shows the Hardlines Traffic Index declined 2.7% for the week ending Nov 22. Home Depot 4QTD traffic slowed 430 bps to \u22124.5% vs. \u22120.2% in 3Q; Lowe's slowed 440 bps to \u22125.3%; Walmart turned negative at \u22120.9%. Best Buy is the standout exception with 4QTD traffic at +4.9%, up 300 bps from 3Q, likely aided by GTA VI and Zelda hardware pull-through.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a22d0e8a665d602",
-        "gmail:1a22ca8aa4711953"
-      ]
-    },
-    {
-      "title": "Apple paying hundreds of millions to publishers for Siri AI content deals; USA TODAY signs up",
-      "body": "Apple is forming multi-year content deals with publishers paying hundreds of millions when content is used within the new, more capable Siri AI. USA TODAY announced a partnership making original reporting available within Siri AI. The deals signal Apple's intent to build a defensible AI content moat ahead of Siri AI's broader rollout.",
-      "tickers": [
-        "AAPL"
-      ],
-      "source_item_ids": [
-        "gmail:1a22ce60f20a5de4"
-      ]
-    },
-    {
-      "title": "Major M&A wave: CRWD/ZS $43.9B, Tesla-SpaceX $3.5T merger talks, Sanofi/Insmed $41B",
-      "body": "The week of Nov 23\u201329 saw an extraordinary volume of deal activity: CrowdStrike agreed to acquire Zscaler for $43.9B in stock; Tesla and SpaceX appointed 5 directors for $3.5T all-stock merger negotiations with a possible year-end agreement; Sanofi agreed to acquire Insmed for $41B ($175/share); Amazon neared a $7.5B deal for Decart; and Verizon entered talks to buy Fidium for ~$6B (adding 2.6M+ passings in New England). Capital markets mid-cycle activity is being driven by AI capex estimated at ~$1.4tn in 2027.",
-      "tickers": [
+        "META",
+        "AAPL",
         "AMZN",
-        "VZ"
+        "TSLA"
       ],
       "source_item_ids": [
-        "gmail:1a22cf8acbb4cd39",
-        "gmail:1a22cc380a2a9eed"
+        "gmail:1a22e61652d94485",
+        "gmail:1a22e7c4ac0ecea8"
       ]
     },
     {
-      "title": "GOOGL AI momentum building: Neon/Krypton models, Cloud acceleration, SpaceX compute deal interest",
-      "body": "Multiple sources flag improving GOOGL AI sentiment: staff are teasing a 'Krypton' model larger than Gemini 4, Neon enthusiasm is building, and GOOGL is reportedly interested in renting compute from SpaceX. GOOGL Cloud growth is accelerating; the stock trades at 11.1x NTM EV/EBITDA vs. a 12.2x historical average. MS added GOOGL to its Fresh Money Buy List.",
+      "title": "Fed hawkish pivot: market pricing 79bp of hikes through Sep-27; yields grinding higher",
+      "body": "Fed entered quiet period after financial conditions tightened ~95bp since early September; 2Y yields rose 5.2bp to 4.76% and 10Y rose to 4.95% on Nov 30. Market is now pricing 79bp of hikes through Sep-27, up 13bp week-over-week. Fed Governor Waller pushed for a 50bp December hike unless the Fed signals January tightening; core CPI has risen 0.3% m/m for three straight months and PCE sits at 3.8% vs. 2% target.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a22e519d11ace15",
+        "gmail:1a22e50a507358c6"
+      ]
+    },
+    {
+      "title": "Chicago PMI 57.4 beats; ISM manufacturing expected to tick down to 55.0 Tuesday",
+      "body": "MNI Chicago PMI printed 57.4 vs. 55.0 consensus, accelerating curve flattening. Morgan Stanley forecasts November ISM at 54.9 (from 55.5 in October), consistent with resilient but moderating manufacturing. JPM expects ISM to edge down to 55.0 and S&P manufacturing PMI to hold at 54.5; October JOLTS expected to show job openings rising 77k to 7.6mn.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a22e94d43b5587e",
+        "gmail:1a22d73aa41e6900"
+      ]
+    },
+    {
+      "title": "10Y Treasuries capped at 4.81% resistance; range 4.73\u20134.81% near-term",
+      "body": "JPMorgan sees the 10-year note rejecting Q4 resistance at 4.81% and continuing choppy range action, with the 50-day MA at 5.065% and support at 5.15\u20135.185% into early 2027. Front-end yields led the move on Nov 30 (+3bp), flattening the curve by 5bp.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a22e94d43b5587e"
+      ]
+    },
+    {
+      "title": "NVDA congressional testimony this week is the week's key AI catalyst",
+      "body": "Nvidia CEO Jensen Huang faces House Foreign Affairs Committee in closed session Tuesday (Dec 1\u20132) and Senate Banking public hearing Thursday (Dec 3) on export control compliance and alleged China intelligence ties. NVDA has rolled out expanded export control compliance programs. House Intelligence Committee was excluded from the hearing. The stock bounced today but sustainability into Asia sessions is uncertain; a confirmed short-term technical bottom requires a break above $169.90\u2013$173.73.",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_item_ids": [
+        "gmail:1a22e7c4ac0ecea8",
+        "gmail:1a22e8d3b269d3d2"
+      ]
+    },
+    {
+      "title": "Cybersecurity complex surged 8\u201311% on RSA/ML-KEM encryption disruption narrative",
+      "body": "Anthropic announced discovery of a method to break the ML-KEM post-quantum encryption standard (requires quantum compute to exploit); separately, weekend rumors circulated about AI labs cracking RSA-2048. The narrative drove PANW +11%, CRWD +8%, NET +10% \u2014 cybersecurity led all sub-sectors on the day. Enterprise software (HUBS, ADBE, NOW, CRM) lagged on the inverse thesis that 'software will become obsolete.'",
+      "tickers": [
+        "NET",
+        "CRM",
+        "HUBS",
+        "ADBE",
+        "NOW"
+      ],
+      "source_item_ids": [
+        "gmail:1a22e7c4ac0ecea8",
+        "gmail:1a22ddb63431a0ac"
+      ]
+    },
+    {
+      "title": "GOOGL +7.1% led Mag 7 rebound on Gemini 4 Neon positioning reset",
+      "body": "GOOGL's 7.1% gain was the largest single-stock driver of the Nov 30 rally, attributed to light positioning reset after the November selloff and reports of Gemini 4 Neon model market share gains. Comm Services index gained +4.0% on the day, far outpacing the broader S&P +0.6%. Crux AI (Google/Blackstone JV) separately is seeking to increase chip-purchase financing from $22B to $29B.",
       "tickers": [
         "GOOGL"
       ],
       "source_item_ids": [
-        "gmail:1a22cd7f718f324e",
-        "gmail:1a22cbc053e35e19"
+        "gmail:1a22e7c4ac0ecea8",
+        "gmail:1a22dfc52aebb49f"
+      ]
+    },
+    {
+      "title": "S&P 500 technical rebound from key support; semis set up for early-2027 recovery",
+      "body": "JPMorgan technicals flag bullish momentum divergence as the S&P 500 tested support near 7,000 and the Philadelphia Semi Index shows deep oversold conditions with targets at 10,445\u201310,895. NVDA has initial support at 140\u2013150 (brief overshoot); above 169.90\u2013173.73 confirms bottom. AMD triggered a momentum divergence buy signal (resistance 455\u2013500); MU has tentative bottom at 518\u2013592 (resistance 762\u2013800s). MSFT near 465\u2013486 support with a cluster of divergence buy signals targeting 508\u2013528 by year-end.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "MU",
+        "MSFT",
+        "GOOGL",
+        "TSM"
+      ],
+      "source_item_ids": [
+        "gmail:1a22dbe262a33c28"
+      ]
+    },
+    {
+      "title": "AI benefits shifting to users, not developers; broadening-out thesis complicated by Fed lock-in",
+      "body": "One sell-side macro framework argues that AI productivity gains are increasingly accruing to end users rather than platform/chip developers, and that equity returns are broadening beyond mega-cap tech. However, the Fed's posture of locking in current financial conditions limits the near-term monetization of that fundamental inflection outside top-tier tech. Consumer Staples outperformance is flagged as an AI hedge, not a recession signal.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a22e89307c52a28"
+      ]
+    },
+    {
+      "title": "Hedge funds returned to net buying US equities; insider buying at highest since May 2025",
+      "body": "Hedge funds resumed net buying of US equities for the first time in four weeks, coinciding with the Nov 30 bounce. Insider buying is at its highest level since May 2025, potentially a contrarian signal supporting the technical rebound narrative.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a22e50a507358c6",
+        "gmail:1a22e10ed531b1a3"
+      ]
+    },
+    {
+      "title": "Tesla-SpaceX all-stock merger reportedly planned before year-end",
+      "body": "Reports circulating that Tesla and SpaceX are planning an all-stock merger with a potential announcement before year-end. No confirmation from either company. This is a significant cross-asset event risk for TSLA holders given SpaceX's private valuation and the structure of any exchange ratio.",
+      "tickers": [
+        "TSLA"
+      ],
+      "source_item_ids": [
+        "gmail:1a22e50a507358c6"
+      ]
+    },
+    {
+      "title": "Anthropic IPO popped 40% to $111.50 from $83 then settled; OpenAI at $1.386T implied cap",
+      "body": "Anthropic's debut \u2014 $81B IPO plus $26B private placement \u2014 set a record; shares opened at $111.50 (+40%) then retreated. The IPO triggered capital reallocation out of megacap AI incumbents intraday. OpenAI's implied market cap is now $1.386T (up 5.3% in 24 hours) after raising $15B at $1.25T on Nov 12. Analysts warn the strong Anthropic demand is not a broad green light for debt-heavy neoclouds.",
+      "tickers": [
+        "MSFT"
+      ],
+      "source_item_ids": [
+        "gmail:1a22db29abc19e91"
+      ]
+    },
+    {
+      "title": "GPU rental market showing glut signs; AI component shortages persist through 1H27 in upstream",
+      "body": "Two divergent signals are emerging in AI infrastructure: GPU server and rental markets are showing softness with signs of inventory glut (noted by multiple sell-side desks), while upstream AI components \u2014 GPU motherboards, CPU power circuits, optical modules \u2014 remain in shortage expected through 1H27. MLCC contract prices are also rising in 1Q27. The bifurcation suggests excess capacity in deployed compute but constrained supply in next-gen buildout materials.",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_item_ids": [
+        "gmail:1a22e555b4c3fd39",
+        "gmail:1a22eabcfb5a332d"
+      ]
+    },
+    {
+      "title": "Memory supply-demand tightening into 2027: DRAM -3.8%, NAND -3.3% supply-demand gap",
+      "body": "Citi's semiconductor team forecasts 2027E DRAM supply-demand ratio at -3.8% and NAND at -3.3%, indicating increasingly tight conditions. AI-related shortages are spreading from GPUs into adjacent components. Ibiden is investing $12.5B in four new IC package substrate factories with operations expected 2030+, underscoring the long-dated nature of capacity additions.",
+      "tickers": [
+        "MU"
+      ],
+      "source_item_ids": [
+        "gmail:1a22eabcfb5a332d"
+      ]
+    },
+    {
+      "title": "US-China tech tensions escalate: State Dept business advisory, 20% tariff threat, NVDA scrutiny",
+      "body": "The US State Department issued a China Business Advisory warning of heightened legal, regulatory, and operational risks for American businesses. Beijing has expanded authority to penalize companies complying with US law and is using rare earth supply chain dominance as leverage. Trump administration is planning a 20% tariff on China, potentially doubling if trade talks fail. NVDA CEO's congressional appearance this week partly concerns alleged unauthorized chip access by China, complicating the administration's posture ahead of the Miami G20.",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_item_ids": [
+        "gmail:1a22e8d3b269d3d2"
+      ]
+    },
+    {
+      "title": "Black Friday consumer data solid: online +11\u201313.4% YoY; electronics led, athletic soft",
+      "body": "Adobe Analytics reported Black Friday online spending +11% to $13.1B. Broader retail sales ex-autos/gas rose +5.8% YoY with online +13.4% and in-store +3.8%. Electronics and fashion apparel were standout categories; athletic footwear was notably softer. Store traffic declined despite in-store sales growth, suggesting higher ticket and/or better conversion. SHOP fell on third-party data showing Black Friday sales below expectations despite Shopify merchants achieving C$7.6B in sales.",
+      "tickers": [
+        "AMZN",
+        "SHOP"
+      ],
+      "source_item_ids": [
+        "gmail:1a22e50cf78ee18b",
+        "gmail:1a22e50a507358c6"
+      ]
+    },
+    {
+      "title": "FOMC decision Dec 9 is the month's key macro event; December catalyst calendar dense",
+      "body": "Goldman Sachs TMT catalyst watch flags 35+ December events: AMZN ReInvent (ongoing), NVDA GTC Washington (through Dec 3), Senate AI export controls hearing Dec 3, CRM earnings Dec 2, AVGO earnings Dec 9, and FOMC rate decision Dec 9. The Fed quiet period is now in effect; next policy signal comes at the Dec 9 decision.",
+      "tickers": [
+        "NVDA",
+        "AMZN",
+        "AVGO",
+        "CRM"
+      ],
+      "source_item_ids": [
+        "gmail:1a22df13a4a62756"
+      ]
+    },
+    {
+      "title": "November utilities underperformed; data center regulation and AI safety concerns cited as drivers",
+      "body": "The S&P 500 Utilities Index fell 0.1% in November vs. S&P 500 +3.1%, with natural gas utilities the worst sub-group on data center regulation uncertainty. Solar fell ~18% and hydrogen ~15.5% at mid-month lows before recovering. BE surged 18% on Nov 30 after SpaceX filed an air permit for ~4.3 GW of BE fuel cells at its Starbase, TX datacenter (initial phase ~$24B investment), which RBC says validates BE as a large-scale behind-the-meter power provider.",
+      "tickers": [
+        "BE",
+        "TLN",
+        "VST",
+        "OKLO",
+        "SMR",
+        "GEV"
+      ],
+      "source_item_ids": [
+        "gmail:1a22e67aab68c12f",
+        "gmail:1a22e8ed22be9b76"
+      ]
+    },
+    {
+      "title": "AI recursive self-improvement thesis: chip designers most at risk of displacement",
+      "body": "One bearish framework argues that AI applied first where returns are highest \u2014 chip design \u2014 puts Broadcom, AMD, Qualcomm, Arm, and Synopsys at meaningful displacement risk from AI-driven agentic design tools. The author (citing Aschenbrenner's fund losing 67% in July despite being up 88.5% YTD) distinguishes between trade and thesis: near-term chip sales may exceed consensus even as the medium-term moat erodes. Only 20 of 100 AI portfolio names trade above their 200-day MA despite a 4.0/5 earnings progression score.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "ARM",
+        "AVGO",
+        "TSM",
+        "MU"
+      ],
+      "source_item_ids": [
+        "gmail:1a22e7a84dada078"
+      ]
+    },
+    {
+      "title": "OPEC+ quota deadlock and Middle East tension support oil; WTI +0.8% to $82.40",
+      "body": "OPEC+ failed to agree on 2027 output quotas; Iraq proposed 5.7M bpd and threatened to leave OPEC+ over the deadlock. The US conducted limited airstrikes on southern Iran and Houthis struck a Saudi gas facility at Khamis Mushait, though Houthis also submitted a peace proposal via Oman mediators. WTI settled +0.8% at $82.40 and Brent +0.2% at $95.66; S&P Energy Index +0.94%, outperforming the broader market.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a22e56bfe9d6f19"
       ]
     }
   ]
