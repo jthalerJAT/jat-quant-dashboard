@@ -1,208 +1,210 @@
 {
-  "digest_type": "premarket",
-  "digest_dt": "2026-12-01T08:30:00-05:00",
-  "saved_at": "2026-12-01T13:46:42.415389+00:00",
+  "digest_type": "midday",
+  "digest_dt": "2026-12-01T12:00:00-05:00",
+  "saved_at": "2026-12-01T17:15:42.415915+00:00",
   "bullets": [
     {
-      "title": "NVDA +4% premarket on Trump stake report; Jensen testifies to Congress today",
-      "body": "Semafor reported Trump is considering a US government equity stake in NVIDIA, though no direct talks with the company have occurred yet. The news drove NVDA up ~4% premarket alongside a slate of product/partnership announcements at GTC (Vera Rubin NVL72 space platform, Cerebras multi-year inference collab, 200k+ chip supply to Israel). Jensen Huang testifies before the House today and Senate Banking on Dec 3 on chip export controls; NVDA says it will not lobby against export restrictions.",
+      "title": "November AI selloff context: semis -11.9%, NDX -4.7%, HF exposure cut 30%+ from highs",
+      "body": "JPM's November recap shows the AI trade suffered a significant reset: SPX -3.1%, NDX -4.7%, Semis -11.9% (NVDA -25.5%) as buyside AI capex expectations peaked and leadership/export control concerns mounted. HF net exposure fell >30% from 12-month highs \u2014 a move comparable to late 2018 and March 2020 \u2014 with US semis seeing ~3z net selling over 20 days and shorting near +4z, potentially setting up a reversal. The 4Q18 analog (Fed signaling 50bp hike while inflation eases) is the closest historical parallel.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a23267a1bf5a5cd",
+        "gmail:1a231decc1e097d2"
+      ]
+    },
+    {
+      "title": "December 1 relief rally underway: NVDA +4% on Trump equity-stake report, semis leading",
+      "body": "S&P futures +0.48% and semiconductors rallying broadly in pre-market (NVDA +4.2%, LITE +4.2%, MRVL +3.9%, TSEM +3.3%, COHR +3.6%) driven by reports of Trump administration discussing a US government equity stake in NVDA and a wave of positive AI demand datapoints. The 10-year yield is +8bps to 5.01% and WTI crude +3.11%, suggesting a risk-on cross-asset move. Technical setup has SPX tested key support near 7000 with 7350\u20137415 as initial resistance and 7500\u20137600 as a reasonable January target.",
       "tickers": [
         "NVDA"
       ],
       "source_item_ids": [
-        "gmail:1a2319f8380579cd",
-        "gmail:1a231b0cf903111a"
+        "gmail:1a231fc539bbd866",
+        "gmail:1a231d74f3ca3eb2"
       ]
     },
     {
-      "title": "Futures up ~0.6-0.7%; narrow breadth as AI winners dominate, >60% of SPX closed lower Monday",
-      "body": "S&P 500 futures +0.56-0.73% and Nasdaq 100 futures +0.9-1.0% Tuesday morning, led by semis (SOX +2.74% Monday) and AI infrastructure names. Despite the headline strength, over 60% of S&P 500 stocks closed lower on Monday, underscoring narrow breadth driven by NVDA/GOOGL/cyber. JPM Market Intel remains Tactically Cautious, saying it would flip bullish only on positioning reset, cyclicals outperformance, and vol reduction.",
+      "title": "Recession risk low: macro regime model 100% Normal, credit spreads -2.73 std devs below mean",
+      "body": "22V Research's macro regime model assigns 100% probability the US remains in Normal expansion with low 6-month recession risk. Credit spreads at 0.5% IG and CCC junk spreads at 14.17% (highest since 2020 but not systemic) would need 2.1pp widening to trigger a recession scenario \u2014 far from current levels. Financial conditions eased 24bps last week but remain 54bps tighter than October highs; 100bps of tightening Sept\u2013Nov could shave ~0.5pp off growth if sustained.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a23149d92f79c92",
-        "gmail:1a231c80e29f6c36"
+        "gmail:1a231dc1c5cdec09",
+        "gmail:1a231e5a3189f9a8"
       ]
     },
     {
-      "title": "10-year Treasury hits 5.00%; rate pressure is a macro headwind the market is managing around",
-      "body": "The 10-year UST yield rose +7bps to 5.00% overnight, with the 2-year +4.8bps to 4.783%. Morgan Stanley's 2027 year-ahead outlook expects Fed, ECB, and BoE to hold in early 2027 before cutting in 2028, with 10-year yields remaining near current levels. Hedgeye warns of a #Quad4 backdrop in H1 2027; Keith McCullough's SPX risk range: 6,928-7,420 with 10yr yield corridor 4.81-5.05%.",
+      "title": "November ISM Manufacturing 55.4 beats; JOLTS job openings 7.7M at pre-Covid peaks \u2014 labor market inflecting",
+      "body": "November ISM Manufacturing PMI came in at 55.4 (beats consensus 55.0), with new orders at 56.9% and employment at a 4-year high of 54.2%; 67% of industries reported growth. October JOLTS job openings rose 214k m/m to 7.7M, matching pre-Covid peaks, with Finance & Insurance leading (+162k); layoffs remain very low and wage growth has troughed with mild signs of reacceleration. Morgan Stanley maintains a 100k November payroll forecast with ~10k upside risk from JOLTS; the quit rate slipping to 2.1% suggests wage inflation may reaccelerate into 2027.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a2311dc9f9b3527",
-        "gmail:1a231cabebee6e43"
+        "gmail:1a2327e35f4a439c",
+        "gmail:1a2327794afaf8f8"
       ]
     },
     {
-      "title": "Anthropic cryptography finding spooked cyber on Monday; clarification stabilizes the complex",
-      "body": "Anthropic disclosed an algorithm that breaks ML-KEM/ML-DSA math problems faster asymptotically on quantum computers, but only for impractically large key sizes with no real-world consequences today. The Monday cyber rally (PANW +10-11%, CRWD +8%, NET +10-12%) reflected post-quantum migration thesis excitement; the clarification caused a partial reversal in cybersecurity stocks premarket. JPM argues the post-quantum cryptography thesis still accelerates firewall refresh cycles and DSPM spending, favoring PANW, CRWD, CSCO, and FTNT longer term.",
-      "tickers": [
-        "NET"
-      ],
-      "source_item_ids": [
-        "gmail:1a2314f540057bb9",
-        "gmail:1a231b0cf903111a"
-      ]
-    },
-    {
-      "title": "AI capex cycle: JPM models $1.4T in 2027 data center spend; financing and power now the binding constraint",
-      "body": "JPM now models AI data center capex doubling to $1.4T in 2027, sustaining ~$1.4T through 2031 for a $7T total buildout. Apollo and Blue Owl estimate ~30GW as a hard ceiling for C2027 installations due to financing and supply-side execution constraints, not demand. ~50% of expected AI capex requires external financing exceeding traditional non-IG credit pools, reinforcing incumbents with existing power/land access over neocloud entrants.",
+      "title": "10-year yield hits 5.01%; Treasury yield uptrend intact with bank sector weakness as equity risk signal",
+      "body": "All US Treasury tenors now trade above the 4% Fed Funds rate in what one strategist characterizes as a secular bull market for yields; the 2-year yield is consolidating below 5% resistance where a breakout would complete a 20-year base pattern. Bank sector weakness (BKX, KRE) is flagged as a leading indicator of equity market stress. JPM projects ~90bp more Fed hikes through YE27, which would pressure SMID bank NIMs and deposit costs.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a231afa5c6313a8",
-        "gmail:1a2302dd3845cc6a"
+        "gmail:1a2325eeb4b49548",
+        "gmail:1a231ee8301baaf3"
       ]
     },
     {
-      "title": "Morgan Stanley 2027 SPX target 8,700; JPM targets 8,200 on >15% EPS growth",
-      "body": "Morgan Stanley's 2027 year-ahead sees intact AI capex cycle supporting resilient macro/earnings, with global GDP growth at 3.3% and S&P 500 reaching 8,700 by year-end 2027. JPM sets a 2027 SPX target of 8,200 (19.1x on $430 EPS), forecasting above-trend >15% EPS growth. Both houses expect hyperscaler capex to grow sharply with capital intensity approaching peak in 2027.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2311dc9f9b3527",
-        "gmail:1a23149d92f79c92"
-      ]
-    },
-    {
-      "title": "NVDA/Cerebras multi-year inference collab announced; CBRS +20% premarket",
-      "body": "Cerebras and NVIDIA announced a multiyear strategic collaboration on disaggregated inference, pairing NVIDIA GB300 NVL72 for prompt processing with Cerebras CS-3 for token generation. The 2027 roadmap extends to Vera Rubin NVL72 and CS-4/CS-5 systems. Customer data center deployments have already begun and the solution will be available via Cerebras Cloud in 2026.",
+      "title": "NVDA CFO reaffirms ~75% FY28 revenue growth; $2.5T cloud agreements ahead, demand still exceeds supply",
+      "body": "NVIDIA's CFO confirmed export controls won't impact FY28 guidance for ~75% revenue growth (raised from prior 70% view), with Q4 backlog at 70% and >75% visibility into next year. The company has $390B in purchase commitments for wafer and advanced packaging and $2.5T+ in cloud agreements to execute. Vera Rubin is in market, the Feynman roadmap targets 2029, and data center power is committed through 2027 into 2028; hyperscalers are on 6 consecutive quarters of capex growth with no plan changes.",
       "tickers": [
         "NVDA"
       ],
       "source_item_ids": [
-        "gmail:1a2315750ea52645",
-        "gmail:1a2319f8380579cd"
+        "gmail:1a2323c781f6f712",
+        "gmail:1a23231a6286412d"
       ]
     },
     {
-      "title": "GOOGL +6-7% Monday on Gemini 4 Neon share gains and light positioning; spreads widening vs. META",
-      "body": "GOOGL rallied 6-7% on light positioning, Gemini 4 Neon model market share gains, and DeepMind RSA advancements that enable faster AI releases. JPM Tech Sketch notes GOOGL remains an AI winner. SALP letter estimates leading AI labs could reach ~$1T ARR exiting 2027, with Google benefiting from vertical stack and consumer trust as Search transforms into an agentic 'personal knowledge agent' by 2027+. MSFT lagging due to stagnant GPT 6.2 token usage vs. competitive Neon 4.",
+      "title": "NVDA CEO Jensen Huang in DC: congressional testimony, compliance overhaul, new CCO/CSO roles",
+      "body": "Jensen Huang is testifying before the House Foreign Affairs Committee (closed-door, Tuesday) and Senate Banking Committee (public, Thursday) regarding alleged Chinese espionage ties and chip export controls. He will state NVIDIA has complied with all export control laws and did not knowingly divert chips to China. NVIDIA is creating a Chief Compliance Officer reporting to Huang and board, a Chief Security Officer, and a VP of Global Intelligence/National Security; Fleet Intelligence will be required for non-US Neocloud providers.",
       "tickers": [
-        "GOOGL",
-        "META"
+        "NVDA"
       ],
       "source_item_ids": [
-        "gmail:1a231b6043f6cfac",
-        "gmail:1a23199b5e3da678"
+        "gmail:1a231e480bd1ecee",
+        "gmail:1a231fc539bbd866"
       ]
     },
     {
-      "title": "AMZN prices $13B convertible notes due 2030 at 0.25-0.75% coupon; also launching AWS AI bugfinder",
-      "body": "Amazon priced a $13B senior unsecured convertible notes offering (3-year maturity, 27.5-32.5% conversion premium, $2B greenshoe) with proceeds for capped call costs and general corporate purposes. Separately, AWS launched Project C2 AI bugfinder that found 800 bugs in open-source software. Stock was at $258.74 at announcement.",
+      "title": "AI infrastructure demand still robust into 2027; TSMC front-end wafer now the binding supply constraint",
+      "body": "UBS's APAC tech conference highlights AI compute demand robust into CY27 with CY28 as the swing factor for durability; supply tightness has shifted from CoWoS packaging to TSMC front-end wafer capacity. Industry capex is estimated at ~$5T over three years requiring ~$2.5T external funding; hyperscaler OCF (~$1.45T in 2027E) could support 30\u201340GW GPU/ASIC investment. Power availability, permitting, and construction execution are more immediate constraints than end-customer demand; Crusoe estimates the industry needs 25\u201330GW capacity additions in CY27 alone.",
       "tickers": [
-        "AMZN"
+        "TSM",
+        "NVDA"
       ],
       "source_item_ids": [
-        "gmail:1a2319c5560c75af",
-        "gmail:1a2317c62e38a28e"
+        "gmail:1a2320fbd192598c",
+        "gmail:1a2320fd4098e6e9"
       ]
     },
     {
-      "title": "Memory cycle inflecting: sub-10 day inventories, Samsung/Hynix LTA push, HBM shortage risk in 2028-29",
-      "body": "Memory inventories are at record lows (<10 days); DRAM/NAND fulfillment rates are only 50-70% with 2027 demand growth (26%) expected to outpace supply growth (20%). Samsung is signing LTAs with 10 additional customers (10 already signed), with custom HBM qualification beginning 2027 and large-scale commercialization in 2028. HBM4 pricing is up ~150%, and a potential HBM shortage is flagged for 2028-29E from meaningful content increases.",
+      "title": "Micron: memory supply tight through 2028; $35B buyback commences Dec 9; multi-year SCAs support above-peak margins",
+      "body": "MU management at the UBS conference flagged that 2027\u20132028 memory supply will be tighter than 2026 due to HBM and LP6 wafer intensity. The company signed additional strategic customer agreements extending to 2031+ with take-or-pay terms and floor/ceiling pricing; contracted demand supports margins above past peak levels at floor pricing. A $35B repurchase authorization commences December 9; capex mix is shifting toward ~50% construction in FY27 (from ~33% in FY26).",
       "tickers": [
         "MU"
       ],
       "source_item_ids": [
-        "gmail:1a230ea7b1ea2ac1",
-        "gmail:1a231684c6642df8"
+        "gmail:1a2324ecbbfe92a7",
+        "gmail:1a23251f79c9993b"
       ]
     },
     {
-      "title": "GPU rental rates down 30-40% in Asia from export controls; neocloud credit squeeze tightening",
-      "body": "GPU rental prices for advanced chips have fallen 30-40% in Southeast Asia as US export controls hit Chinese customer deferrals. However, B200 on-demand prices are climbing much faster than reserved rates, suggesting a credit squeeze pushing less creditworthy VC-funded buyers to spot markets. NVIDIA is reportedly halting some Southeast Asia shipments and requiring non-US neocloud providers to use Fleet Intelligence compliance tools.",
+      "title": "MSFT UBS conference: Copilot DAU +50% q/q, 84% cheaper than Claude; Azure doubling capacity over 2 years",
+      "body": "Microsoft executives at the UBS Tech conference highlighted Copilot daily active usage up 50% q/q with quality sentiment +20% q/q; Copilot is 84% cheaper than Claude and 68% cheaper than ChatGPT for everyday use. Azure is expanding across 24 data centers on 5 continents and is on path to double capacity over two years; a recent M365 reliability outage will reduce commercial cloud KPI by 1\u20132 points from SLA credits but was not a cyber or AI incident. Enterprise AI diffusion remains early-stage in supply chain and marketing.",
+      "tickers": [
+        "MSFT"
+      ],
+      "source_item_ids": [
+        "gmail:1a2328b0ec11749f",
+        "gmail:1a23278a988ac21e"
+      ]
+    },
+    {
+      "title": "GOOGL +7% on Gemini 4 'Neon' outperformance; 'personal knowledge agent' roadmap revealed for 2027",
+      "body": "Google surged 7% driven by Gemini 4 'Neon' beating competing AI labs, with 'Krypton' launch coming next. The search chief's roadmap targets a 'personal knowledge agent' transformation in 2027. Internet sector broadly rallied +5% (vs NDX +7%), with smaller names leading: PINS +24%, RBLX +23%, SNAP +14%, DASH +10%; AMZN/GOOGL/META now trade at 19x/14x/22x 2026E EPS, Morgan Stanley marks the sector Attractive.",
+      "tickers": [
+        "GOOGL",
+        "META",
+        "AMZN",
+        "PINS",
+        "RBLX",
+        "SNAP",
+        "DASH"
+      ],
+      "source_item_ids": [
+        "gmail:1a231faa9509a69f",
+        "gmail:1a23221f2c702606"
+      ]
+    },
+    {
+      "title": "Cybersecurity: RSA-2048 breach fears don't pose practical threat; 15-20% spending growth expected in 2027",
+      "body": "Barclays expects cybersecurity spending to grow 15\u201320% in 2027, well above broader IT spend, as AI-driven attacks make integrated platforms operationally necessary. The Anthropic cryptography breakthrough causing pre-market selling (NET -3.3%, CRWD -2.9%, ZS -3.1%) is characterized by MS as not a practical threat to RSA-2048 encryption; PANW, CRWD, and NET are instead seen as beneficiaries of a hardware replacement cycle tailwind.",
+      "tickers": [
+        "NET"
+      ],
+      "source_item_ids": [
+        "gmail:1a231db337885476",
+        "gmail:1a231faa9509a69f"
+      ]
+    },
+    {
+      "title": "Bloom Energy +47% since Nov 20: SpaceX 4.3GW Starbase fuel cell deal offsets ORCL delays, transforms order book",
+      "body": "SpaceX's air permit filing for 4.3GW of Bloom fuel cells at the Starbase Texas data center (a $24B project) is ~25% of MS's cumulative 2027\u20132030 shipment forecast for BE and roughly 2x the size of Oracle's delayed Project Jupiter. Mizuho estimates the deal could add $15B revenue/$11 EPS to BE by 2028\u201330 and lift BE's order book to 14GW (from 10GW in 2027); production capacity is now targeting 10GW (up from 6GW plan for 2029). BE was up 7.3% in pre-market on December 1.",
+      "tickers": [
+        "BE",
+        "ORCL"
+      ],
+      "source_item_ids": [
+        "gmail:1a231fcb3905baa5",
+        "gmail:1a2320076f8b5ead"
+      ]
+    },
+    {
+      "title": "EM 2027 outlook: JPM targets 22% MSCI EM upside; AI stocks now >40% of index, Korea/Taiwan tech EPS +50%/+33%",
+      "body": "JPM EM Strategy forecasts MSCI EM reaching 1800 by end-2027 (+22%), driven primarily by earnings with AI stocks contributing ~70% of EM earnings growth. Taiwan and Korea Tech are expected to deliver 50% and 33% EPS growth respectively in 2027. Key risks are higher-for-longer US rates and a stronger USD (1% USD strength historically = 2.2% EM decline); Korea KOSPI fell 8.9% in November with $9.8B foreign outflows (7th consecutive month of selling totaling $115B).",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a23207bb927668f",
+        "gmail:1a2325554ab27580"
+      ]
+    },
+    {
+      "title": "Foreign Mfg PMI 51.9 in Nov but model projects cooling to stall-speed 50% by Oct 2027; Taiwan leads at 55.7%",
+      "body": "PSC's Foreign Mfg PMI rose +0.4ppt to 51.9% in November (DM ex-US +0.3, EM +0.4) but its model projects deceleration to stall-speed 50% by October 2027. Taiwan's PMI hit 55.7% (70% correlation with US ISM, 1-month lead); Eurozone climbed to 50.3% but France remained contractionary at 47.6%. MSCI EAFE is off -8% from its September high with Eurozone and Japan future PMIs much weaker than the US.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2321a058919925"
+      ]
+    },
+    {
+      "title": "US equity market structure shift: 23-hour trading, Rule 611 rescission, hyperscaler debt issuance reshaping dynamics",
+      "body": "Goldman Sachs is hosting a December 17 webinar on structural market changes: US equity markets are transitioning to a 23-hour five-day trading framework with uncertain overnight liquidity dynamics. The pending rescission of Rule 611 (Order Protection Rule) could alter broker routing mechanics, shifting optimization toward total transaction cost and adverse selection rather than intermarket quote protection. Record hyperscaler debt issuance is also reshaping credit supply dynamics.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2321d3ea5d9dba"
+      ]
+    },
+    {
+      "title": "CTA positioning: $64B equities liquidated last week, now $43B net short; Black Friday rallies historically fade",
+      "body": "CTAs liquidated $64B in equities last week and are now $43B net short, per one strategist. Historical analysis shows Black Friday rallies average +1.23% but are followed by negative 50-day returns averaging -5.98%. Tech + Mega 7 now represents 48% of S&P 500 market cap, and NDX has underperformed SPX by -8.2% over 6 months (7.7th percentile, dot-com era levels), raising concentration risk concerns.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a231e5a3189f9a8",
+        "gmail:1a231fc4e445f079"
+      ]
+    },
+    {
+      "title": "US-China tech policy risk: Congress may limit Trump tariff authority; rare earth retaliation threat elevated",
+      "body": "A webinar with former NSC official Peter Harrell flagged that the new Congress intends to scale back Trump's tariff authority while pushing a more aggressive stance toward China. Following the NVIDIA episode, rising US-China tech tensions increase the risk of Beijing retaliating through rare earth export restrictions, which could rattle US semiconductor supply chains.",
       "tickers": [
         "NVDA"
       ],
       "source_item_ids": [
-        "gmail:1a230b54f6eb95f6",
-        "gmail:1a231afa5c6313a8"
+        "gmail:1a23207350e5b2fb"
       ]
     },
     {
-      "title": "Taiwan MSCI -8.4% in November; market repricing AI cycle peak from 2027 to 2028+",
-      "body": "MSCI Taiwan fell 8.4% in November with the IT sector down 7.8%, reflecting doubts over the AI infrastructure trade timing. 12-month forward P/E is at 14.1x, 6% below post-2018 average. JPM forecasts a 20%+ tech rebound absent 20-30% EPS cuts over the next 2-3 months, with datacenter power installed base now forecast at 303GW by 2028 (38% CAGR).",
-      "tickers": [
-        "TSM"
-      ],
-      "source_item_ids": [
-        "gmail:1a2318f68c1c2475",
-        "gmail:1a230ea7b1ea2ac1"
-      ]
-    },
-    {
-      "title": "Cyber Monday online spending forecast to exceed $15B for first time; Black Friday +11.1% online",
-      "body": "Cyber Monday 2026 online spending is expected to surpass $15B for the first time, boosted by deep discounts and AI-assisted shopping. Black Friday online sales came in at $13.1B (+11.1% YoY) per Adobe, with AI referrals doubling YoY. Shopify merchants recorded $18.1B in BFCM sales (+24% y/y), with AI channel orders up 6.6x and Shop Pay penetration at 46% of orders.",
-      "tickers": [
-        "SHOP"
-      ],
-      "source_item_ids": [
-        "gmail:1a231b6043f6cfac",
-        "gmail:1a2319e0b1be81ff"
-      ]
-    },
-    {
-      "title": "Consumer discretionary fundamentals lagging price; sector trades below 25th percentile ERP vs S&P 1500",
-      "body": "Consumer discretionary 3Q earnings beat rates are lagging the index and below historical medians, with analyst revisions below the 25th percentile and management teams expressing significantly less optimism on forward growth and margin outlook. Discretionary is trading at ERP below the 25th percentile relative to S&P 1500 \u2014 a level historically associated with worse-than-normal forward returns. Supply shocks from new tariffs and AI capex competition are additional headwinds; the sector is trading opposite AI baskets.",
+      "title": "Consumer credit health mixed: low delinquencies but savings at 4.1%, BNPL up 27% YoY, payday loans surging",
+      "body": "JPM flags consumer credit as currently healthy \u2014 card delinquencies and NCOs down YoY, low unemployment \u2014 but notes thin savings (4.1% rate in Oct 2026, lowest since June 2022) and investment account withdrawals running at 6.8% of spending vs. 3.5% in 2019, indicating wealth-effect-dependent consumption. Payday loans surged 27% YoY to $14.5B in 3Q26 and BNPL spend hit ~$160B in 2025 (double from two years prior), with debt stacking payments up 24% since 2022.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a231bfaee501758",
-        "gmail:1a230a3c261b10da"
+        "gmail:1a231ee8301baaf3",
+        "gmail:1a231e5a3189f9a8"
       ]
     },
     {
-      "title": "RBRK -15 to -17% premarket: beat-and-raise but lightest NNARR beat since IPO, cloud migration tailwind fading",
-      "body": "Rubrik reported FQ3 revenues of $461.5M (+32% YoY, well above guidance), with Subscription ARR growing 32.1% to $1.779B, but the implied NNARR beat of ~$17M was below the ~$24M in the prior quarter. Cloud NNARR growth ex-migration tailwind slowed to ~16% YoY vs. 19% prior quarter, and FQ4 guidance implies a ~1% sequential revenue decline. Stock hit premarket at -15 to -17% on the magnitude of the disappointment vs. a 50% YTD run into the print.",
+      "title": "Macau GGR -11% YoY in November; JPM models sector earnings cuts ~10%, sees no valuation floor yet",
+      "body": "Macau November GGR fell 11% YoY to MOP18.8B (below consensus MOP19.3B), with the VIP segment down 35\u201340% YoY and mass down 5% YoY on weak China high-end consumer sentiment and tighter cross-border capital flow scrutiny. JPM models industry GGR at -7\u20138% in 4Q26E and -4% in 1H27E vs. Street's +6% FY27E expectation, implying ~10% sector earnings cuts; cheap valuations (~8x EV/EBITDA, 5\u201312% dividend yields) are insufficient to attract buyers without an earnings floor.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a23154152a3dda6",
-        "gmail:1a230aedf095cf92"
-      ]
-    },
-    {
-      "title": "Key earnings after close today: MRVL, MDB (and CRM Wednesday) \u2014 enterprise AI monetization in focus",
-      "body": "MRVL (EPS est. $1.10, Rev $3.15B) and MDB (EPS $1.61, Rev $762.5M) report today; CRM (EPS $3.45, Rev $11.46B) reports Wednesday. MRVL and CRDO are described as critical for custom silicon demand, optical connectivity, hyperscaler spending, and 2027 visibility. MDB needs +30% Atlas growth to satisfy investors after prior misses created -50pt YTD underperformance vs. DDOG and SNOW. SNOW and CRM will test enterprise AI monetization capability.",
-      "tickers": [
-        "MRVL",
-        "MDB",
-        "CRM"
-      ],
-      "source_item_ids": [
-        "gmail:1a231b4ef38dedaa",
-        "gmail:1a2317b0eb2e3c2c"
-      ]
-    },
-    {
-      "title": "Macau November GGR -11% YoY; new China cross-border gambling rules effective Jan 1, 2027 add overhang",
-      "body": "Macau November GGR averaged cMOP626m/day (-11% YoY, -13% MoM), missing consensus of cMOP642m/day, with daily run-rate decelerating to cMOP559m/day in the last eight days of November. China's new Cross-Border Gambling Prevention Act effective January 1, 2027 extends penalties to individual gamblers abroad with 'huge stakes,' with JPM expecting greater impact in Singapore, Korea, and Philippines (where mainland players represent 25-40% of GGR) than in Macau. JPM forecasts FY26 Macau industry GGR flat YoY at 246.4B, 84% of 2019 levels.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a231b869989b76f",
-        "gmail:1a231432d4dfa0ae"
-      ]
-    },
-    {
-      "title": "Eurozone November core inflation 2.4% (down 0.2pt) likely temporary; Black Friday effect to reverse in December",
-      "body": "Euro area headline inflation fell to 3.7% YoY in November from 4.0%, with core dropping 0.2%-pt to 2.4%. JPMorgan views the core decline as largely temporary, attributing it to Black Friday discounts in transport services (airfares, trains) in France, Italy, and Spain, and expects a rebound in December converging toward 2.8% by early 2027. Seasonally adjusted core prices were essentially flat MoM (0.01% m/m sa).",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2317e593248c94"
-      ]
-    },
-    {
-      "title": "Tech sector now 39.2% of S&P 500 vs 25.7% in 4Q21; consumer weight halved to 12.6%",
-      "body": "Tech's S&P 500 weight surged 1,350bps to 39.2% from 4Q21-3Q26, driven by the Mag7/AI rally, while consumer sector weight declined 570bps to 12.6% \u2014 tech is now 3.1x the consumer basket vs. 1.4x in 4Q21. IGV has returned -9.5% YTD vs S&P 500 +10.5%; SaaS multiples compressed further week-over-week with the Wolfe All-SaaS index at 5.6x FY+2 EV/Sales and All-Security index at 8.1x.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a230a0e2ee1bf40",
-        "gmail:1a230f255b4f1f96"
-      ]
-    },
-    {
-      "title": "ISM-Mfg expected at 55.0 (from 55.5) today; JPM 2027 SPX sees above-trend EPS growth as key pillar",
-      "body": "Today's ISM Manufacturing print (consensus 55.0 vs prior 55.5) is the key macro data point. Consumer fundamentals are improving into 2027 with real spending growth at 2.2% and real disposable income growth accelerating to 2.2% per Goldman Sachs. Goldman's global equity outlook forecasts 2027 as a year for broadening AI trade, while Hedgeye's #Quad4 framework sees H1 2027 as a challenging backdrop for AI stocks.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a23149d92f79c92",
-        "gmail:1a231a4c637a9d60"
+        "gmail:1a2325e99543a94b"
       ]
     }
   ]
