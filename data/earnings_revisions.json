@@ -1,7 +1,7 @@
 {
-  "digest_type": "midday",
-  "digest_dt": "2026-12-02T12:00:00-05:00",
-  "saved_at": "2026-12-02T17:16:50.563947+00:00",
+  "digest_type": "eod",
+  "digest_dt": "2026-12-02T18:00:00-05:00",
+  "saved_at": "2026-12-02T23:03:01.674645+00:00",
   "revisions": {
     "sales": {
       "metric": "sales",
@@ -82,9 +82,9 @@
           "ticker": "HPE",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 60962.667,
+          "current_estimate": 60924.895,
           "prior_estimate": 54682.818,
-          "pct_change": 11.484135656651784,
+          "pct_change": 11.415060942908983,
           "percentile": 97.69820971867009,
           "n_obs": 782
         },
@@ -131,6 +131,16 @@
           "n_obs": 782
         },
         {
+          "ticker": "NNE",
+          "forward_y_code": "27Y",
+          "metric": "sales",
+          "current_estimate": 6.179,
+          "prior_estimate": 8.279,
+          "pct_change": -25.3653822925474,
+          "percentile": 14.154411764705882,
+          "n_obs": 544
+        },
+        {
           "ticker": "RGTI",
           "forward_y_code": "27Y",
           "metric": "sales",
@@ -139,16 +149,6 @@
           "pct_change": -20.01680770809311,
           "percentile": 5.88235294117647,
           "n_obs": 782
-        },
-        {
-          "ticker": "NNE",
-          "forward_y_code": "27Y",
-          "metric": "sales",
-          "current_estimate": 6.87,
-          "prior_estimate": 8.279,
-          "pct_change": -17.018963642952045,
-          "percentile": 22.24264705882353,
-          "n_obs": 544
         },
         {
           "ticker": "AAOI",
@@ -276,9 +276,9 @@
           "ticker": "HPE",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 60962.667,
+          "current_estimate": 60924.895,
           "prior_estimate": 54682.818,
-          "pct_change": 11.484135656651784,
+          "pct_change": 11.415060942908983,
           "percentile": 97.69820971867009,
           "n_obs": 782
         },
@@ -303,13 +303,13 @@
           "n_obs": 782
         },
         {
-          "ticker": "SEI",
-          "forward_y_code": "27Y",
+          "ticker": "MRVL",
+          "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 2214.667,
-          "prior_estimate": 1801.294,
-          "pct_change": 22.94866912341904,
-          "percentile": 94.37340153452686,
+          "current_estimate": 21409.067,
+          "prior_estimate": 19588.023,
+          "pct_change": 9.296721777384054,
+          "percentile": 95.01278772378517,
           "n_obs": 782
         }
       ],
@@ -442,6 +442,16 @@
           "n_obs": 782
         },
         {
+          "ticker": "NNE",
+          "forward_y_code": "27Y",
+          "metric": "ebitda",
+          "current_estimate": -91.644,
+          "prior_estimate": -69.357,
+          "pct_change": 32.13374280894503,
+          "percentile": 93.2475884244373,
+          "n_obs": 622
+        },
+        {
           "ticker": "RGTI",
           "forward_y_code": "27Y",
           "metric": "ebitda",
@@ -502,24 +512,14 @@
           "n_obs": 782
         },
         {
-          "ticker": "SEI",
-          "forward_y_code": "27Y",
+          "ticker": "MRVL",
+          "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 1072.133,
-          "prior_estimate": 945.938,
-          "pct_change": 13.340726347815623,
-          "percentile": 86.70076726342711,
+          "current_estimate": 8984.947,
+          "prior_estimate": 7919.722,
+          "pct_change": 13.450282724570384,
+          "percentile": 94.62915601023018,
           "n_obs": 782
-        },
-        {
-          "ticker": "NNE",
-          "forward_y_code": "27Y",
-          "metric": "ebitda",
-          "current_estimate": -77.633,
-          "prior_estimate": -69.357,
-          "pct_change": 11.932465360381794,
-          "percentile": 90.03215434083602,
-          "n_obs": 622
         }
       ],
       "by_pct_bottom": [
@@ -751,10 +751,10 @@
           "ticker": "MSFT",
           "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 297296.645,
+          "current_estimate": 298204.469,
           "prior_estimate": 300783.706,
-          "pct_change": -1.159325099877584,
-          "percentile": 1.0230179028132993,
+          "pct_change": -0.8575055591608538,
+          "percentile": 1.5345268542199488,
           "n_obs": 782
         },
         {
