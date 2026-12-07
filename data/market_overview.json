@@ -1,214 +1,218 @@
 {
-  "digest_type": "premarket",
-  "digest_dt": "2026-12-07T08:30:00-05:00",
-  "saved_at": "2026-12-07T13:47:10.841417+00:00",
+  "digest_type": "midday",
+  "digest_dt": "2026-12-07T12:00:00-05:00",
+  "saved_at": "2026-12-07T17:15:56.126276+00:00",
   "bullets": [
     {
-      "title": "NVDA -5-9% pre-market: 10-Q delay, DOJ probe, Asia shipment halt converge into multi-front crisis",
-      "body": "Nvidia disclosed material weaknesses in internal controls tied to a board investigation into Jensen Huang's relationship with former Megaspeed executive Alice Huang (under DOJ FARA probe as possible foreign agent); separately halted shipments to Southeast Asia and Taiwan as regulators tighten China export controls. CEO Huang faces classified House Intelligence Committee testimony Thursday; DOJ stated no evidence of crimes by Nvidia or Huang. Multiple banks cut PTs (Citi to $190, UBS to $170), with Citi trimming CY28 sales/EPS ~6-7%/10% on tighter Southeast Asia controls; stock is down >40% from October highs.",
+      "title": "NVDA -5.5% pre-market on 10-Q delay, internal control weaknesses, and export probe",
+      "body": "Nvidia delayed its Form 10-Q citing material weaknesses in internal controls; the board is investigating CEO Jensen Huang's employee relationships and former EVP Ajay Puri's ties to SMCI. Separately, NVDA is reviewing Taiwan shipments for export compliance and AI server shipments are reportedly frozen across 5 markets. Citi cut PT to $190 and trimmed CY2028 sales/EPS by 6-7%/10% on tighter SEA AI chip export controls.",
       "tickers": [
         "NVDA"
       ],
       "source_item_ids": [
-        "gmail:1a2508c99bcc997a",
-        "gmail:1a250ae8219f5507"
+        "gmail:1a25123597de7932",
+        "gmail:1a250e6c034612c9"
       ]
     },
     {
-      "title": "FOMC expected to hike 25bp Wednesday; inflation tolerance threshold tightens for 2027",
-      "body": "Consensus across JPM, Goldman, Morgan Stanley, and UBS is a unanimous 25bp hike to 4.00-4.25% at Wednesday's FOMC, with the median dot expected to show 1-2 more hikes in 2027. The Fed is viewed as having near-zero tolerance for core PCE above 2.5%; monthly readings need to come in at ~21bp or below to avoid further tightening. November NFP printed -6k with 78k downward revisions but unemployment fell to 4.03%, below NAIRU of ~4.3%, keeping upside inflation risk elevated. CPI Thursday is the key swing factor for positioning.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2501faf7632ef1",
-        "gmail:1a2500a207d3b6e09"
-      ]
-    },
-    {
-      "title": "Post-quantum cryptography (PQC) becomes a real enterprise spending catalyst, not just hype",
-      "body": "NSA published a Dec 2 advisory mandating immediate PQC transition for national security systems, and OpenAI/Anthropic confirmed Saturday their encryption discoveries do not compromise current NIST standards \u2014 clarifying the threat without defusing enterprise urgency. JPM estimates 20-25% of campus installed base now requires hardware refresh (up from 15% at year-start), extending through 2027-28. Cybersecurity ETF complex surged +13% last week (best week since March 2020); NET +29.4%, CRWD and PANW each +20%+. NET, AKAM, MSFT, NOW, and CSCO are primary named beneficiaries via cross-sell and cloud migration.",
+      "title": "Fed this week is the key macro event; 25bp hike to 4.0-4.25% base case, dot plot in focus",
+      "body": "Consensus expects a 25bp hike Wednesday to 4.0-4.25%; the key question is whether the dot plot signals one or two additional hikes in 2027. 22V Research flags 21bps MoM core PCE is needed for the Fed to validate a 2.5% target \u2014 30bps would trigger tighter financial conditions. MS CIO Wilson argues the market has already done the Fed's work via higher long-term rates, stronger dollar, and wider credit spreads, and would be buyers on any initial selling around the press conference.",
       "tickers": [
-        "NET",
-        "MSFT",
-        "CSCO",
-        "NOW"
+        "SPY"
       ],
       "source_item_ids": [
-        "gmail:1a2502b564b6c8bd",
-        "gmail:1a25083dfac201b7"
+        "gmail:1a250d530485cdfc",
+        "gmail:1a250ca5f04ef2b1"
       ]
     },
     {
-      "title": "TSLA -9% pre-market: Tesla/SpaceX merger terminated on valuation impasse",
-      "body": "Tesla and SpaceX boards terminated merger discussions after failing to reach agreement on valuation terms. The deal failure removes a key near-term catalyst; TSLA stock is down ~9% in pre-market. Separately, TSLA Dallas robotaxi program continues accelerating with 11.1M cumulative unsupervised miles as of Dec 6, up from 5.3M on Nov 15, implying ~30% W/W CAGR.",
+      "title": "MS CIO Wilson turns bullish; calls the correction over, adds semis/AI names to Buy List",
+      "body": "Morgan Stanley CIO Mike Wilson says stocks made an important low two weeks ago and that the June correction has run its course \u2014 market is pricing 2027 earnings contraction vs. MS's +14% growth forecast. Wilson added AVGO, TSM, STX, GOOGL, BE, HUT, and GEV to the Fresh Money Buy List, citing stabilizing semis EPS revision breadth at 35-40% and near-flat forward EPS pricing as too pessimistic.",
+      "tickers": [
+        "AVGO",
+        "STX",
+        "GOOGL",
+        "BE",
+        "HUT",
+        "GEV",
+        "TSM"
+      ],
+      "source_item_ids": [
+        "gmail:1a250ca5f04ef2b1"
+      ]
+    },
+    {
+      "title": "Neocloud capex cut ~40% through 2030; broader AI capex sustainability debate intensifying",
+      "body": "Bloomberg Intelligence cut its 2027-30 neocloud capex forecast to $754.8B from $1.27T (~40% reduction), citing financing, permitting, and construction challenges. Separately, Goldman's downside scenario models 25% hyperscaler capex cut + 30% semiconductor margin compression = 2028 earnings 15% below consensus. Hedge fund and systematic positioning remains light (~18-23rd percentile), with $95-195B in potential CTA/vol-control demand if equities rally.",
+      "tickers": [
+        "NVDA",
+        "AVGO"
+      ],
+      "source_item_ids": [
+        "gmail:1a25123597de7932",
+        "gmail:1a25103ce5dc9813"
+      ]
+    },
+    {
+      "title": "AI-related investment added 1.2pp to U.S. 3Q26 GDP; nominal AI investment near $2tn annualized",
+      "body": "Morgan Stanley estimates AI-related investment contributed 1.2pp to annualized real GDP growth in 3Q26 (net of imports), with AI infrastructure alone adding 0.7pp. Nominal AI-related investment reached nearly $2tn annualized; AI-only investment hit $637bn. Import offsets for AI hardware reached 0.8pp in 3Q26, up from prior periods, reflecting the scale of overseas component sourcing.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2516da55ee71d9"
+      ]
+    },
+    {
+      "title": "META Muse EU launch accelerates; downloads ~510k/day, 7-day retention up 50%, 700M+ addressable users",
+      "body": "Meta's Muse AI agent launched across the EU today (France, Germany, Spain among first markets), expanding from the US, Canada, Japan, and UK \u2014 now live in 8 countries with 700M+ addressable users. Downloads averaging 510k/day vs. 260k at launch; 7-day retention improved 50%+ since September, now on par with Facebook. Morgan Stanley maintains Overweight on META at $720 PT citing this as a structural distribution catalyst.",
+      "tickers": [
+        "META",
+        "SHOP"
+      ],
+      "source_item_ids": [
+        "gmail:1a250cf1c8b6ce1b",
+        "gmail:1a25123597de7932"
+      ]
+    },
+    {
+      "title": "Semis sector broadly down pre-market; AMD -5.7%, MRVL -4.7%, ANET -3.6% in sympathy with NVDA",
+      "body": "The NVDA governance/export news is dragging the entire semiconductor and AI infrastructure complex lower: AMD -5.7%, INTC -3.8%, MRVL -4.7%, CRDO -4.4%, ANET -3.6%, CLS -4.2%, FN -3.7%, CIEN -3.7%. S&P 500 futures are nonetheless +0.51% to 7,268, with 10-year yield +1bp to 5.02% and WTI +0.36% to $83.45, suggesting broader market resilience.",
+      "tickers": [
+        "AMD",
+        "NVDA",
+        "MRVL",
+        "ANET",
+        "INTC"
+      ],
+      "source_item_ids": [
+        "gmail:1a250dffa0fa6a1d"
+      ]
+    },
+    {
+      "title": "TSLA -9% pre-market as SPCX merger talks collapse on valuation",
+      "body": "Tesla and SpaceX (SPCX) terminated merger discussions after both special committees dissolved, citing valuation disparity \u2014 a deal that had been a key bull thesis for some. TSLA also faces near-term pressure from Optimus scale-up pushouts and a more methodical autonomous fleet rollout than the market had expected.",
       "tickers": [
         "TSLA"
       ],
       "source_item_ids": [
-        "gmail:1a250a895adc7f7e",
-        "gmail:1a250854cf6c1100"
+        "gmail:1a25123597de7932",
+        "gmail:1a250e38759dd323"
       ]
     },
     {
-      "title": "S&P Tech worst-performing sector YTD; Nasdaq-100 gave back most of intraweek rally",
-      "body": "S&P 500 Tech is the worst-performing S&P sector and Large-Cap Growth the worst size/style category in 2026. The Nasdaq-100 fell ~2% Friday, surrendering most of its 3.8% intraweek bounce, with selling concentrated in AI leadership (NVDA -5.1%, TSLA -7.6%, MU -4.8%, AMD -3.9%). Piper's market breadth and trend indicators remain in sell positions; Oppenheimer's Ari Wald wants >60% of Russell 3000 constituents above 200-DMA to reaffirm the bull market, a threshold not yet met. S&P 500 futures are down ~0.3-0.4% and Nasdaq 100 futures down ~0.7% Monday morning.",
+      "title": "China Politburo 2027 signal: political stability over growth; growth target ~4.5%, limited stimulus",
+      "body": "China's December Politburo meeting offered underwhelming macro support \u2014 dropping 'countercyclical' language and removing references to demand as a 'leading driver.' JPMorgan sets CSI-300 base/bull/bear at 4,800/5,600/3,500 for end-2027. Xi's top priority is the 21st Party Congress in fall 2027; local officials are constrained by debt restructuring mandates, limiting fiscal stimulus effectiveness.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a2501faf7632ef1",
-        "gmail:1a250ae553c1b92a"
+        "gmail:1a25101b74aa0d7f",
+        "gmail:1a250b5543824a61"
       ]
     },
     {
-      "title": "AI infrastructure capex outlook clouded: neocloud capex cut 40%, MSFT/META trimming 2030 spend",
-      "body": "Bloomberg Intelligence cut 2027-30 neocloud capex forecasts ~40% to ~$754B from ~$1.27T, citing financing, permitting, and construction delays. Separately, MSFT/META and frontier labs are reported to have cut 2030 spend ~40% vs prior forecasts per UBS conference takeaways. Goldman forecasts hyperscaler capex at $1.4T in 2027 and $1.5T in 2028 with AI capex driving ~half of S&P 500 EPS growth, but AI infrastructure stocks are down 22% since Oct 6 on sustainability concerns vs. +7% for the rest of the index.",
+      "title": "Verizon acquires Fidium for $6.5B + $1.5B spectrum; targeting 50-65M homes at 1 Gbps+",
+      "body": "VZ is acquiring Fidium's ~2M fiber passings across 13 states for $6.5B (~9.5x synergy-adjusted 2027 EBITDA) and separately buying C-band spectrum from Array Digital across 98 markets for $1.5B (~$0.92/MHz-POP), bringing national mid-band holdings to 305 MHz. The fiber deal is expected to be immediately accretive to revenue and EBITDA growth on closing in early 2028; VZ is targeting 50-65M homes at 1 Gbps+.",
       "tickers": [
-        "MSFT",
-        "META"
+        "VZ",
+        "T"
       ],
       "source_item_ids": [
-        "gmail:1a250854cf6c1100",
-        "gmail:1a25081e67545fdb"
+        "gmail:1a250d39fc2a05fc",
+        "gmail:1a25104636ae2d5c"
       ]
     },
     {
-      "title": "Goldman S&P 500 EPS forecasts below consensus: 18% growth in 2027, 11% in 2028 vs. Street 21%/16%",
-      "body": "Goldman's 2028 EPS estimate is $460 vs. consensus $499, with below-consensus forecasts reflecting more conservative AI monetization assumptions. Morgan Stanley sees market pricing 2027 earnings contraction vs. their own +14% growth forecast, with equities down 10-20% and multiple compression already reflecting Fed tightening. NVDA, Micron, and Broadcom together account for 39% of all positive S&P 500 profit growth \u2014 the highest concentration since 2000.",
+      "title": "Macro regime: dollar near cycle highs, curve near cycle flats, commodities near cycle lows \u2014 bearish setup",
+      "body": "Oppenheimer flags a negative macro backdrop: dollar near cycle highs, yield curve near cycle flats, and commodities near cycle lows. Implied vol/realized vol disconnect signals complacency; SpotGamma estimates SPX downside to 7,100s if IV moves to 30. Flows show the biggest buys in utilities, defense, and fertilizers (defensive), with active selling in AI infrastructure.",
       "tickers": [
-        "NVDA",
-        "MU",
+        "SPY"
+      ],
+      "source_item_ids": [
+        "gmail:1a250e38759dd323"
+      ]
+    },
+    {
+      "title": "Macau GGR -4-7% YoY in December; JPM cuts FY27E to -1% vs. Street +5%, sees ~10% earnings downgrade risk",
+      "body": "JPMorgan tracks Macau GGR at MOP630-650m/day for December, implying a -4-7% YoY decline \u2014 an improvement from -10-11% in recent months but driven by no positive inflection in end-demand. Capital flow scrutiny (cross-border stock trading crackdowns, offshore trust taxes) continues to weigh on premium mass. FY27E GGR down -1% vs. Street at +5%, implying ~10% average sector earnings cuts.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a251294bd21ece5"
+      ]
+    },
+    {
+      "title": "Bernstein downgrades MU to Market Perform, cuts PT to $780; DRAM spot prices declining sharply",
+      "body": "Bernstein cut Micron from Outperform to Market Perform (PT $780 from $1,300) on valuation and DRAM pricing concerns heading into 2027. DDR4 spot prices fell 9.4% M/M, DDR5 down 5.1% M/M, and DDR5 RDIMM modules down 27.7% M/M. China's CXMT began HBM3E mass production at ~40% yield, adding competitive supply-side pressure.",
+      "tickers": [
+        "MU"
+      ],
+      "source_item_ids": [
+        "gmail:1a25109e82ca29fd",
+        "gmail:1a25103ce5dc9813"
+      ]
+    },
+    {
+      "title": "AVGO FY Q4 earnings Dec 9 \u2014 key barometer for China demand and AI chip cycle health",
+      "body": "Multiple strategists flag Broadcom's December 9 FY Q4 report as the week's most important signal for the AI semiconductor cycle \u2014 particularly for read-through on China cloud demand under tightening export controls. Morgan Stanley added AVGO to its Fresh Money Buy List on stabilizing EPS revisions.",
+      "tickers": [
         "AVGO"
       ],
       "source_item_ids": [
-        "gmail:1a250945108d0eb2",
-        "gmail:1a250765938e4a4a"
+        "gmail:1a250d530485cdfc",
+        "gmail:1a250ca5f04ef2b1"
       ]
     },
     {
-      "title": "Wage inflation set to accelerate in 2027; labor market firming beneath weak NFP headline",
-      "body": "November NFP headline of -6k with 78k downward revision masks a firming underlying labor market: job openings at record highs ex-Covid, Employment Diffusion Index above 50%, Manufacturing EDI at a historically high 60%. Nancy Lazar (Piper) sees private payrolls exceeding 100k/month in 2027 and wage inflation accelerating from current ~3% \u2014 potentially the first trough above 1970s lows. M2, federal outlays, and bank loans are all accelerating, supporting sticky inflation through 2027.",
+      "title": "AI fiscal macro: higher g*, lower r* scenario is structurally bullish for risk assets if productivity gains materialize",
+      "body": "Commentary on Furman's AI fiscal simulations argues that AI-driven productivity acceleration would expand the fiscal capacity denominator (GDP) faster than debt accumulates, while potentially keeping r* (neutral rate) low even as g* rises \u2014 mechanically raising fair value of risk assets. The key debate is whether productivity gains arrive without corresponding interest rate increases.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a25090faa4287c3",
-        "gmail:1a2501faf7632ef1"
+        "gmail:1a2510fbf53d754c"
       ]
     },
     {
-      "title": "10-year yield at 5.00%; financials conference flagging high-single-digit NII growth in 2027",
-      "body": "The 10-year US Treasury yield is up +88bps YoY to just over 5% (2-year +128bps to 4.81%), with the Fed having already hiked once in 2026. Banks at the Goldman Financial Services Conference are guiding high-single-digit NII growth for 2027; total investment banking revenue is +11.9% in 2026, with ECM revenues up 61% YoY and IPO values more than double last year. Basel III Endgame expected to unlock capital and support strong buybacks in 2027.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a25091223d599b7",
-        "gmail:1a25085eb6cabf70"
-      ]
-    },
-    {
-      "title": "NDX rebalance Friday expected to generate ~$83B in flows, $12.7B passive demand for ANT",
-      "body": "The upcoming NDX reconstitution is expected to produce approximately $83B in total rebalance flows, including ~$12.7B in passive demand for ANT, per OPCO. This is a potential near-term technical tailwind that could dominate price action Friday regardless of macro backdrop.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2509b9874289c2",
-        "gmail:1a25098b8a0cb434"
-      ]
-    },
-    {
-      "title": "AVGO earnings Wednesday: semis specialists lean long but fear on CY28 margins; $230B AI guide unlikely to be raised",
-      "body": "Broadcom reports Wednesday after the close with an 8% implied move. Semis specialists are leaning long into the print but have no expectation for a raise to the $230B CY28 AI semis revenue guide. TPU v8i 3nm is in full production ramp; Jalapeno XPU and META MTIA ramps commencing; JPM sees path to $28-30B in F27 buybacks. CIEN guidance (Thursday) is also a key watch: expectations range from flat to +40% with most at +35% and a $10-12B backlog target by 4Q.",
+      "title": "Global data center capacity shortfall projected at 49 GW by 2028; power/permitting constraints are the binding limit",
+      "body": "Morgan Stanley estimates 316 GW (IT) of data center capacity online globally by 2030 against 327 GW demand \u2014 a 49 GW shortfall by 2028. October nonresidential construction spending rose 2.4% YoY, led by data centers +93.9% YoY and power +13.7%; excluding data centers, private nonresidential fell -3.8%. The ERCOT data center audit report is due Dec 10 with PUCT meeting Dec 17.",
       "tickers": [
-        "AVGO",
-        "CIEN"
+        "EQIX",
+        "GEV"
       ],
       "source_item_ids": [
-        "gmail:1a250854cf6c1100",
-        "gmail:1a250ae8219f5507"
+        "gmail:1a250d3b595af9a9",
+        "gmail:1a250e00136d2712"
       ]
     },
     {
-      "title": "Semis inventory: customer-side risk rising but supplier-side constructive; networking most at-risk subsector",
-      "body": "Raymond James finds customer forward days of inventory at ~59 days (~96% of prior-cycle peak) for four consecutive quarters, with Networking and China Phones now above prior-cycle peaks. However, supplier-side data remains healthy with days well below prior-cycle highs, and higher inventory dollars reflect AI-driven structural working capital rather than physical oversupply. Semiconductor sentiment per UBS is deeply negative on positioning, not fundamentals \u2014 SOX trading at ~20% discount to S&P 500 approaching levels UBS sees as attractive.",
+      "title": "November ISM Manufacturing held at 55.4; LTL tonnage accelerating at ODFL and XPO",
+      "body": "November ISM Manufacturing held at 55.4 vs. 55.0 consensus \u2014 the 11th straight month of expansion \u2014 with new orders rising to 56.9. November LTL tonnage accelerated: ODFL +3.2% YoY vs. +2.1% consensus; XPO +8.6% vs. +6.4% consensus. Class 8 truck orders hit a record 57.1K in November (though the Oct/Nov average of ~35.4K is more normalized after a weak October).",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a250e00136d2712"
+      ]
+    },
+    {
+      "title": "US CPI this week: November headline expected -0.1% mom (3.7% yoy), core 0.3% mom (2.9% yoy)",
+      "body": "Brazil/EM macro note flags November US CPI consensus: headline -0.1% MoM (3.7% YoY), core +0.3% MoM (2.9% YoY). 22V Research notes the Fed needs 21bps MoM core PCE to validate its 2.5% target; a 30bps print would trigger tighter financial conditions and push the non-hawkish inflection to late 1Q27.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a250b5430158ec4",
+        "gmail:1a250d530485cdfc"
+      ]
+    },
+    {
+      "title": "Blue Origin raises $10B+ at $140B+ valuation; AMZN, NVDA, OpenAI participate",
+      "body": "Blue Origin closed a $10B+ external funding round at a $140B+ valuation, with Amazon, Nvidia, and OpenAI among participants and Jeff Bezos contributing $2B. The raise underscores continued investor appetite for space infrastructure at a time when AI hyperscalers are diversifying into adjacent compute and launch infrastructure.",
       "tickers": [
-        "TXN",
-        "MU"
+        "AMZN",
+        "NVDA"
       ],
       "source_item_ids": [
-        "gmail:1a250abe8fde04ed",
-        "gmail:1a25081e67545fdb"
+        "gmail:1a25123597de7932"
       ]
     },
     {
-      "title": "MU downgraded at Bernstein (PT $780 from $1,300) on DRAM pricing concerns; Micron exiting mobile NAND",
-      "body": "Bernstein cuts MU to market perform on DRAM pricing into 2027, though Mizuho maintains Outperform with PT only cut to $1,100 from $1,400. Separately, Micron is reported to be exiting mobile NAND and shifting to higher-margin data center SSDs. MU was the top long buy among flow desks last week alongside SNDK and MRVL.",
-      "tickers": [
-        "MU"
-      ],
-      "source_item_ids": [
-        "gmail:1a2503b33d737fd5",
-        "gmail:1a250345390f7203"
-      ]
-    },
-    {
-      "title": "GOOGL Gemini 4 Neon gaining enterprise traction 50% faster than any prior model",
-      "body": "Google CEO Sundar Pichai confirmed Gemini 4 Neon has reached 100 trillion cumulative tokens 50% faster than prior models, with Antigravity DAU up 60%. Multiple sources flag narrowing gap with Anthropic and OpenAI in enterprise adoption. GOOGL is +1.4-1.7% pre-market, standing out as a beneficiary as AI trade broadly weakens on NVDA-specific concerns. DoorDash and Wing also expanded drone delivery partnership.",
-      "tickers": [
-        "GOOGL"
-      ],
-      "source_item_ids": [
-        "gmail:1a2504a7d6f67a0e",
-        "gmail:1a250ae8219f5507"
-      ]
-    },
-    {
-      "title": "Sector rotation signal: Staples at 99th percentile positioning, Discretionary at 0th; Tech/Semis being re-shorted",
-      "body": "JPM positioning data shows Staples at 99th percentile vs. Consumer Discretionary at 0th percentile. Hedge fund shorts are being re-added specifically in Semis following the NVDA headlines; conviction to add risk remains low. Hedgeye flags Healthcare (XLV) +1.6%, Staples (XLP) +1.0% vs. Tech (XLK) -3.8% last Friday alone; XLK is -17.9% Q4-to-date. The pain trade remains a market led higher by Tech/Cyclicals on a dovish CPI surprise.",
+      "title": "Wells Fargo turns cautious on softlines for 1H27; downgrades CPRI, CRI; cuts BURL, ROST, TJX targets",
+      "body": "Wells Fargo sees challenging first-half 2027 for softlines with demand and margin headwinds \u2014 initial 2027 outlooks likely to disappoint, requiring a 2H recovery. The firm downgrades Capri (CPRI) and Carter's (CRI) to Underweight, cuts Burlington PT to $300 from $330, ROST to $210 from $215, and TJX to $130 from $135. VSXY named top pick; also favoring DKS, KTB, ONON, and TPR.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a2501faf7632ef1",
-        "gmail:1a25025f6bb9f1b2"
-      ]
-    },
-    {
-      "title": "CRWD acquiring ZS for $43.9B all-stock deal (1.135 CRWD per ZS share)",
-      "body": "CrowdStrike is acquiring Zscaler in an all-stock transaction at 1.135 CRWD shares per ZS share, valuing the deal at approximately $43.9B. This is the largest deal in cybersecurity history and comes during a week when cybersecurity stocks surged 13%+ on PQC tailwinds.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a250ae8219f5507",
-        "gmail:1a25083dfac201b7"
-      ]
-    },
-    {
-      "title": "TSM breaks ground on Arizona Fab 5; announces $265B US investment commitment",
-      "body": "TSMC broke ground on Fab 5 in Arizona and dedicated expanded South Campus on December 4, announcing a $265B US investment target. TSM is targeting 30% of global N2+ capacity in the US longer term. TSM stock was down >5% on Monday on the NVDA Asia shipment halt news, as Taiwan represents ~23% of NVDA's sales.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2508c99bcc997a"
-      ]
-    },
-    {
-      "title": "MS turns OW Japan and Europe for 2027; global equity breadth expected to broaden beyond US Tech",
-      "body": "Morgan Stanley upgraded Japan and Europe to overweight for 2027 in its global equity strategy, noting that tech is unlikely to remain the outperformer given narrow Q2 participation. JPM Japan strategy targets TOPIX 4,600 / Nikkei 225 at 73,000 by end-2027, favoring banks, consumer discretionary, IT services, and games. Euro area 3Q GDP was revised down to 0.7% ex-Ireland with weak fixed investment, though 4Q PMI points to ~1.25% ar growth.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a24fd444fb924d3",
-        "gmail:1a250446bf98e561"
-      ]
-    },
-    {
-      "title": "Cable One approaching Chapter 11 after missing interest payment; telecom credit stress widening",
-      "body": "Cable One did not make its scheduled interest payment on 4.00% senior notes due 2030 (Nov 16) and sets a Dec 15 special payment date with no assurances of payment \u2014 triggering cross-default across its debt stack on failure. Bloomberg reports early Chapter 11 preparations. Separately, Verizon is reportedly in talks to acquire Fidium for ~$6B, and Brightspeed is reportedly weighing restructuring including Chapter 11.",
-      "tickers": [
-        "CHTR",
-        "VZ"
-      ],
-      "source_item_ids": [
-        "gmail:1a25059034e4e73e",
-        "gmail:1a25062c45a38d64"
-      ]
-    },
-    {
-      "title": "Quantum stocks catching a bid: QBTS +4.2%, IONQ +4.1%, RGTI +2.8% on PQC narrative",
-      "body": "Quantum computing stocks are trading higher in pre-market on the post-quantum cryptography narrative, with QBTS +4.2%, IONQ +4.1%, and RGTI +2.8% after OpenAI/Anthropic comments on cryptographic vulnerability. This is a momentum/thematic trade riding the same PQC wave that drove cybersecurity +13% last week.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a250b1cc046d01b",
-        "gmail:1a250a895adc7f7e"
+        "gmail:1a25109e2aa610db"
       ]
     }
   ]
