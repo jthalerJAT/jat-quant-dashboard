@@ -1,206 +1,190 @@
 {
-  "digest_type": "premarket",
-  "digest_dt": "2026-12-11T08:30:00-05:00",
-  "saved_at": "2026-12-11T13:47:21.062083+00:00",
+  "digest_type": "midday",
+  "digest_dt": "2026-12-11T12:00:00-05:00",
+  "saved_at": "2026-12-11T17:15:55.218457+00:00",
   "bullets": [
     {
-      "title": "S&P down >1% Thursday for first time since April 2025; futures stabilizing Friday",
-      "body": "The S&P 500 finished down more than 1% Thursday \u2014 474 of 500 members declined \u2014 with Tech -3.82%, Semis -4.7%, and AI winners index -4.25%. SPX is now down ~8% in Q4 2026, on track for worst fourth quarter since 2018. Friday pre-market futures are recovering modestly: S&P +0.07-0.32%, Nasdaq +40bps.",
+      "title": "Fed hawkishness dominates tape: Dec SEP shows two 2027 hikes, markets price 71% odds of Jan move",
+      "body": "The Fed's December SEP pushed the median 2027 dot up 50bp to 4.625%, with 17 of 18 participants expecting at least two hikes next year and eight penciling in three. Markets are pricing ~71% odds of a January 25bp hike and a year-end 2027 fed funds rate of 4.57%. Core PCE inflation projection rose to 2.7%, and the macro backdrop of decelerating growth plus sticky inflation is being characterized as the worst setup for equities, with the Fed effectively tightening into a slowdown.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a2651351826ec143",
-        "gmail:1a264e16ad1c7fba"
+        "gmail:1a265e2270a60449",
+        "gmail:1a2654d7524271da"
       ]
     },
     {
-      "title": "Core CPI inline but SuperCore still hot at 0.445% MoM; market pricing Jan & Mar Fed hikes",
-      "body": "November core CPI printed 0.245% MoM in line with expectations, but supercore remains problematic at 0.445% MoM \u2014 the third consecutive upside surprise vs. swap market pricing. JPM and multiple desks now expect Fed rate hikes in January and March 2027. The forward curve prices fewer than 2 hikes for 2027, with one expected in January; Fed raised rates on 12/9/26. Four Fedspeak events are on tap today (Goolsbee, Barkin, Waller, Cook).",
+      "title": "November CPI: core beat drives broad selloff; core PCE revised lower on goods softness",
+      "body": "Core CPI rose 0.24% m/m in November vs. MS/consensus expectation of +0.20%, but underlying details were mixed \u2014 hotel prices drove the core beat while OER slowed, core goods fell 0.1%, and medical services declined. Core PCE was revised lower to 0.18% m/m from 0.22% on softer goods. The print triggered a -2.91% S&P 500 selloff (NDX -3.25%), the weakest breadth day of the year with only 29 names higher and all sectors down >1% for the first time since April 2025.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a264e16ad1c7fba",
-        "gmail:1a2653bfd262a971"
+        "gmail:1a265596ba7a44d3",
+        "gmail:1a265e2270a60449"
       ]
     },
     {
-      "title": "AI capex financing stress is the dominant bear narrative: data centers lack customers, Nscale in distress",
-      "body": "ERCOT audit found 67-69% of 429 proposed Texas data centers lack confirmed customers, deepening overbuilding fears; 18 projects totaling 11.2 GW were disqualified. Nscale paused West Virginia data center construction and is reportedly considering selling its flagship site (Anthropic campus), citing a $30B funding gap with only $3.58B cash. Nvidia's multiyear compute capacity agreements fell $4B to $32B last quarter as the company grew more selective on financial guarantees. Blue Owl shelved a $25B Stack data center sale. The market is interpreting this as the AI capex financing loop breaking down.",
-      "tickers": [
-        "NVDA"
-      ],
-      "source_item_ids": [
-        "gmail:1a264d485746fc66",
-        "gmail:1a264e16ad1c7fba"
-      ]
-    },
-    {
-      "title": "NVDA shifts to chip rental/leasing model for regional clouds to prevent smuggling to China",
-      "body": "Nvidia announced it will retain ownership of complete AI systems (starting with Vera Rubin) supplied to regional cloud providers rather than selling outright. Providers must conduct periodic physical inspections, disclose end users, and obtain Commerce licenses. The move transforms NVDA into a major AI infrastructure owner/operator, shifts revenue from upfront to recurring, and adds depreciation/residual-value risk. Hyperscalers will not be impacted. NVDA +1% premarket on the news despite being -48% from its October high.",
-      "tickers": [
-        "NVDA"
-      ],
-      "source_item_ids": [
-        "gmail:1a264e1a3f4aefc9",
-        "gmail:1a2650ba8ea1664a"
-      ]
-    },
-    {
-      "title": "ERCOT Batch Zero audit largely clears 344 projects (180 GW); near-term positive for data center operators",
-      "body": "ERCOT's Batch Zero audit cleared 344 of 362 projects totaling 180 GW (94% pass rate by capacity); 18 projects (11.2 GW) were disqualified for unproven affiliate relationships, insufficient site control, or missing financial security. Nine data centers (5 GW) flagged for immediate energization pending Dec 17 PUCT approval. However, Governor-elect Hinojosa will pause new data center approvals from Jan 19 until the Legislature acts; 33 data center bills are pending, including a proposed 2-year moratorium on 20 MW+ projects (SB 296/HB 1273). Projects approved before Jan 19 are considered most secure.",
-      "tickers": [
-        "HUT",
-        "IREN",
-        "CORZ"
-      ],
-      "source_item_ids": [
-        "gmail:1a2650f00836f659",
-        "gmail:1a264fc06c9892be"
-      ]
-    },
-    {
-      "title": "S&P Growth trades at discount to Value for first time since GFC \u2014 historically traded at 4.5-turn premium",
-      "body": "JPM notes S&P Growth is now trading at a discount to Value for the first time since the Global Financial Crisis, despite averaging a 4.5-turn premium historically. Tech CFROI forecasts are at all-time highs of 25% with positive revisions, yet the sector swung from best to worst performer. Russell December reconstitution adds complexity: Communications Services expects ~$10B passive inflows while Info Tech faces ~$3.7B outflows.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2653bfd262a971",
-        "gmail:1a26533e0fe917e4"
-      ]
-    },
-    {
-      "title": "JPM tactically bullish on a tech bounce but flags H-shaped recovery, not V-shaped",
-      "body": "JPM's international desk sees near-term technical bounce potential in US/APAC Semis given QQQ short interest at extreme levels, retail sentiment very bearish, and HF positioning at 13th percentile in US equities. However, the desk explicitly calls for H-shaped not V-shaped recovery as AI funding pressures, policy uncertainty, and AI ARR trend questions persist. Six consecutive weeks of HF selling in US Semis; hedge funds added shorts in Semis and Hardware last session (-1.4z flow).",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a263f5eff357409",
-        "gmail:1a26533e0fe917e4"
-      ]
-    },
-    {
-      "title": "Oil -5% on geopolitical de-escalation; Iran-US conflict seen resolving by Q2 2027",
-      "body": "WTI crude fell ~5% to $78.15/bbl as Israel's new Eisenkot government eliminates near-term risk of Iranian strikes and the US House passed a resolution to end Iran hostilities. Analyst commentary suggests crude and refined products are flowing at near pre-war levels through the Strait of Hormuz, and the base case is conflict resolution by end of Q2 2027 as Democratic Congressional majorities restrict offensive Iran war funding. Energy and oil-linked stocks broadly lower; airlines and cruise lines (RCL +3.4%, CCL +3.2%) rallying on oil relief.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a264f7fa2e6c41a",
-        "gmail:1a26548976043a6d"
-      ]
-    },
-    {
-      "title": "Macro bear Hedgeye flags Quad4 crash: Asia semis -44%, QQQ -15.5%, bonds as the trade",
-      "body": "Keith McCullough's Quad4 framework triggered a full de-risk signal: KOSPI -44% from June peak, Nikkei -20% from peak, QQQ -15.5% from MOAB peak, oil -29% from inflation cycle peak. VXN ramped into 'F-Bucket' yesterday. McCullough sold 3 US equity ETFs outright and reduced XLP/XLV to minimums. S&P immediate risk range 6,951-7,351; 10yr yield 4.86-5.05%. Quad4 disinflation framework bullish for duration (TLT, ZROZ).",
+      "title": "Market regime: 'violently flat' range expected until late 1Q27; sell rallies, SPX 6800 is key washout level",
+      "body": "Multiple strategists characterize the market as oversold but not a short, with VIX at 25 and no capitulation signals (SPY volume subdued at 69M vs. 151M at the Nov 20 low; VIX spiked to 26 not 35). A benign slowdown (4.5% nominal GDP, sub-2.7% core PCE) is needed for bulls to re-engage, with clarity not expected until late 1Q27. SPX 6800 is flagged as a washout test level coinciding with Dec OPEX on 12/18.",
       "tickers": [
         "SPY"
       ],
       "source_item_ids": [
-        "gmail:1a26508109cb0262"
+        "gmail:1a265696af1bf369",
+        "gmail:1a2654d7524271da"
       ]
     },
     {
-      "title": "Fed hiking cycle re-ignited: ECB, BOE also returning to hikes on energy-driven inflation",
-      "body": "Multiple sources note Fed, ECB, and BOE have returned to rate hikes as energy-driven inflation pressures challenge earlier easing. The Fed raised rates on 12/9/26; forward curve prices 2 additional hikes in 2027. BoE pay survey (3.2%-3.6% 2027 settlements vs. 3.5% baseline) strengthens the case for a pause next week but JPM still expects February timing for the next BoE hike. UK October GDP was flat vs +0.1% expected; JPM cuts 4Q UK GDP to 1.2% annualized from 1.5%.",
+      "title": "AI capex thesis intact but showing financing strain; Nscale/Nvidia project pauses rattle sentiment",
+      "body": "October trade data showed real capital goods imports +65% y/y (computers/semiconductors roughly doubled), with Morgan Stanley seeing hyperscaler capex rising 73% in 2027 to $1.6tn. However, the Nscale West Virginia campus was halted due to financing constraints, and AI startups are seeking $20M\u2013$150M loans with no revenue, rattling credit markets. NVDA announced a pivot to renting GPUs (Vera Rubin) to regional clouds rather than selling, raising concerns for server OEMs while shifting revenue toward ODMs.",
+      "tickers": [
+        "NVDA",
+        "DELL"
+      ],
+      "source_item_ids": [
+        "gmail:1a265b901f0849d4",
+        "gmail:1a2654dda3cf1818"
+      ]
+    },
+    {
+      "title": "ERCOT Batch Zero audit clears 94% of capacity (73 GW base load); Dec 17 PUCT meeting is next catalyst",
+      "body": "ERCOT's Batch Zero audit passed 344 of 362 projects (180,072 MW) at a 94% pass rate, well above investor bogeys of 45\u201350 GW; only 18 projects (11.2 GW) were disqualified. The December 17 PUCT meeting is the next key catalyst, with ERCOT requesting energization of 9 data centers totaling 5 GW. The window between Dec 17 and Gov.-elect Hinojosa's Jan 19 inauguration is most critical given moratorium risk from SB 296/HB 1273 (two-year statewide ban on data centers \u226520 MW).",
+      "tickers": [
+        "CEG",
+        "VST",
+        "WULF",
+        "CORZ",
+        "HUT",
+        "IREN"
+      ],
+      "source_item_ids": [
+        "gmail:1a2658e2a9b66abe",
+        "gmail:1a265e22dc75378f"
+      ]
+    },
+    {
+      "title": "Global rate cycle: ECB hiking to 2.75% (March target 3.0%); BoE likely holds; Norges Bank hold with Q2 hike risk rising to 70%",
+      "body": "JPMorgan expects the ECB to deliver a near-certain hike to 2.75% next week with a March follow-on to 3.0%, citing inflation well above target and sticky wage growth. The BoE decision is complicated \u2014 oil down 23% and nat gas down 14% since November shifted the inflation peak outlook from 4.9% to 3.5\u20134.0%, and JPM forecasts a hold (6-3 vote) despite market pricing of a hike. Norges Bank is expected to hold at 4.5% but odds of a Q2 2027 hike rose to 70%, with JPM forecasting a March move to 4.75%.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a264c00b4b512e5",
-        "gmail:1a264ca9f73ef959"
+        "gmail:1a265660d3e9e792",
+        "gmail:1a26593d4ac71184"
       ]
     },
     {
-      "title": "JPM 2027 internet outlook: hyperscalers META/AMZN/GOOGL top picks; 2027 is FCF trough year",
-      "body": "JPM's Anmuth is bullish on hyperscalers as AI ROI expands; models aggregate hyperscaler capex nearly doubling from ~$900B in 2026 to ~$1.7T in 2027 before moderating. 2027 is expected to be the trough for hyperscaler FCF with improvement beginning 2028. Top large-cap picks: META (OW, $775 PT, +23% revenue), AMZN (OW, $365 PT, AWS +43%), GOOG/L (OW, $375 PT, Cloud +112% to $240B). Internet coverage universe is down 8% YTD vs S&P +6%.",
+      "title": "USD at cycle highs; USD/JPY breaks 160 en route to 162\u2013165; EUR/USD oversold near pattern targets",
+      "body": "JPM FX technicals show USD maintaining a medium-term bullish trend with the dollar at cycle highs. USD/JPY unexpectedly broke through 160 resistance with targets at 162\u2013165; 158.50\u2013159.25 is critical support. EUR/USD hit the 1.0763 pattern objective and is short-term oversold, with any bounce capped at 1.11\u20131.12; a break of 1.062 opens 1.0556. Cross-asset deterioration noted with the 2s10 curve flattened to cycle lows.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a265baa5ae61bfc",
+        "gmail:1a265696af1bf369"
+      ]
+    },
+    {
+      "title": "Crude oil -5% on Iran war premium unwind, record Gulf volumes, and dollar breakout",
+      "body": "WTI fell ~5% to $77.57 and Brent hit its lowest level since mid-August, driven by reduction in Iran war premium (House halt resolution, Netanyahu replacement), record Gulf output volumes, and USD breakout. Goldman's December survey showed crude oil bearishness at record levels. Oil weakness is a tailwind for airlines (RCL +3.7%, CCL +3.1%) and lifted energy cost outlooks broadly; gasoline at $3.45 nationally (back to mid-March levels).",
+      "tickers": [
+        "RCL",
+        "CCL"
+      ],
+      "source_item_ids": [
+        "gmail:1a265696af1bf369",
+        "gmail:1a265e22dc75378f"
+      ]
+    },
+    {
+      "title": "2027 US macro consensus: activity broadening but inflation sticky; above-consensus growth and inflation risks",
+      "body": "Multiple macro houses (Piper Sandler, PSC) converge on a 2027 outlook of broadening U.S. economic activity with persistently sticky inflation. Consensus real GDP at +2.3% with 2.3% slowdown, nominal GDP at 4.5% vs. a possible 6% scenario, and core PCE at 2.5% vs. the 2% Fed target. Capex consensus at 4.5% with AI slowdown concerns as the key swing factor. JPM global capex nowcaster ticked down to 8.9% annualized in 4Q26 from 9.6% in 3Q26, with G-3 shipments collapsing to 4.5% from 16.8%.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a26576003b7f350",
+        "gmail:1a265d62debbbddb"
+      ]
+    },
+    {
+      "title": "52-week lows widen: NVDA -32% from high, GOOGL -19%, NOW -54%, UBER -28%; breadth 171 lows vs 21 highs",
+      "body": "The selloff extended to broad market lows with 171 stocks hitting 52-week lows versus only 21 highs out of 192 total. High-profile names at 52-week lows include NVDA (down 32.2% from high), NOW (down 54.3%), CEG (down 37.1%), CRDO (down 45.0%), and FIG (down 60.0%). Finance sector disproportionately affected with 79 lows; Technology Services with 18.",
+      "tickers": [
+        "NVDA",
+        "GOOGL",
+        "NOW",
+        "UBER",
+        "CEG",
+        "CRDO",
+        "FIG"
+      ],
+      "source_item_ids": [
+        "gmail:1a265a2600e5aab9"
+      ]
+    },
+    {
+      "title": "AI cybersecurity threats escalating; post-quantum cryptography timeline under congressional scrutiny",
+      "body": "House hearings flagged AI-enabled cyberattacks as a near-certain near-term risk, with CrowdStrike reporting nation-state groups using agentic frameworks like Chinese-developed Artex to attack hundreds of organizations in two months. Dragos discovered TURNTAG, the 10th known OT malware built with AI, which disrupted >100 U.S. water utilities. Anthropic and OpenAI models found weaknesses in cryptographic math, prompting lawmakers to question whether the 2030 post-quantum deadline is fast enough; NSA has put the timeline on a defined horizon.",
       "tickers": [
         "META",
         "AMZN",
         "GOOGL"
       ],
       "source_item_ids": [
-        "gmail:1a26457e071ec691",
-        "gmail:1a264fa041f0500c"
+        "gmail:1a26594ece7db90c",
+        "gmail:1a2657829bb06299"
       ]
     },
     {
-      "title": "Cyber sector outperformed 68% YTD; Jefferies & JPM both upgrade NET to Buy on agentic AI tailwind",
-      "body": "Jefferies upgraded Cloudflare to Buy from Hold with a street-high $500 PT (51% upside), citing Workers and AI product inflection, new CRO, and POF consumption revenue. Jefferies' 2027 cyber playbook favors platform vendors (PANW $550 PT, CRWD $300 PT) and identity providers (OKTA $260 PT, RBRK $145 PT) as earliest agentic AI beneficiaries; cyber budget growth is expected to accelerate 2pts to 12% in 2027. Cyber coverage is up 68% avg YTD 2026, outperforming IGV by ~72pts.",
+      "title": "Data center regulatory headwinds broadening: state moratoriums, PUCT review, Toronto/Australia restrictions",
+      "body": "Regulatory pressure on AI data centers is mounting on multiple fronts: 52 Texas data center bills filed with two proposing two-year statewide moratoriums on facilities \u226520 MW; Toronto imposed a one-year ban on data centers >5,000 SF in certain zones; Australia requiring data centers \u226515 MW to match 100% annual electricity with renewables. Texas grid operator separately postponed 18 AI data center projects citing lack of customers. Applied Digital raised $1.49B in senior secured notes at 95% par/8.5% coupon reflecting broader financing market concerns.",
       "tickers": [
-        "NET"
+        "DLR",
+        "WULF",
+        "IREN",
+        "CORZ",
+        "HUT"
       ],
       "source_item_ids": [
-        "gmail:1a263db4bb46b4d8",
-        "gmail:1a26547b29653966"
+        "gmail:1a265e8d9109fd1e",
+        "gmail:1a2656d4e7edd71e"
       ]
     },
     {
-      "title": "TSMC November revenues +64% YoY; SK Hynix positive on 2027 DRAM/HBM; Samsung confident in HBM growth",
-      "body": "TSMC reported November revenues up 64% YoY, confirming robust AI infrastructure demand at the leading edge despite broader semi weakness. SK Hynix offered a positive 2027 DRAM outlook with HBM margin uplift, and Samsung expressed confidence in HBM growth amid memory tightness. These data points are seen as potential stabilizers for the AI semiconductor narrative heading into AVGO and MU earnings next week.",
+      "title": "Housing market deteriorating: existing home sales -6.2% m/m to 16-year low; luxury demand weakest link",
+      "body": "Existing home sales fell 6.2% m/m in November to 3.49M, the lowest in 16 years, as mortgage rates moved from mid-6% to mid-7%. Toll Brothers noted a meaningful slowdown in buyer demand. RH's sharp guide-down (Q4 revenue guidance cut from +16\u201321% to +7\u20139%; EBITDA margin from ~21% to ~12%) confirmed luxury housing weakness is feeding through to discretionary demand, with management turning more promotional.",
+      "tickers": [
+        "RH"
+      ],
+      "source_item_ids": [
+        "gmail:1a265e2270a60449",
+        "gmail:1a2654c67b6643cc"
+      ]
+    },
+    {
+      "title": "Goldman 2027 market themes: AI is primary trade AND central risk; data center regulation is top post-midterm policy concern",
+      "body": "Goldman's December investor survey identifies AI as both the dominant investment theme and the key downside risk for 2027. Investors are fading geopolitical risk with broadly bullish sentiment, while crude oil bearishness hit record levels in the survey. Data center regulation is flagged as the top post-midterm policy concern, and the monetary policy path/2028 election cycle create additional uncertainty around 2027 market positioning.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a26524fa66f4fab",
-        "gmail:1a264e16ad1c7fba"
+        "gmail:1a2658f9a45c29e5",
+        "gmail:1a265a68cc3f162e"
       ]
     },
     {
-      "title": "Broadcom FY26 AI semiconductor revenue +245% YoY to $22.3B; FY27 AI guidance raised to $125B",
-      "body": "Broadcom reported Q4/FY26 results with AI semiconductor revenue of $22.3B, up 245% YoY, and raised its FY27 AI guidance to $125B. RBC upgraded Celestica to Outperform ($450 PT) on the Broadcom read-through. Despite the strong print, GS notes Broadcom is trimming FY29 EPS estimates by 12% due to limited visibility into AI infrastructure buildouts and tight data center capacity. AVGO was the only gainer in S5INFT on Thursday (+1.9%).",
-      "tickers": [
-        "AVGO"
-      ],
+      "title": "Equity flows remain positive ($9.9B global inflows week of Dec 9) despite selloff; AI short interest building in high-multiple names",
+      "body": "Despite the broad selloff, global equity inflows totaled $9.9B for the week ended December 9. AI short positioning remains contained overall but short interest has rotated into higher-valuation names with elevated short risk. Hedge fund positioning is characterized as more moderate, with selling showing exhaustion at only 1.3-sigma supply levels.",
+      "tickers": [],
       "source_item_ids": [
-        "gmail:1a265351826ec143",
-        "gmail:1a26431cea66d66a"
+        "gmail:1a265e2270a60449",
+        "gmail:1a26558ce9f14f5d"
       ]
     },
     {
-      "title": "Software buyers' strike deepens: NOW down 8 of last 9 sessions; ADBE cuts FY27 ARR growth to just 3%",
-      "body": "The enterprise software malaise is broadening: Salesforce faced customer backlash on Claude pricing, Adobe missed sales expectations on AI competition and cut FY27 ARR growth to just 3%, and NOW is back near SaaSpocalypse lows. The Wolfe All-SaaS index trades at 5.8x FY+2 EV/Sales with ORCL at a steep 3.8x CY27 EV/revenue discount to sector 5.8x average due to neocloud hesitancy and China export concerns. ORCL and MU earnings next week (Dec 14/17) are viewed as key to stabilizing the AI software narrative.",
+      "title": "Week ahead: FOMC dot plot reverberations, international CB decisions, PPI/PMI data, AI chip export testimony",
+      "body": "Key events for the Dec 14\u201318 week include ORCL earnings Monday, MU/NKE Thursday, CCL Friday; PPI Tuesday; PMIs Wednesday; BoE, ECB, and BoJ rate decisions Thursday alongside Commerce Secretary Lutnick's testimony on AI chip export controls. December 17 PUCT meeting on ERCOT Batch Zero energization is a critical catalyst for data center/power stocks. Markets also monitoring the continuing resolution through March 19 after Senate agreed to avert shutdown.",
       "tickers": [
         "ORCL",
-        "ADBE",
-        "MU"
+        "MU",
+        "NVDA",
+        "CEG",
+        "VST"
       ],
       "source_item_ids": [
-        "gmail:1a265053de1a653a",
-        "gmail:1a264e16ad1c7fba"
-      ]
-    },
-    {
-      "title": "US big banks near bear territory after CPI data; Fed finalizes capital rules 4-3 with modest relief",
-      "body": "BAC, KEY, and TFC hit 52-week lows following the CPI print, pushing the banking sector near bear territory. The Fed finalized capital rules with a 4-3 vote; the relief was described as modest, with regional banks still trading at just 9x 2027E P/E vs. 12-18x in 2016-2019. Morgan Stanley upgrades CFG and MTB to OW, expecting TCE/TA targets above 7% as regulatory capital constraints ease. Treasury yields: 2yr at 4.734% (-3.7bps), 10yr at 4.903% (-2.6bps).",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a264f110b6208d6",
-        "gmail:1a2654736fa3a083"
-      ]
-    },
-    {
-      "title": "JPMorgan 2027 outlook: most clients bullish on SPX (5-15% up) but unwilling to add exposure in December",
-      "body": "JPM's trading desk notes clients are broadly bullish on the 2027 SPX outlook (consensus 5-15% upside) but are reluctant to add exposure in December given positioning and macro uncertainty. JPM sees early 2026 comps more likely than a 2018 Q4 scenario, and expects dispersion in Tech with broadening in large-caps contingent on AVGO/ORCL earnings shifting NVDA concerns to idiosyncratic. Piper Sandler's macro webinar flags the key 2027 debate: nominal GDP at 6% vs. consensus 4.5%, with AI slowdown as the key capex risk.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a264e16ad1c7fba",
-        "gmail:1a264fb85fa27d09"
-      ]
-    },
-    {
-      "title": "Middle East geopolitical relief: oil supply intact, Iran-US resolution expected H1 2027",
-      "body": "Analyst commentary frames the Iran-US conflict as heading toward diplomatic resolution by Q2 2027, driven by Democratic Congressional opposition to offensive war funding via NDAA/War Powers resolutions and Iran's acute domestic energy crisis. Crude is flowing at pre-war levels through the Strait of Hormuz; Brent has been below $90 for over a month. Iran is unlikely to escalate to GCC onshore infrastructure attacks given Chinese anger and regional retaliation risk.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a264f7fa2e6c41a",
-        "gmail:1a264ca9f73ef959"
-      ]
-    },
-    {
-      "title": "IBM Quantum Day: $5B annual book of business by 2030; post-quantum cryptography a 3-4 year IT budget tailwind",
-      "body": "IBM outlined a path to $5B annual quantum book of business by 2030 with 50-75% conversion rates and a $850B TAM. Post-quantum cryptography (PQC) could represent 2.5-5% of annual IT budgets, representing a 3-4 year tailwind for IBM specifically via separate licenses for cryptographic discovery and certificate management. For most other vendors (NET, AKAM), PQC support comes through existing maintenance contracts with limited direct monetization.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a265351826ec143",
-        "gmail:1a2651e59789f5d8"
-      ]
-    },
-    {
-      "title": "France invoking Article 49.3 up to 7x to force 2027 budget; deficit target held at 5% despite 0.5% growth",
-      "body": "The French government will use constitutional Article 49.3 multiple times over the coming two weeks to bypass parliament and pass the 2027 budget. No-confidence motions are expected but unlikely to succeed as National Rally is unlikely to vote with Socialists and LFI. France is maintaining its 5% deficit target for 2027 despite a likely 0.5% growth forecast, implying further consolidation measures ahead. PM Lecornu conceded pension indexation to inflation in 2027 to secure National Rally acquiescence.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2653f2f414f724"
+        "gmail:1a266003c78d56c7",
+        "gmail:1a2658e2a9b66abe"
       ]
     }
   ]
