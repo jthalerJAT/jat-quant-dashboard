@@ -1,206 +1,217 @@
 {
-  "digest_type": "premarket",
-  "digest_dt": "2026-12-15T08:30:00-05:00",
-  "saved_at": "2026-12-15T13:45:51.175428+00:00",
+  "digest_type": "midday",
+  "digest_dt": "2026-12-15T12:00:00-05:00",
+  "saved_at": "2026-12-15T17:16:23.433181+00:00",
   "bullets": [
     {
-      "title": "Futures rebound +0.8-1.0% on ORCL beat and NET AI mega-deal",
-      "body": "S&P 500 futures rose ~55-58pts (+0.83%) and Nasdaq futures +1.0% pre-market Tuesday after Oracle's blowout IaaS print and Cloudflare's $8.6B AI deal. This follows Monday's selloff where SPX closed below 7000, NDX fell -1.37%, and cyclicals underperformed defensives by -2.2%.",
+      "title": "Fed likely hiking Jan/Mar/Apr; core PCE tracking 0.25% after hot PPI print",
+      "body": "November supercore PPI rose 0.36% m/m vs 0.2% consensus, pushing core PCE tracking up to 0.23-0.25% m/m. Morgan Stanley revised their core PCE forecast to 0.25% from 0.18% and now expects Fed hikes in January, March, and April to reach a 4.75-5.0% terminal rate. Year-over-year core PCE is expected to accelerate to 3.36% from 3.26%, with 53.6% of PCE categories now projected above 3% y/y inflation.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a279db0769cbc72",
-        "gmail:1a279da92b5c7330"
+        "gmail:1a27a1900867cfca",
+        "gmail:1a27a1fa3f6752e2"
       ]
     },
     {
-      "title": "ORCL +6% pre-market: IaaS +146% YoY, $42B new contracts signed, but FCF deeply negative",
-      "body": "Oracle F2Q revenue $22.09B beat consensus $21.3B by 4%; IaaS grew 146% YoY vs ~123% expected; cloud overall +80% YoY. F3Q guided +36-40% revenue growth and +77-83% cloud growth. However, capex ran $30.8B (~$10B above consensus), FCF was -$24.4B, and RPO declined $26B QoQ primarily on China regulatory contract removals. FY27 guidance was reaffirmed (not raised), implying Q4 deceleration; analysts cut PTs with BMO going $195\u2192$135, Stifel $200\u2192$160, while Wells Fargo holds $250.",
+      "title": "JPM cuts S&P 500 PT to 7700; macro regime worst for equities as cross-asset signals deteriorate",
+      "body": "JPMorgan lowered its 2027 S&P 500 EPS estimate to $415 and price target to 7,700, citing monetary policy as the dominant risk. Cross-asset signals have deteriorated \u2014 defensive rotations, dollar at cycle highs, copper down 3% to fresh lows, HY spreads widening, and 2s10 curve flattening. Momentum/AI Upstream/Nasdaq are down 30-43% from peaks vs S&P -10%, with market leverage unwinding from 100th percentile to below 40th percentile \u2014 a reversal comparable only to 1987 since the 1950s.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a279fc7bf4f161f",
+        "gmail:1a27a1a239c85a4a"
+      ]
+    },
+    {
+      "title": "22V Monte Carlo: 72.5% odds S&P ends 2027 higher, but 88% chance of -10% correction in 1Q27",
+      "body": "22V's 50,000-path Monte Carlo simulation projects S&P 500 mean of 8,062 / median of 7,916 by end-2027 (~14% upside), but flags an 88% probability of a -10% correction in 1Q27 and a 25% probability of a -20% bear market drawdown. Two simultaneous liquidity drains are identified: Fed raising cost of money (rates to 4.6% by end-2027) and AI raising cost of certainty via regulation and geopolitical risk. Only Google, Amazon, Meta, and SpaceX can fund AI spending largely from operating cash flow; weaker-balance-sheet AI borrowers face credit stress.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a27a1935964667d",
+        "gmail:1a27a1108c884184"
+      ]
+    },
+    {
+      "title": "AI chip efficiency gains (2-3x) could make 2027 capex cuts a bullish surprise, not a bearish one",
+      "body": "Multiple sources flag that ~25GW of new 2027 compute capacity could achieve 50-75GW equivalence via 2-3x efficiency gains from new NVIDIA hardware, AWS Trainium, and Microsoft/Meta chips. Critically, efficiency-driven capex cuts differ from demand-driven cuts: they would be positive for Risk On factors, EPS Momentum, and companies leveraging AI for profitability, while accelerating hyperscaler FCF conversion. Anthropic is rallying ~45% month-over-month even as data center stocks face pressure, consistent with strong underlying AI demand.",
+      "tickers": [
+        "NVDA",
+        "MSFT",
+        "META"
+      ],
+      "source_item_ids": [
+        "gmail:1a27a1108c884184",
+        "gmail:1a27a1935964667d"
+      ]
+    },
+    {
+      "title": "AI regulation accelerating: coordinated slowdowns and legislative action expected January 2027",
+      "body": "Anthropic CEO is advocating 60-90 day waiting periods before deploying more powerful models with mandatory government blocking authority; OpenAI is proposing shared capability thresholds; Microsoft's Brad Smith advocates legal restrictions on dangerous AI capabilities. Significant legislative activity is expected starting January 2027, focused on coordinated slowdowns rather than unilateral pauses. China's willingness to participate in international coordination is expected to increase the debate over the next 3-6 months.",
+      "tickers": [
+        "MSFT",
+        "GOOGL"
+      ],
+      "source_item_ids": [
+        "gmail:1a27a524aabc0626"
+      ]
+    },
+    {
+      "title": "NVDA halts China chip shipments; export controls tightening under revised MATCH Act",
+      "body": "NVIDIA has halted compliant AI-chip shipments to China and suspended RTX Pro 5500 deliveries under new export rules. The revised MATCH Act introduces two-tier tool controls with substantial downside risk to China WFE forecast; Chinese SPE OEMs face near-term headwinds from anti-stockpiling requirements. Eight shareholder lawsuits filed against NVDA since November, though regulatory fines are expected without ancillary impact per Morgan Stanley. Lutnick refused to share private Trump conversations during an NVDA congressional hearing.",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_item_ids": [
+        "gmail:1a27a1eddfe1ac9a",
+        "gmail:1a279f59995f6c5e"
+      ]
+    },
+    {
+      "title": "NVDA extends BNPL-style payment terms to AMZN (364 days) and META (90 days) to shore up dominance",
+      "body": "NVIDIA extended 364-day payment terms to Amazon and 90-day terms to Meta for advanced GPU deliveries, versus standard near-delivery terms for other customers. This is interpreted as a strategic move to shore up market dominance with key hyperscaler customers. XLK 1-month implied vol is at the 95th percentile (35.8), already 19 points below realized vol (54.8), signaling elevated AI buildout uncertainty in options markets.",
+      "tickers": [
+        "NVDA",
+        "AMZN",
+        "META"
+      ],
+      "source_item_ids": [
+        "gmail:1a27a1050cc57cea",
+        "gmail:1a279fe01148cfc5"
+      ]
+    },
+    {
+      "title": "ORCL +5% after-hours: OCI +146%, $42B new bookings, FY27 targets intact but FCF negative",
+      "body": "Oracle reported Q2 revenue +38% YoY to $22.1B with a 4% beat; OCI grew 146% driven by the Abilene data center coming online ahead of schedule and accelerated GPU deliveries. The company booked $42B in new cloud contracts and replaced China-related RPO cancellations with similar or better terms; RPO declined to $638B (-$26B q/q) due to those China removals. FCF was clocked by pulled-forward capex; ORCL expects -$5B FCF in 2H but reaffirmed FY27 revenue, EPS, and capex guidance, implying potential 4Q deceleration risk.",
       "tickers": [
         "ORCL"
       ],
       "source_item_ids": [
-        "gmail:1a279aa6bd939f1e",
-        "gmail:1a2795b4571922d0"
+        "gmail:1a27a1f9733502be",
+        "gmail:1a27a0c60af57b1c"
       ]
     },
     {
-      "title": "NET +~6% pre-market: $8.6B 7-year AI mega-deal with ~2x better capex economics than AKAM/Anthropic",
-      "body": "Cloudflare announced a 7-year $8.6B+ agreement with a leading US AI lab ($7.9B CPU compute + $750M cloud services), requiring only $2.3B capex \u2014 roughly half the capex per MW vs Akamai's Anthropic deal ($11.6B, $5.5B capex), implying ~2x+ IRR. NET raised Q4 revenue guidance by $30M to $875-876M (a 3.5% raise with two weeks left in quarter), though the deal itself contributes minimally to Q4; bulk of the raise is from core business acceleration. JPM raised PT to $435, Citi to $400, Piper to $418, Mizuho to target, all citing accretive long-term operating margins.",
-      "tickers": [
-        "NET"
-      ],
-      "source_item_ids": [
-        "gmail:1a279278e8da0c5f",
-        "gmail:gmail:1a279e38ce0b3a4b"
-      ]
-    },
-    {
-      "title": "NVDA extends AMZN 364-day payment terms on AI chips; halts compliant chip deliveries to China",
-      "body": "Nvidia is allowing Amazon up to 364 days to pay for its most advanced AI chips (vs. 90 days for Meta) amid AI infrastructure financing stress. Simultaneously, NVDA has paused deliveries of L20, RTX Pro 5000, RTX Pro 6000D chips to China and canceled the December RTX Pro 5500 rollout \u2014 linked to Busan Agreement expiry on January 10, 2027 and expected hawkish posture from new Congress.",
-      "tickers": [
-        "NVDA"
-      ],
-      "source_item_ids": [
-        "gmail:1a279be4d7e5371e",
-        "gmail:1a2799ce150619e3"
-      ]
-    },
-    {
-      "title": "Goldman cuts 2027 GDP forecast to 2.0%, raises recession odds to 20% on AI investment pullback",
-      "body": "Jan Hatzius lowered Q4/Q4 2027 GDP growth 0.3pp to 2.0% and raised 12-month recession probability from 15% to 20%, citing AI investment pullback and 100bp financial conditions tightening. Baseline assumes nominal AI spending rises $500B in 2027 and $250B in 2028; moderate downside assumes +$300B and -$50B respectively, with AI contributing only 0.2pp to measured GDP. GS still forecasts +21% S&P 500 EPS growth in 2027 and expects one final Fed hike in March followed by cuts in late 2027/early 2028.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a279cb5c50b8677"
-      ]
-    },
-    {
-      "title": "Fed raised to 4.00-4.25%; 2s10s at ~12bps signals bond market skepticism of further tightening",
-      "body": "The Fed has raised rates to 4.00-4.25% with projections for two or three additional hikes in 2027, but the 2s10s spread has narrowed to ~12bps suggesting bond market doubt. Morgan Stanley characterizes this as 'peak hawkishness confirmed,' while Hedgeye flags SPY/Russell/NASDAQ drawdowns of -11%, -15%, -16% from cycle peaks and bullish long-term bonds.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a278e7544642dba",
-        "gmail:1a2795a99089a92b"
-      ]
-    },
-    {
-      "title": "Semis sector down 39% from June peak, trading at 15x '28E PE; UBS cuts 2028 revenue forecast",
-      "body": "UBS revised 2028E global semis revenue down 2% to $2.66tn (+10% YoY) on NAND weakness (-24% YoY in 2028E) and China hyperscaler SSD procurement cuts. The sector is 39% off June peaks and 30% QTD. UBS sees limited growth in 2028 (models ~50GW new AI capacity vs ~68GW implied by semis revenue) and prefers Memory Semis and Semiscap. Retail outflows hit a record $919M weekly in tech \u2014 largest since August 2013 \u2014 led by NVDA ($241M), MSFT ($100M), AAPL ($69M), MU ($66M).",
+      "title": "Sector breadth: 197 new 52-week lows vs 22 highs; NVDA/HUBS/UBER down 30-56% YTD",
+      "body": "StreetAccount flagged 219 stocks hitting 52-week highs or lows on Dec 15, with 197 hitting lows versus only 22 highs \u2014 a heavily skewed ratio. NVDA is at a 52-week low, down 30% YTD; HUBS is down 55.6%; UBER is down 30.7%. Finance sector leads new lows with 84, while DIS bucked the trend hitting a 52-week high at +19.1% YTD.",
       "tickers": [
         "NVDA",
-        "MU"
+        "HUBS",
+        "UBER",
+        "DIS"
       ],
       "source_item_ids": [
-        "gmail:1a279bf7f7917f4e",
-        "gmail:1a279740449709ef"
+        "gmail:1a27a3b0551e800e"
       ]
     },
     {
-      "title": "Piper Sandler initiates 6 optical interconnect names at OW; TAM doubles to 2030 with 47% EPS CAGR",
-      "body": "Piper initiates AAOI, ALAB, COHR, CRDO, MTSI at Overweight (top pick: COHR for laser capacity expertise) with targets of $45, $220, $330, $115, $275 respectively. Optical interconnect TAM expected to double by 2030 as copper gives way to optical; Piper models ~47% EPS CAGR through 2030 at ~18x P/E valuations.",
+      "title": "Data center / AI infrastructure capex cycle intact: Barclays upgrades DLR and EQIX to OW",
+      "body": "Barclays upgraded Digital Realty (DLR) to Overweight with a $299 target and Equinix (EQIX) to Overweight with a $1,164 target amid continued AI-driven data center demand. Morgan Stanley projects data center capacity to grow at ~20% CAGR to exceed 300GW by 2030, naming EQIX as Top Pick. Regional pushback in Arizona and Texas from opponents citing environmental/water concerns is seen more likely to delay than cancel projects, potentially extending the AI capex cycle.",
       "tickers": [
-        "COHR",
-        "CRDO",
+        "DLR",
+        "EQIX"
+      ],
+      "source_item_ids": [
+        "gmail:1a27a004298f6e3e",
+        "gmail:1a27a34de0a7daa5"
+      ]
+    },
+    {
+      "title": "Memory prices face -12% / -30% decline in 2028-29 as supply outpaces demand",
+      "body": "Omdia forecasts commodity DRAM prices peak in 2027, then decline -12% in 2028 and -30% in 2029 as supply outpaces demand. Server DDR4 spot prices are already down -40% from peak. This is the primary medium-term overhang for MU; Morgan Stanley lowered their MU PT to $1,080 on reduced multiple but maintained Overweight, noting downturn anxiety is priced in with the stock 37% below highs and trading below 4x NTM EPS.",
+      "tickers": [
+        "MU",
+        "SNDK"
+      ],
+      "source_item_ids": [
+        "gmail:1a27a1050cc57cea",
+        "gmail:1a27a1eddfe1ac9a"
+      ]
+    },
+    {
+      "title": "Wolfe: SMID cap January bounce trade as tax loss selling reverses; AI and oil key 2027 themes",
+      "body": "Wolfe Research sees tax loss selling reversing in coming weeks, positioning SMID cap underperformers for seasonal January effect outperformance. The base case is oil prices continue falling through 2027, supporting consumer and manufacturing relief. AI spending remains strong, with hyperscaler 4Q EPS guidance expected to set the tone for the AI narrative in 2027.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a27a54d531c736d"
+      ]
+    },
+    {
+      "title": "JPM semis 2027 outlook: SOX bottom expected 1H27; AVGO, ALAB, KLAC top picks on AI/WFE",
+      "body": "JPM's Harlan Sur notes the 2H26 SOX selloff of ~40% was driven by multiple compression, not fundamental deterioration, and expects a group bottom in 1H27. AVGO's FY27 AI revenue estimate was raised to $125B with a new $20B buyback; ALAB's Scorpio fabric switches are now above $1B annualized run-rate. Custom ASICs, AI networking, and semi cap equipment offer the best multi-year AI spend visibility, with analog/EDA serving as lower-beta complements.",
+      "tickers": [
+        "AVGO",
         "ALAB",
-        "AAOI",
-        "MTSI"
+        "MTSI",
+        "TXN"
       ],
       "source_item_ids": [
-        "gmail:1a279d16e73c4938"
+        "gmail:1a279f51c52f3bc0"
       ]
     },
     {
-      "title": "JPM 2027 Software Outlook: Infrastructure SW (MSFT, NET top picks) outperforms in 1H; App SW AI monetization in 2H",
-      "body": "JPM sees Infrastructure Software (9.3x median EV/FTM, 25% revenue growth) outperforming Application Software (3.4x EV/FTM, 9.7% growth) in 1H27. MSFT added to AFL at $625 PT (21x CY27 P/E, de-rated from 27x on frontier model concerns JPM calls overblown). IT budgets accelerating from 4.3% to 5.6% in 2027; NRR recovered to 111.5% led by SNOW (129%), NET (122%).",
+      "title": "NET secures $8.6B, 7-year AI infrastructure deal; capex structure ~2x more efficient than AKAM's ANT deal",
+      "body": "Cloudflare signed an $8.6B, 7-year CPU agreement (comprising $7.9B contract plus $750M+ prepaid cloud services) with a leading US AI company, with 45% of initial capacity expected online by end of Q2 FY27. DA Davidson analysis notes NET's deal required ~$2.3B capex vs AKAM's $5.5B on an $11.6B/7-year Anthropic deal, implying NET's IRR is roughly 2x+ AKAM's \u2014 the first real comp to benchmark CPU deal economics.",
       "tickers": [
-        "MSFT",
         "NET"
       ],
       "source_item_ids": [
-        "gmail:1a27934ee49d698c",
-        "gmail:1a279282e854e737"
+        "gmail:1a27a28c849f3a41",
+        "gmail:1a27a1f9733502be"
       ]
     },
     {
-      "title": "22V models S&P 500 at ~7916 median by end-2027 (+14%), but 88% probability of -10% correction en route",
-      "body": "22V Research sees 72.5% probability the S&P 500 ends 2027 higher, median target 7916 (~14% upside from current), with >50% odds of a >10% gain. However, 88% probability of at least a -10% correction during the year; 25% chance of bear market; current ERP of 4.13% is near lower end of two-decade range vs. 5.1% median, suggesting 7% gap to intrinsic value.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a279c99fc37779d"
-      ]
-    },
-    {
-      "title": "Wolfe 2027 SaaS outlook: IGV -8% YTD vs S&P +3%; favor AI infrastructure over horizontal SaaS",
-      "body": "Wolfe's All-SaaS index trades at 5.5x FY+2 EV/Sales vs Security at 9.5x and Vertical at 6.1x. IGV returned -8% YTD vs S&P 500 +3%. Top picks ANT, SNPS, IOT; strategy is to own AI infrastructure, hide in Vertical SaaS while AI labs compete with horizontal software. Anthropic projected to add ~half as much revenue as all 63 names in coverage combined.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2799b0cee8fa8e"
-      ]
-    },
-    {
-      "title": "GOOGL launches free Gemini Agent; OpenAI debuts Skydive 10x faster computer interface",
-      "body": "Google rolled out Gemini Agent free in US, Canada, Australia, and South Korea \u2014 merging chat and proactive task management across Gmail, Calendar, Drive, and Photos \u2014 with competitive advantages in Android/Workspace ecosystem. OpenAI simultaneously released Skydive, a voice/text computer interface 10x faster than current ChatGPT computer use, rolling to Pro/Business users globally; positioned as gateway to an OpenAI hardware launch expected in 2027.",
+      "title": "IPP sector: TLN/CEG consensus favorites; TLN/VST could buyback ~50% of market cap by 2030",
+      "body": "Morgan Stanley upgraded XEL and PNW to Overweight and downgraded LNG to Equal Weight after a 33% rally. CEG and TLN remain consensus favorites among IPPs; TLN supported by recent bilateral capacity deal. Texas power uncertainty persists around ERCOT data center energization and Batch Zero legislative timeline. TLN and VST could each buyback ~50% of their market cap through 2030 if cash flows are fully allocated to repurchases.",
       "tickers": [
-        "GOOGL"
+        "TLN",
+        "CEG",
+        "VST"
       ],
       "source_item_ids": [
-        "gmail:1a279acea244b3ef"
+        "gmail:1a27a122f61d3f91"
       ]
     },
     {
-      "title": "Busan Agreement expires Jan 10 \u2014 NVDA China pause signals looming tech decoupling risk",
-      "body": "The Busan Agreement, which allowed U.S. access to Chinese rare earths and limited Chinese access to U.S. tech, expires January 10, 2027. The new Congress is expected to take a hawkish stance, raising de-coupling risk. NVDA's immediate pause of compliant AI-chip deliveries to China is seen as the first signal of post-Busan friction.",
+      "title": "US-India trade deal announced; bipartisan AI regulation bill introduced in Senate",
+      "body": "The US reached a trade agreement with India targeting $500B in bilateral trade by 2030. Separately, senators introduced a bipartisan bill to regulate advanced AI, adding to the legislative pipeline alongside the revised MATCH Act tightening semiconductor export controls. The House Rules committee also advanced a $1.15T NDAA.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a279f6c68c379fd"
+      ]
+    },
+    {
+      "title": "ADP weekly hiring near stall: +1.25k 4-week avg, fourth consecutive week of deceleration",
+      "body": "ADP data for the 4 weeks ending November 28 showed US private employers adding an average of only +1,250 jobs per week, down sharply from +12k prior \u2014 the fourth consecutive week of deceleration. The survey covers ~26 million private workers and excludes federal employment.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a27a040e535fc0b"
+      ]
+    },
+    {
+      "title": "Energy: WTI near 4-month lows; China crude demand weak; OPEC+ quota uncertainty on Iran war",
+      "body": "WTI fell 0.5% to $77.16 and Brent -0.7% to $84.17, both approaching 4-month lows. China November crude processing fell 3.1% y/y to 14.35M bpd with stockpile builds at the largest since December 2025. Saudi Energy Minister stated OPEC+ quotas won't be set until Gulf security disruptions from the Iran war are resolved. Oil sector broadly weak in both Canadian and US pre-market trading.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a279f2357d6f3f0"
+      ]
+    },
+    {
+      "title": "Meta fined $300M by France for ad dominance abuse; CMA orders WhatsApp rival AI access",
+      "body": "France's competition watchdog fined Meta nearly $300M for abusing its dominant position in online advertising. Separately, the UK CMA issued an order requiring Meta to allow rival AI agents access to WhatsApp. META was up +2% in pre-market on the CMA news and +10% in the recent period reviewed by Morgan Stanley, now trading at 24x 2026 EPS versus AMZN/GOOGL at 19x/14x.",
       "tickers": [
-        "NVDA"
+        "META"
       ],
       "source_item_ids": [
-        "gmail:1a2799ce150619e3"
+        "gmail:1a27a5c1a876baa6",
+        "gmail:1a27a3a67ecca83a"
       ]
     },
     {
-      "title": "Asia equities in crash mode: Japan -20% from June, South Korea -45% in Q4, Taiwan -17% past month",
-      "body": "Hedgeye flags a deepening Asia crash with Japan -20% since June, South Korea -45% in Q4, and Taiwan -17.3% over the past month. AI trade is also under pressure in Asia and Europe amid concerns about financing risks, peak demand, capex uncertainty, and AI monetization doubts. High Yield spreads are blowing out to cycle wides.",
+      "title": "Global equity positioning weakening; fixed income now a stronger flow competitor at 10Y ~5%, HG ~6-7%",
+      "body": "Global equity positioning weakened last week with new short positioning dominating flows, per Citi. JPMorgan notes fixed income is becoming a stronger flow competition: US 10-year yields sit at ~5%, investment-grade credit at ~6-7%, and EM at ~8-9%, versus an equity earnings yield of ~6%. Low Vol crowding has risen from the 0th percentile in June to ~45th percentile, trading at ~5x valuation premium, reducing its ability to insulate the index.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a2795a99089a92b",
-        "gmail:1a27994edd6c3e8e"
-      ]
-    },
-    {
-      "title": "China Nov retail sales +0.5% YoY miss; domestic demand broadly soft into pre-CNY season",
-      "body": "China November retail sales grew only 0.5% YoY, below consensus 0.8%; online sales fell 2.4% YoY in Oct-Nov despite Double 11 promotions. CPI-PPI spread remained wide at -4.7%, pressuring margins. Property investment -22.1% YoY, fixed asset investment -8.9%. JPM warns of further earnings cuts around 4Q previews and FY27 outlooks for China Consumer sector.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a278fee67f5f31a",
-        "gmail:1a278e7544642dba"
-      ]
-    },
-    {
-      "title": "MU earnings Thursday; memory chip prices seen declining in 2028 as capacity outpaces demand",
-      "body": "Micron reports Thursday after close (consensus EPS $38.25, revenue $61.75B). UBS and Jefferies flag memory chip prices expected to fall from 2028 as supply outpaces demand, potentially slowing AI infrastructure spend. DRAM seen +76% YoY in 2027E but only +23% in 2028E; NAND -24% YoY in 2028E.",
-      "tickers": [
-        "MU"
-      ],
-      "source_item_ids": [
-        "gmail:1a279950ccd1e01d",
-        "gmail:1a279be4d7e5371e"
-      ]
-    },
-    {
-      "title": "Wolfe downgrades SPOT to Peer Perform and VZ to Underperform; CMCSA upgraded to OW at JPM and Wolfe",
-      "body": "Wolfe downgrades Spotify (28x NTM EBITDA, 38x P/E seen as demanding with 2027 upside uncertain) to Peer Perform and Verizon to Underperform ($46 PT, -4.8% downside) citing spectrum auction capex ~$20B, broadband price war, and 6.6x EBITDA premium vs peers. CMCSA upgraded to OW at both JPMorgan ($34 PT, 30% upside) and Wolfe, with investors eyeing NBCU spinout unlock in mid-2027.",
-      "tickers": [
-        "SPOT",
-        "VZ",
-        "CMCSA"
-      ],
-      "source_item_ids": [
-        "gmail:1a2795dee664f310",
-        "gmail:1a27961e1fe8b38a"
-      ]
-    },
-    {
-      "title": "ANT Nasdaq-100 inclusion Dec 18 expected to drive $18.67B indexer demand (~153M shares)",
-      "body": "JPM estimates Anthropic's Nasdaq-100 inclusion on December 18 will require ~$18.67B in forced indexer buying (~153.4M shares), which JPM expects will offset pressure from upcoming lock-up expirations. 4Q26 revenue expected to exceed consensus; largest lock-up expiry occurs after FY26 earnings. JPM maintains OW at $175 PT vs $123 current.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a27928be6a848b7"
-      ]
-    },
-    {
-      "title": "WTI near 4-month lows at ~$77; OPEC+ quota uncertainty as Iran war disrupts Gulf production",
-      "body": "WTI fell 0.5% to $77.16 and Brent -0.7% to $84.17, both near 4-month lows. Saudi Arabia's Energy Minister stated OPEC+ production quotas won't be set until Gulf disruptions from the Iran war are resolved. Additional supply disruption: Ukrainian drones hit Russia's Druzhba pipeline facility; an inbound LNG tanker was struck by an unidentified object in the Strait of Hormuz.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a279c4829809b30"
-      ]
-    },
-    {
-      "title": "10-year yield +2bps to 4.87%; market regime: momentum/growth/SaaS outperforming mega-cap/unprofitable tech",
-      "body": "The 10-year yield ticked up 2bps to 4.87% pre-market. Within equities, recent market themes show momentum, growth, and SaaS outperforming while mega-cap tech and unprofitable tech underperformed. NDX volumes running 8% below average with little directional conviction in the tape.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a279db0769cbc72",
-        "gmail:1a279cc3f503a7d4"
+        "gmail:1a279fc7bf4f161f",
+        "gmail:1a27a1f9733502be"
       ]
     }
   ]
