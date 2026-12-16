@@ -1,7 +1,7 @@
 {
-  "digest_type": "midday",
-  "digest_dt": "2026-12-16T12:00:00-05:00",
-  "saved_at": "2026-12-16T17:16:19.036568+00:00",
+  "digest_type": "eod",
+  "digest_dt": "2026-12-16T18:00:00-05:00",
+  "saved_at": "2026-12-16T23:03:24.244415+00:00",
   "revisions": {
     "sales": {
       "metric": "sales",
@@ -12,9 +12,9 @@
           "ticker": "PSKY",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 58228.684,
+          "current_estimate": 58242.842,
           "prior_estimate": 47744.458,
-          "pct_change": 21.959042869436285,
+          "pct_change": 21.98869657290905,
           "percentile": 91.01654846335697,
           "n_obs": 423
         },
@@ -42,9 +42,9 @@
           "ticker": "HUT",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 574.083,
+          "current_estimate": 578.167,
           "prior_estimate": 529.0,
-          "pct_change": 8.52230623818524,
+          "pct_change": 9.294328922495287,
           "percentile": 82.22506393861893,
           "n_obs": 782
         },
@@ -52,9 +52,9 @@
           "ticker": "DELL",
           "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 247478.069,
+          "current_estimate": 247478.067,
           "prior_estimate": 233543.621,
-          "pct_change": 5.966529053687997,
+          "pct_change": 5.966528197316934,
           "percentile": 89.25831202046037,
           "n_obs": 782
         },
@@ -62,10 +62,20 @@
           "ticker": "NVDA",
           "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 731894.561,
+          "current_estimate": 731688.104,
           "prior_estimate": 699904.016,
-          "pct_change": 4.570704592156538,
-          "percentile": 71.99488491048594,
+          "pct_change": 4.54120669026139,
+          "percentile": 71.86700767263427,
+          "n_obs": 782
+        },
+        {
+          "ticker": "FOXA",
+          "forward_y_code": "28Y",
+          "metric": "sales",
+          "current_estimate": 19593.421,
+          "prior_estimate": 18850.632,
+          "pct_change": 3.940393086024896,
+          "percentile": 96.9309462915601,
           "n_obs": 782
         },
         {
@@ -82,20 +92,10 @@
           "ticker": "AVGO",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 179668.296,
+          "current_estimate": 179722.722,
           "prior_estimate": 175013.887,
-          "pct_change": 2.6594512468602005,
-          "percentile": 76.08695652173914,
-          "n_obs": 782
-        },
-        {
-          "ticker": "CRDO",
-          "forward_y_code": "28Y",
-          "metric": "sales",
-          "current_estimate": 4004.542,
-          "prior_estimate": 3901.773,
-          "pct_change": 2.6339051502996202,
-          "percentile": 63.9386189258312,
+          "pct_change": 2.6905493505209765,
+          "percentile": 76.34271099744245,
           "n_obs": 782
         },
         {
@@ -164,19 +164,9 @@
           "ticker": "RH",
           "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 3761.944,
+          "current_estimate": 3739.842,
           "prior_estimate": 3990.684,
-          "pct_change": -5.731849477432949,
-          "percentile": 0.0,
-          "n_obs": 782
-        },
-        {
-          "ticker": "ADBE",
-          "forward_y_code": "27Y",
-          "metric": "sales",
-          "current_estimate": 28045.412,
-          "prior_estimate": 29056.243,
-          "pct_change": -3.4788771555909648,
+          "pct_change": -6.2856893705440005,
           "percentile": 0.0,
           "n_obs": 782
         },
@@ -188,6 +178,16 @@
           "prior_estimate": 1018.286,
           "pct_change": -3.419667951832772,
           "percentile": 39.38618925831202,
+          "n_obs": 782
+        },
+        {
+          "ticker": "ADBE",
+          "forward_y_code": "27Y",
+          "metric": "sales",
+          "current_estimate": 28071.314,
+          "prior_estimate": 29056.243,
+          "pct_change": -3.389732802000589,
+          "percentile": 0.1278772378516624,
           "n_obs": 782
         },
         {
@@ -233,6 +233,16 @@
           "n_obs": 782
         },
         {
+          "ticker": "FOXA",
+          "forward_y_code": "28Y",
+          "metric": "sales",
+          "current_estimate": 19593.421,
+          "prior_estimate": 18850.632,
+          "pct_change": 3.940393086024896,
+          "percentile": 96.9309462915601,
+          "n_obs": 782
+        },
+        {
           "ticker": "DIS",
           "forward_y_code": "27Y",
           "metric": "sales",
@@ -253,34 +263,34 @@
           "n_obs": 782
         },
         {
-          "ticker": "FOXA",
-          "forward_y_code": "28Y",
-          "metric": "sales",
-          "current_estimate": 19236.158,
-          "prior_estimate": 18850.632,
-          "pct_change": 2.0451621993363256,
-          "percentile": 92.1994884910486,
-          "n_obs": 782
-        },
-        {
           "ticker": "CHTR",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 64509.85,
+          "current_estimate": 64522.737,
           "prior_estimate": 63891.706,
-          "pct_change": 0.9674870788393131,
-          "percentile": 91.30434782608695,
+          "pct_change": 0.9876571459838557,
+          "percentile": 91.43222506393862,
           "n_obs": 782
         },
         {
           "ticker": "PSKY",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 58228.684,
+          "current_estimate": 58242.842,
           "prior_estimate": 47744.458,
-          "pct_change": 21.959042869436285,
+          "pct_change": 21.98869657290905,
           "percentile": 91.01654846335697,
           "n_obs": 423
+        },
+        {
+          "ticker": "NXST",
+          "forward_y_code": "27Y",
+          "metric": "sales",
+          "current_estimate": 7570.833,
+          "prior_estimate": 7524.375,
+          "pct_change": 0.6174333416396616,
+          "percentile": 90.53708439897699,
+          "n_obs": 782
         },
         {
           "ticker": "RGTI",
@@ -296,20 +306,10 @@
           "ticker": "DELL",
           "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 247478.069,
+          "current_estimate": 247478.067,
           "prior_estimate": 233543.621,
-          "pct_change": 5.966529053687997,
+          "pct_change": 5.966528197316934,
           "percentile": 89.25831202046037,
-          "n_obs": 782
-        },
-        {
-          "ticker": "U",
-          "forward_y_code": "27Y",
-          "metric": "sales",
-          "current_estimate": 3190.966,
-          "prior_estimate": 3146.75,
-          "pct_change": 1.40513227933583,
-          "percentile": 83.50383631713555,
           "n_obs": 782
         }
       ],
@@ -318,9 +318,9 @@
           "ticker": "RH",
           "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 3761.944,
+          "current_estimate": 3739.842,
           "prior_estimate": 3990.684,
-          "pct_change": -5.731849477432949,
+          "pct_change": -6.2856893705440005,
           "percentile": 0.0,
           "n_obs": 782
         },
@@ -338,10 +338,10 @@
           "ticker": "ADBE",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 28045.412,
+          "current_estimate": 28071.314,
           "prior_estimate": 29056.243,
-          "pct_change": -3.4788771555909648,
-          "percentile": 0.0,
+          "pct_change": -3.389732802000589,
+          "percentile": 0.1278772378516624,
           "n_obs": 782
         },
         {
@@ -378,9 +378,9 @@
           "ticker": "MU",
           "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 321790.878,
+          "current_estimate": 321790.143,
           "prior_estimate": 327532.935,
-          "pct_change": -1.753123544659707,
+          "pct_change": -1.7533479495733806,
           "percentile": 3.580562659846547,
           "n_obs": 782
         },
@@ -408,9 +408,9 @@
           "ticker": "CRM",
           "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 50625.625,
+          "current_estimate": 50623.396,
           "prior_estimate": 50895.255,
-          "pct_change": -0.5297743375094588,
+          "pct_change": -0.5341539206356161,
           "percentile": 8.567774936061381,
           "n_obs": 782
         }
@@ -425,9 +425,9 @@
           "ticker": "PSKY",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 11082.2,
+          "current_estimate": 11168.3,
           "prior_estimate": 8711.458,
-          "pct_change": 27.214066807186587,
+          "pct_change": 28.20242030668114,
           "percentile": 90.0709219858156,
           "n_obs": 423
         },
@@ -475,10 +475,10 @@
           "ticker": "HUT",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 347.505,
+          "current_estimate": 354.414,
           "prior_estimate": 325.126,
-          "pct_change": 6.883177598838608,
-          "percentile": 67.3913043478261,
+          "pct_change": 9.00819989788575,
+          "percentile": 72.76214833759592,
           "n_obs": 782
         },
         {
@@ -515,10 +515,10 @@
           "ticker": "NVDA",
           "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 479254.129,
+          "current_estimate": 478778.719,
           "prior_estimate": 460170.091,
-          "pct_change": 4.14717044267876,
-          "percentile": 64.45012787723785,
+          "pct_change": 4.0438586435640245,
+          "percentile": 63.171355498721226,
           "n_obs": 782
         }
       ],
@@ -547,9 +547,9 @@
           "ticker": "RH",
           "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 534.714,
+          "current_estimate": 528.143,
           "prior_estimate": 653.071,
-          "pct_change": -18.123144344183096,
+          "pct_change": -19.12931365808618,
           "percentile": 0.0,
           "n_obs": 782
         },
@@ -564,13 +564,23 @@
           "n_obs": 782
         },
         {
+          "ticker": "RBLX",
+          "forward_y_code": "27Y",
+          "metric": "ebitda",
+          "current_estimate": 1233.031,
+          "prior_estimate": 1311.0,
+          "pct_change": -5.947292143401983,
+          "percentile": 12.531969309462914,
+          "n_obs": 782
+        },
+        {
           "ticker": "NBIS",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 6456.696,
+          "current_estimate": 6446.308,
           "prior_estimate": 6751.805,
-          "pct_change": -4.370816396504351,
-          "percentile": 9.24170616113744,
+          "pct_change": -4.524671550792714,
+          "percentile": 7.5829383886255926,
           "n_obs": 422
         },
         {
@@ -584,23 +594,13 @@
           "n_obs": 782
         },
         {
-          "ticker": "RBLX",
-          "forward_y_code": "27Y",
-          "metric": "ebitda",
-          "current_estimate": 1258.323,
-          "prior_estimate": 1311.0,
-          "pct_change": -4.018077803203656,
-          "percentile": 14.83375959079284,
-          "n_obs": 782
-        },
-        {
           "ticker": "DKNG",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 877.222,
+          "current_estimate": 876.333,
           "prior_estimate": 911.184,
-          "pct_change": -3.727238406293354,
-          "percentile": 16.11253196930946,
+          "pct_change": -3.824803771795815,
+          "percentile": 15.856777493606138,
           "n_obs": 782
         },
         {
@@ -659,9 +659,9 @@
           "ticker": "PSKY",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 11082.2,
+          "current_estimate": 11168.3,
           "prior_estimate": 8711.458,
-          "pct_change": 27.214066807186587,
+          "pct_change": 28.20242030668114,
           "percentile": 90.0709219858156,
           "n_obs": 423
         },
@@ -686,13 +686,13 @@
           "n_obs": 782
         },
         {
-          "ticker": "CMCSA",
-          "forward_y_code": "27Y",
+          "ticker": "FOXA",
+          "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 32798.542,
-          "prior_estimate": 32792.565,
-          "pct_change": 0.018226692544476286,
-          "percentile": 86.18925831202046,
+          "current_estimate": 4184.316,
+          "prior_estimate": 4039.895,
+          "pct_change": 3.5748701389516357,
+          "percentile": 87.59590792838875,
           "n_obs": 782
         },
         {
@@ -716,14 +716,14 @@
           "n_obs": 782
         },
         {
-          "ticker": "NNE",
+          "ticker": "CMCSA",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": -74.64,
-          "prior_estimate": -68.162,
-          "pct_change": 9.503829112995499,
-          "percentile": 82.27848101265823,
-          "n_obs": 632
+          "current_estimate": 32786.304,
+          "prior_estimate": 32792.565,
+          "pct_change": -0.01909274251650217,
+          "percentile": 84.39897698209718,
+          "n_obs": 782
         }
       ],
       "by_pctile_bottom": [
@@ -731,9 +731,9 @@
           "ticker": "RH",
           "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 534.714,
+          "current_estimate": 528.143,
           "prior_estimate": 653.071,
-          "pct_change": -18.123144344183096,
+          "pct_change": -19.12931365808618,
           "percentile": 0.0,
           "n_obs": 782
         },
@@ -788,6 +788,16 @@
           "n_obs": 782
         },
         {
+          "ticker": "NYT",
+          "forward_y_code": "27Y",
+          "metric": "ebitda",
+          "current_estimate": 721.0,
+          "prior_estimate": 729.778,
+          "pct_change": -1.2028315460318129,
+          "percentile": 5.626598465473146,
+          "n_obs": 782
+        },
+        {
           "ticker": "DIS",
           "forward_y_code": "27Y",
           "metric": "ebitda",
@@ -795,16 +805,6 @@
           "prior_estimate": 24024.2,
           "pct_change": -2.8247225714071678,
           "percentile": 6.138107416879795,
-          "n_obs": 782
-        },
-        {
-          "ticker": "NYT",
-          "forward_y_code": "27Y",
-          "metric": "ebitda",
-          "current_estimate": 725.444,
-          "prior_estimate": 729.778,
-          "pct_change": -0.5938792345069444,
-          "percentile": 6.905370843989769,
           "n_obs": 782
         },
         {
@@ -821,10 +821,10 @@
           "ticker": "ADBE",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 13531.667,
+          "current_estimate": 13533.118,
           "prior_estimate": 13787.333,
-          "pct_change": -1.854354283021964,
-          "percentile": 7.41687979539642,
+          "pct_change": -1.8438301301636817,
+          "percentile": 7.544757033248081,
           "n_obs": 782
         }
       ]
