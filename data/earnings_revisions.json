@@ -1,7 +1,7 @@
 {
-  "digest_type": "midday",
-  "digest_dt": "2026-12-17T12:00:00-05:00",
-  "saved_at": "2026-12-17T17:16:00.450876+00:00",
+  "digest_type": "eod",
+  "digest_dt": "2026-12-17T18:00:00-05:00",
+  "saved_at": "2026-12-17T23:03:33.169678+00:00",
   "revisions": {
     "sales": {
       "metric": "sales",
@@ -62,19 +62,19 @@
           "ticker": "NVDA",
           "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 731688.104,
+          "current_estimate": 731689.418,
           "prior_estimate": 699904.016,
-          "pct_change": 4.54120669026139,
-          "percentile": 71.77522349936143,
+          "pct_change": 4.541394430290002,
+          "percentile": 71.9029374201788,
           "n_obs": 783
         },
         {
           "ticker": "FOXA",
           "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 19593.421,
+          "current_estimate": 19589.684,
           "prior_estimate": 18850.632,
-          "pct_change": 3.940393086024896,
+          "pct_change": 3.9205688170030673,
           "percentile": 96.80715197956577,
           "n_obs": 783
         },
@@ -92,10 +92,10 @@
           "ticker": "AVGO",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 179722.722,
+          "current_estimate": 179829.833,
           "prior_estimate": 175013.887,
-          "pct_change": 2.6905493505209765,
-          "percentile": 76.24521072796935,
+          "pct_change": 2.7517507796395835,
+          "percentile": 77.6500638569604,
           "n_obs": 783
         },
         {
@@ -201,14 +201,14 @@
           "n_obs": 783
         },
         {
-          "ticker": "INTU",
-          "forward_y_code": "28Y",
+          "ticker": "NBIS",
+          "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 24972.759,
-          "prior_estimate": 25492.833,
-          "pct_change": -2.0400792646309673,
-          "percentile": 0.5108556832694764,
-          "n_obs": 783
+          "current_estimate": 12392.09,
+          "prior_estimate": 12652.554,
+          "pct_change": -2.0585883292811857,
+          "percentile": 20.212765957446805,
+          "n_obs": 470
         }
       ],
       "by_pctile_top": [
@@ -223,12 +223,22 @@
           "n_obs": 783
         },
         {
+          "ticker": "DIS",
+          "forward_y_code": "27Y",
+          "metric": "sales",
+          "current_estimate": 107082.345,
+          "prior_estimate": 106321.943,
+          "pct_change": 0.7151882090792983,
+          "percentile": 97.82886334610473,
+          "n_obs": 783
+        },
+        {
           "ticker": "FOXA",
           "forward_y_code": "28Y",
           "metric": "sales",
-          "current_estimate": 19593.421,
+          "current_estimate": 19589.684,
           "prior_estimate": 18850.632,
-          "pct_change": 3.940393086024896,
+          "pct_change": 3.9205688170030673,
           "percentile": 96.80715197956577,
           "n_obs": 783
         },
@@ -240,16 +250,6 @@
           "prior_estimate": 54787.636,
           "pct_change": 11.172436788475416,
           "percentile": 96.29629629629629,
-          "n_obs": 783
-        },
-        {
-          "ticker": "DIS",
-          "forward_y_code": "27Y",
-          "metric": "sales",
-          "current_estimate": 106891.722,
-          "prior_estimate": 106321.943,
-          "pct_change": 0.5358997248573472,
-          "percentile": 95.91315453384419,
           "n_obs": 783
         },
         {
@@ -266,10 +266,10 @@
           "ticker": "CHTR",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 64522.737,
+          "current_estimate": 64509.684,
           "prior_estimate": 63891.706,
-          "pct_change": 0.9876571459838557,
-          "percentile": 91.3154533844189,
+          "pct_change": 0.9672272642085922,
+          "percentile": 91.18773946360153,
           "n_obs": 783
         },
         {
@@ -378,10 +378,10 @@
           "ticker": "VRT",
           "forward_y_code": "27Y",
           "metric": "sales",
-          "current_estimate": 19550.243,
+          "current_estimate": 19560.216,
           "prior_estimate": 19628.469,
-          "pct_change": -0.39853337517054,
-          "percentile": 3.7037037037037033,
+          "pct_change": -0.3477245219685732,
+          "percentile": 4.086845466155811,
           "n_obs": 783
         },
         {
@@ -547,9 +547,9 @@
           "ticker": "RH",
           "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 528.143,
+          "current_estimate": 515.357,
           "prior_estimate": 653.071,
-          "pct_change": -19.12931365808618,
+          "pct_change": -21.087140601864117,
           "percentile": 0.0,
           "n_obs": 783
         },
@@ -564,63 +564,63 @@
           "n_obs": 783
         },
         {
-          "ticker": "RBLX",
-          "forward_y_code": "27Y",
-          "metric": "ebitda",
-          "current_estimate": 1233.031,
-          "prior_estimate": 1311.0,
-          "pct_change": -5.947292143401983,
-          "percentile": 12.51596424010217,
-          "n_obs": 783
-        },
-        {
           "ticker": "NBIS",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 6446.308,
+          "current_estimate": 6458.018,
           "prior_estimate": 6796.558,
-          "pct_change": -5.153343795491772,
+          "pct_change": -4.98105070242908,
           "percentile": 6.619385342789598,
           "n_obs": 423
         },
         {
-          "ticker": "INTU",
-          "forward_y_code": "28Y",
+          "ticker": "DIS",
+          "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 10113.571,
-          "prior_estimate": 10573.471,
-          "pct_change": -4.349565057680682,
-          "percentile": 4.342273307790549,
+          "current_estimate": 23057.056,
+          "prior_estimate": 24023.9,
+          "pct_change": -4.0245089265273375,
+          "percentile": 2.0434227330779056,
           "n_obs": 783
         },
         {
           "ticker": "DKNG",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 876.333,
+          "current_estimate": 875.972,
           "prior_estimate": 911.184,
-          "pct_change": -3.824803771795815,
-          "percentile": 15.836526181353769,
+          "pct_change": -3.864422553512792,
+          "percentile": 15.708812260536398,
           "n_obs": 783
         },
         {
-          "ticker": "DIS",
-          "forward_y_code": "27Y",
-          "metric": "ebitda",
-          "current_estimate": 23345.583,
-          "prior_estimate": 24023.9,
-          "pct_change": -2.8235090888656833,
-          "percentile": 6.257982120051085,
-          "n_obs": 783
-        },
-        {
-          "ticker": "WDC",
+          "ticker": "INTU",
           "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 18639.833,
-          "prior_estimate": 19045.471,
-          "pct_change": -2.129839687346158,
-          "percentile": 13.793103448275861,
+          "current_estimate": 10197.4,
+          "prior_estimate": 10573.471,
+          "pct_change": -3.5567412063644888,
+          "percentile": 5.363984674329502,
+          "n_obs": 783
+        },
+        {
+          "ticker": "RBLX",
+          "forward_y_code": "27Y",
+          "metric": "ebitda",
+          "current_estimate": 1264.594,
+          "prior_estimate": 1311.0,
+          "pct_change": -3.5397406559877886,
+          "percentile": 15.32567049808429,
+          "n_obs": 783
+        },
+        {
+          "ticker": "HOOD",
+          "forward_y_code": "27Y",
+          "metric": "ebitda",
+          "current_estimate": 3915.821,
+          "prior_estimate": 4017.938,
+          "pct_change": -2.5415275198372944,
+          "percentile": 16.47509578544061,
           "n_obs": 783
         }
       ],
@@ -643,6 +643,16 @@
           "prior_estimate": 27876.864,
           "pct_change": 9.19036660651642,
           "percentile": 92.5925925925926,
+          "n_obs": 783
+        },
+        {
+          "ticker": "FOXA",
+          "forward_y_code": "28Y",
+          "metric": "ebitda",
+          "current_estimate": 4197.263,
+          "prior_estimate": 4039.895,
+          "pct_change": 3.895348765252571,
+          "percentile": 91.57088122605363,
           "n_obs": 783
         },
         {
@@ -676,16 +686,6 @@
           "n_obs": 783
         },
         {
-          "ticker": "FOXA",
-          "forward_y_code": "28Y",
-          "metric": "ebitda",
-          "current_estimate": 4184.316,
-          "prior_estimate": 4039.895,
-          "pct_change": 3.5748701389516357,
-          "percentile": 87.48403575989782,
-          "n_obs": 783
-        },
-        {
           "ticker": "ENPH",
           "forward_y_code": "27Y",
           "metric": "ebitda",
@@ -699,9 +699,9 @@
           "ticker": "ARM",
           "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 4063.032,
+          "current_estimate": 4063.161,
           "prior_estimate": 3970.129,
-          "pct_change": 2.3400499076982273,
+          "pct_change": 2.343299172394664,
           "percentile": 86.33461047254151,
           "n_obs": 783
         },
@@ -731,9 +731,9 @@
           "ticker": "RH",
           "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 528.143,
+          "current_estimate": 515.357,
           "prior_estimate": 653.071,
-          "pct_change": -19.12931365808618,
+          "pct_change": -21.087140601864117,
           "percentile": 0.0,
           "n_obs": 783
         },
@@ -768,52 +768,52 @@
           "n_obs": 783
         },
         {
+          "ticker": "DIS",
+          "forward_y_code": "27Y",
+          "metric": "ebitda",
+          "current_estimate": 23057.056,
+          "prior_estimate": 24023.9,
+          "pct_change": -4.0245089265273375,
+          "percentile": 2.0434227330779056,
+          "n_obs": 783
+        },
+        {
           "ticker": "VRT",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 5182.688,
+          "current_estimate": 5198.5,
           "prior_estimate": 5218.533,
-          "pct_change": -0.686878860400042,
-          "percentile": 3.8314176245210727,
+          "pct_change": -0.3838818303918079,
+          "percentile": 5.108556832694764,
           "n_obs": 783
         },
         {
           "ticker": "INTU",
           "forward_y_code": "28Y",
           "metric": "ebitda",
-          "current_estimate": 10113.571,
+          "current_estimate": 10197.4,
           "prior_estimate": 10573.471,
-          "pct_change": -4.349565057680682,
-          "percentile": 4.342273307790549,
+          "pct_change": -3.5567412063644888,
+          "percentile": 5.363984674329502,
           "n_obs": 783
         },
         {
           "ticker": "NYT",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 721.0,
+          "current_estimate": 718.0,
           "prior_estimate": 729.778,
-          "pct_change": -1.2028315460318129,
+          "pct_change": -1.613915464702964,
           "percentile": 5.61941251596424,
-          "n_obs": 783
-        },
-        {
-          "ticker": "DIS",
-          "forward_y_code": "27Y",
-          "metric": "ebitda",
-          "current_estimate": 23345.583,
-          "prior_estimate": 24023.9,
-          "pct_change": -2.8235090888656833,
-          "percentile": 6.257982120051085,
           "n_obs": 783
         },
         {
           "ticker": "NBIS",
           "forward_y_code": "27Y",
           "metric": "ebitda",
-          "current_estimate": 6446.308,
+          "current_estimate": 6458.018,
           "prior_estimate": 6796.558,
-          "pct_change": -5.153343795491772,
+          "pct_change": -4.98105070242908,
           "percentile": 6.619385342789598,
           "n_obs": 423
         },
