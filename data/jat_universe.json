@@ -1,196 +1,202 @@
 {
-  "digest_type": "premarket",
-  "digest_dt": "2026-12-28T08:30:00-05:00",
-  "saved_at": "2026-12-28T13:40:06.074418+00:00",
+  "digest_type": "midday",
+  "digest_dt": "2026-12-28T12:00:00-05:00",
+  "saved_at": "2026-12-28T17:07:06.802918+00:00",
   "bullets": [
     {
-      "title": "Semis broadly -2-5% pre-market on Trump chip export controls becoming law",
-      "body": "Trump will allow the chip export control (MATCH Act/Export Controls Modernization Act) to become law without signing on Jan 1, triggering broad semi selloff: SMCI -5.7%, CRDO -3.4%, MRVL -3.4%, STX -3.3%, MU -3.2%, TSEM -3.1% in pre-market. China warned of 'massive disruptions and chaos' in global supply chains; rare earth stocks rallying on geopolitical tensions. S&P futures were +0.58% to 7451 with 10-year at 5.02%.",
+      "title": "Semis broadly sold off pre-market on Trump chip export control news",
+      "body": "Trump signaled he will not veto the latest chip export restrictions, triggering a broad semiconductor pre-market selloff: MU -4.3%, ARM -3.5%, CRDO -3.2%, STX -3.1%, MRVL -2.9%, WDC -2.8%, ALAB -2.5%, INTC -2.4%, SNDK -4.3%. AXTI -4.6% led decliners. 150-day grace period before 100% enforcement means little practical impact in 1H27, per Klein Tech.",
       "tickers": [
-        "SMCI",
-        "CRDO",
-        "MRVL",
-        "STX",
         "MU",
-        "TSEM"
-      ],
-      "source_item_ids": [
-        "gmail:1a2bcd5cb4c50833",
-        "gmail:1a2bc87b08d8224d"
-      ]
-    },
-    {
-      "title": "UBS: Tactically bullish semis near-term; MATCH Act sell-off overdone; AVGO top pick",
-      "body": "UBS stays tactically bullish on semis given overly negative sentiment, supportive valuations, and MATCH Act enforcement requiring 150+ days to implement with uncertain parity definitions. AVGO is top pick for Compute & Networking; AMD preferred for agentic AI; MRVL for networking intensity; MU mispriced with ~40% share repurchase potential through CYE28; TXN preferred in Analog. SPE stock sell-off on 12/21 viewed as overdone \u2014 China already pushing 50% domestic tool sourcing, so fundamental outlook for US SPE suppliers may not materially change.",
-      "tickers": [
-        "AVGO",
-        "AMD",
-        "MRVL",
-        "MU",
-        "TXN"
-      ],
-      "source_item_ids": [
-        "gmail:1a2ba96712af3fd2",
-        "gmail:1a2ba204f985206a"
-      ]
-    },
-    {
-      "title": "RBC 2027 preview: GOOGL, META, AMZN top internet picks; AFRM top fintech; ARM short interest up 17%",
-      "body": "RBC sees AI savings landing unevenly \u2014 companies keeping AI efficiency as margin without losing traffic to agents best positioned; GOOGL, META, AMZN, CVNA named top ideas. AFRM, V, MA are top fintech picks as agentic commerce micropayments add payment network volume. Semiconductor short interest rose 8% in early December with ARM up 17% and AMD down 8%; software infrastructure/security outperforming while design software fell 10%+ after Claude 3D launch.",
-      "tickers": [
-        "GOOGL",
-        "META",
-        "AMZN",
-        "MRVL",
         "ARM",
-        "MU",
+        "CRDO",
+        "STX",
+        "MRVL",
+        "WDC",
+        "ALAB",
         "INTC",
-        "AFRM",
-        "RDDT"
+        "SNDK",
+        "AXTI",
+        "TSEM",
+        "AAOI",
+        "COHR",
+        "LITE"
       ],
       "source_item_ids": [
-        "gmail:1a2bcb19fec9b6b3",
-        "gmail:1a2bcd3f1e69738d"
+        "gmail:1a2bd034ec1b3fdb",
+        "gmail:1a2bcffd5e6c8ff8"
       ]
     },
     {
-      "title": "RBLX: JPM maintains OW/$80 PT; Christmas week engagement +9% Y/Y; FTC lawsuit a headwind",
-      "body": "Roblox Christmas week avg peak CCUs hit 21.3M (+9% Y/Y vs. 19.5M last year), the 4th consecutive weekend improvement; December-to-date avg peak CCUs now +6% Y/Y vs. -17% in November. JPM maintains Overweight at $80 PT (stock at $77.61 on 12/24). Offsetting risk: FTC and State AGs (Utah, PA) filed lawsuit alleging child safety law violations, pursuing COPPA damages and profit audit; Roblox responded with new safety features including age-check before chatting.",
+      "title": "22V: Long META/GOOGL/AMZN on AI capex flexibility; cautious on NVDA oversupply risk",
+      "body": "22V sees AI infrastructure flipping from undersupply to oversupply within two years, with Anthropic+OpenAI 2027 revenue at $200B vs. $245B consensus and 2028-29 capex at ~$1.5T vs. $1.7T+ Street. Prefers META, GOOGL, AMZN for capital flexibility and less exposure to spot GPU rental rates; also bullish NOW and ACN on AI-driven cybersecurity demand. NVDA is notably absent from the buy list given the oversupply thesis.",
+      "tickers": [
+        "META",
+        "GOOGL",
+        "AMZN",
+        "NVDA",
+        "NOW",
+        "ACN"
+      ],
+      "source_item_ids": [
+        "gmail:1a2bd4cf08dba2c4"
+      ]
+    },
+    {
+      "title": "Klein Tech: NVDA and AVGO best 2027 risk/reward; avoid AAPL, PLTR, ORCL",
+      "body": "NVDA down 23.7% in 2026 yet trades ~17x with $225 median PT vs $142 and 75% guided FY28 revenue growth \u2014 best risk/reward in semis. AVGO AI chip revenue guided to $125B in FY27 (>2x FY26) with four XPU customers in volume. AAPL flagged as a 2027 problem at ~38x with ~5% EPS growth and guided gross margin compression. PLTR at 84-90x forward and ORCL with $188B debt + $263B unleased commitments and negative FCF are both 'avoid' calls.",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "AAPL",
+        "PLTR",
+        "ORCL",
+        "MU",
+        "TSM",
+        "TSLA"
+      ],
+      "source_item_ids": [
+        "gmail:1a2bcffd5e6c8ff8"
+      ]
+    },
+    {
+      "title": "Memory market: NAND oversupply looms in 2027; MU shipments weak despite rising ASPs",
+      "body": "NAND flash expected to shift into oversupply in 2027 amid capacity expansion; DDR5 prices fell 18.5% m/m and DRAM RDIMM modules down 33.8% m/m as of Dec 28. MU shipments fell even as ASPs rose, signaling demand weakness. GPU spot rental rates fell 7.4% in December (first monthly decline since February); Jefferies estimates rental rates could fall another 40-48%. Samsung set to retake HBM revenue lead at 40% share vs. SK Hynix 32%.",
+      "tickers": [
+        "MU",
+        "CRWV",
+        "NVDA"
+      ],
+      "source_item_ids": [
+        "gmail:1a2bd327b324d0b5"
+      ]
+    },
+    {
+      "title": "APP: Citi maintains Buy; Q4 eCommerce store growth accelerating at 4.3% QTD",
+      "body": "AppLovin had 27,296 global eCommerce clients as of Dec 25, flat w/w, with US stores down 0.4% attributed to post-holiday churn consistent with prior year. 4Q26 QTD average weekly store growth of 4.3%, up from 3.1% in 3Q26, a bullish acceleration signal. China/HK now 51.2% of all stores.",
+      "tickers": [
+        "APP"
+      ],
+      "source_item_ids": [
+        "gmail:1a2bd31ded85cb52"
+      ]
+    },
+    {
+      "title": "RBLX: Week 52 CCUs +22% sequentially, +5% YoY; Q4 bookings tracking to high end of guidance",
+      "body": "Roblox Week 52 peak CCUs hit 21.4M (+5% YoY, +22% sequential) driven by Christmas holiday, tracking consistent with $1.99B 4Q26 bookings guidance at the high end of the $1.89B-$2.0B range and just above Visible Alpha consensus of $1.98B. Citi rates Neutral but flags easier comps and new content (Anime Pixel Legends) as bullish for 2027.",
       "tickers": [
         "RBLX"
       ],
       "source_item_ids": [
-        "gmail:1a2bbe34c9417025"
+        "gmail:1a2bd1bd2e2e7d90"
       ]
     },
     {
-      "title": "LUMENTUM/MRVL FTC second request; DASH/CART DOJ second request on merger",
-      "body": "FTC issued a second request for Lumentum's planned merger with Marvell, adding regulatory uncertainty to the deal. Separately, DoorDash received a DOJ second request over its Instacart acquisition.",
+      "title": "DKNG: Week 16 NFL results unfavorable for sportsbooks; Q4 GGR trends soft industry-wide",
+      "body": "NFL Week 16 favorites won ~80% (vs. 63% five-year avg) and overs hit only 33% (vs. 48% avg), creating unfavorable hold rates for sportsbooks. Industry 4Q26 handle up ~1.1% but GGR down ~12.4% YoY. DraftKings specifically: handle +1% QTD, GGR +1% \u2014 a notable divergence from industry GGR weakness.",
       "tickers": [
-        "LITE",
-        "MRVL",
-        "DASH"
+        "DKNG",
+        "HOOD"
       ],
       "source_item_ids": [
-        "gmail:1a2bca5a4c770826"
+        "gmail:1a2bd2028557a728"
       ]
     },
     {
-      "title": "Cruise lines -3-4% pre-market on US airstrikes on Cuba",
-      "body": "CCL -4.2%, RCL -3.6%, NCLH -3.8% in pre-market after the US conducted precision airstrikes on a Cuban naval shipyard targeting drone and missile programs. Trump said additional strikes are possible; analysts view full regime change/invasion as unlikely but the geopolitical uncertainty is weighing on Caribbean-exposed travel names.",
+      "title": "CCL/RCL: Cruise lines sold off 3-4% pre-market on US airstrikes on Cuba",
+      "body": "US airstrikes on Cuba triggered pre-market selling in cruise lines: CCL -3.9%, RCL -3.8%. RCL options volume spiked +286% above average with put/call ratio of 4.57, and NCLH options volume +78% with P/C of 3.30 \u2014 heavy bearish positioning. 22V notes full Cuba regime change is unlikely without invasion, limiting tail risk.",
       "tickers": [
+        "CCL",
         "RCL"
       ],
       "source_item_ids": [
-        "gmail:1a2bcd5cb4c50833",
-        "gmail:1a2bc9c3c5b5a606"
+        "gmail:1a2bd034ec1b3fdb",
+        "gmail:1a2bd904898d3f1b"
       ]
     },
     {
-      "title": "Neocloud/AI infrastructure names (CRWV, NBIS, VRT) down 3-6% with Bitcoin-linked stocks on macro pressure",
-      "body": "Neocloud and Bitcoin-linked stocks declined 3-6% pre-market; Bitcoin futures down 2.57%. CRWV, NBIS, VRT cited in broker morning notes as among names under pressure. Wolfe Research separately flagged that Q4 EPS season is critical for AI infrastructure as hyperscalers provide 2027 capex outlooks \u2014 market needs higher capex revisions to sustain the bull case.",
+      "title": "HOOD: Down 3.1% pre-market on Bitcoin weakness; crypto sentiment negative",
+      "body": "Robinhood fell 3.1% pre-market alongside broader crypto-linked stock weakness tied to Bitcoin softness. BTDR -5.5%, HUT -4.1%, WULF -3.7%, IREN -4.5%, CORZ -3.4% also under pressure.",
       "tickers": [
-        "CRWV",
-        "NBIS",
-        "VRT"
+        "HOOD",
+        "HUT",
+        "IREN"
       ],
       "source_item_ids": [
-        "gmail:1a2bcd5cb4c50833",
-        "gmail:1a2bc42b6ee8f680"
+        "gmail:1a2bd034ec1b3fdb"
       ]
     },
     {
-      "title": "NFLX downgraded to Peer Perform by Wolfe; CMCSA upgraded to Outperform with $34 PT",
-      "body": "Wolfe's top 2026 media calls: NFLX downgraded to Peer Perform as engagement failed to respond to rising investment and content leadership changes signal lower incremental margins. CMCSA upgraded to Outperform with $34 PT (35% upside) on NBCU mid-'27 spinoff unlocking value (cable at 5.0x, NBCU at 9.0x EBITDA). CHTR downgraded to Underperform on deteriorating broadband dynamics in '27-'28 from satellite capacity, fiber pricing, and DSL sunset.",
+      "title": "IONQ/QBTS/RGTI: Quantum names down 3-4% pre-market in sympathy with semis",
+      "body": "Quantum computing stocks declined alongside broader semiconductor weakness: IONQ -3.5%, RGTI -3.9%, QBTS -3.2% in pre-market. No company-specific news; move appears symptomatic of broad tech risk-off on export control headlines.",
       "tickers": [
-        "NFLX",
-        "CMCSA",
-        "CHTR"
+        "IONQ",
+        "QBTS",
+        "RGTI"
       ],
       "source_item_ids": [
-        "gmail:1a2bc1871daa4778"
+        "gmail:1a2bd034ec1b3fdb"
       ]
     },
     {
-      "title": "DIS Avengers: Doomsday leads US box office with $117.9M opening; cumulative $637M",
-      "body": "US/Canada weekend box office surged +58.3% Y/Y to $274.3M. Disney's Avengers: Doomsday earned $117.9M in its opening weekend, cumulative $637.2M. Comcast's Werwulf opened at $20M. In China, Avengers: Doomsday also dominated with CNY200.4M of the total CNY277.7M weekly box office.",
+      "title": "CRWV/NBIS: AI cloud/infrastructure names down ~3-4% pre-market",
+      "body": "CoreWeave (CRWV) -3.9% and NBIS -3.6% pre-market, likely pressured by combination of chip export control sentiment and GPU rental rate softness (down 7.4% in December with Jefferies estimating another 40-48% decline ahead).",
       "tickers": [
-        "DIS",
-        "CMCSA"
+        "CRWV"
       ],
       "source_item_ids": [
-        "gmail:1a2b9a68e6225aa9",
-        "gmail:1a2bad009bb43a14"
+        "gmail:1a2bd034ec1b3fdb",
+        "gmail:1a2bd327b324d0b5"
       ]
     },
     {
-      "title": "SNOW, MDB, DDOG product updates: SNOW cuts AI inference costs 90%; MDB adds 99.995% SLA",
-      "body": "Snowflake GA'd prompt caching for Cortex AI Functions, reducing inference costs up to 90% on input tokens. MongoDB Atlas Infinite now backed by a 99.995% uptime SLA matching Atlas Core; MongoDB also announced public preview of Voyage AI embedding/reranking models on AWS. Datadog launched BYOC for APM in preview and added CrowdStrike FDR as a first-party source in Observability Pipelines.",
-      "tickers": [
-        "SNOW",
-        "MDB"
-      ],
-      "source_item_ids": [
-        "gmail:1a2bc67cf679e5dc"
-      ]
-    },
-    {
-      "title": "Wolfe: GPU rental price softness expected to reverse; data center build restrictions create compute scarcity",
-      "body": "Wolfe views Q4 EPS season as pivotal for the AI infrastructure trade \u2014 market needs higher capex revisions from hyperscalers to validate the bull thesis. New Democratic governors in Texas, Georgia, and Ohio (3 of top 6 data center states) are expected to increase rhetoric against new data center builds, creating compute scarcity that should put upward pressure on GPU rental prices for older chips.",
+      "title": "KBH: Morgan Stanley cuts PT to $33 from $37 on weak Q4 orders and guidance",
+      "body": "MS analyst cut KBH price target to $33 (from $37) on 14.5x FY29 EPS of $2.51 after 4Q orders fell 24% YoY. 1Q guidance implies breakeven or negative operating income with little room for incentive pullback. LEN also cited with 4Q orders down 20% YoY, suggesting broader homebuilder demand weakness.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a2bc42b6ee8f680"
+        "gmail:1a2bd0446215338a"
       ]
     },
     {
-      "title": "Hedgeye short semis: KOSPI -44% from AI peak; SPX implied vol at -36% discount signals complacency",
-      "body": "Hedgeye flags KOSPI crashed -2.2% overnight and is down -44% from its AI bubble peak, calling the semi bear market bounce to lower highs unsustainable. SPX implied vol is at a -36% discount to 30-day realized vol, flagging complacency; VIX risk range 14.21-27.55 is one of the widest modeled in Quad4. Near-term S&P range 6853-7426; UST 10yr range 4.83-5.07%.",
+      "title": "NYT: Options volume +259% above average with bullish P/C ratio of 0.56",
+      "body": "New York Times saw unusual options activity with volume +259% above average and a P/C ratio of 0.56, indicating net bullish positioning. No specific catalyst disclosed in the flow data.",
       "tickers": [
-        "TSEM"
+        "NYT"
       ],
       "source_item_ids": [
-        "gmail:1a2bc4b7f982965c"
+        "gmail:1a2bd904898d3f1b"
       ]
     },
     {
-      "title": "OpenAI missed Q4 internal targets; now prioritizing revenue over user growth \u2014 GOOGL watch",
-      "body": "StreetAccount reports OpenAI missed internal Q4 targets and has shifted focus to top-line revenue over user growth. Google DeepMind added safeguards to Gemini to block cryptography attacks. RBC names GOOGL a top 2027 internet pick as one of the companies best positioned to keep AI efficiency gains as margin.",
-      "tickers": [
-        "GOOGL"
-      ],
-      "source_item_ids": [
-        "gmail:1a2bc3d4b777358b",
-        "gmail:1a2bc87b08d8224d"
-      ]
-    },
-    {
-      "title": "SPHR: Wolfe calls July -20% decline a buying opportunity; could double/triple with more Experiences",
-      "body": "Wolfe's 2026 media review flagged Sphere Entertainment's July selloff as a buying opportunity, arguing the stock could double or triple with additional Experiences, franchisees, and new Sphere venues as Europe and LATAM drive majority of LYV/venue growth.",
-      "tickers": [
-        "SPHR",
-        "LYV"
-      ],
-      "source_item_ids": [
-        "gmail:1a2bc1871daa4778"
-      ]
-    },
-    {
-      "title": "ROTH sector views: own social/ad-tech, security/networking; avoid app software, semis for now",
-      "body": "ROTH's macro strategy calls this a correction-not-end-of-cycle event, with the market in a rally within a downtrend. They overweight Communications, Health Care, and Energy; underweight Industrials, Materials, and Technology. Within tech, they favor social/ad tech and security/networking but explicitly avoid application software and semiconductors until S&P reclaims 7,544.",
-      "tickers": [
-        "NET",
-        "RDDT"
-      ],
-      "source_item_ids": [
-        "gmail:1a2bcadcbf9a1152"
-      ]
-    },
-    {
-      "title": "MRNA: Piper maintains OW/$305 PT; mRNA-3927 shows 54% reduction in decompensation events in pivotal PA trial",
-      "body": "Moderna's mRNA-3927 showed a 54% reduction in metabolic decompensation events and 52% reduction in PA-related hospitalizations in its pivotal propionic acidemia trial. Additionally, FDA accepted BLA for intismeran + KEYTRUDA in adjuvant melanoma with a June 28, 2027 PDUFA date. Piper maintains Overweight with a $305 price target.",
+      "title": "GS Prime: TMT/Energy most net sold last week; hedge fund leverage declining",
+      "body": "GS Prime week ending Dec 24: global equities net sold for first time in a month (-0.5 SDs), led by North America. TMT (Info Tech + Comm Services) and Energy were the most net sold sectors globally. Overall gross leverage fell 2.8 pts to 311.5% (64th percentile) and net leverage -1.3 pts to 71.7% (12th percentile 1-year) \u2014 a notably low net leverage positioning heading into year-end.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a2bcb982ccf1a39"
+        "gmail:1a2bd6bf75d50e8c"
+      ]
+    },
+    {
+      "title": "DPZ short, EAT long: Hedgeye maintains conviction on restaurant pair",
+      "body": "Hedgeye keeps DPZ as Best Idea Short despite a 60bps run-rate beat, arguing underlying two-year demand is unchanged. EAT is Best Idea Long \u2014 Hedgeye is running 245bps below Street on comps but card transactions are improving into December, suggesting potential upside surprise.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2bd434ad1ae0d3"
+      ]
+    },
+    {
+      "title": "Capital goods imports surged 58% YoY in November; trade deficit widened to $162.7B",
+      "body": "The November goods trade deficit expanded to $162.7B from $149.7B in October, surpassing the March 2025 tariff front-running peak. Real capital goods imports ex-autos rose 3.2% m/m and 58% YoY, signaling robust domestic capex investment. Real exports fell 3.1% m/m across most categories \u2014 a potential drag on Q4 GDP.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2bd46e5ba67ca4"
+      ]
+    },
+    {
+      "title": "22V macro: Fed likely hikes in Jan & Mar; S&P quant model shows 56% odds of >10% 2027 gain",
+      "body": "22V baseline calls for two Fed hikes (January and March 2027) with benign cuts only by 2028; unemployment expected at 3.8-3.9% by early summer. Quant model assigns 56% probability S&P ends 2027 more than 10% higher vs. 46% options-implied; median Monte Carlo year-end target 7,916, but 88% odds of a 10%+ correction at some point and 25% odds of 20% drawdown. SPY Dec 2027 730 call (breakeven ~802) flagged as attractive upside vehicle.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2bd4cf08dba2c4"
       ]
     }
   ]
