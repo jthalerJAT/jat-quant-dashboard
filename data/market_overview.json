@@ -1,170 +1,194 @@
 {
-  "digest_type": "premarket",
-  "digest_dt": "2026-12-30T08:30:00-05:00",
-  "saved_at": "2026-12-30T13:39:30.009728+00:00",
+  "digest_type": "midday",
+  "digest_dt": "2026-12-30T12:00:00-05:00",
+  "saved_at": "2026-12-30T17:08:57.032520+00:00",
   "bullets": [
     {
-      "title": "S&P futures modestly higher; 10yr yield at 5.08% heading into year-end",
-      "body": "S&P 500 futures are +0.14% to 7465.75 pre-market, with the 10-year yield up 2bps to 5.08%. WTI crude is +2.6% to $76.88 despite a bearish API inventory report overnight. NDX futures up ~34bps, RTY up ~11bps, with USD stronger against most majors.",
+      "title": "Broad market: S&P flat/modestly higher, 10Y at 5.08%, oil weak",
+      "body": "S&P 500 futures were ~flat to +0.1% in pre-market (futures at 7,464); actual S&P trading +0.6% to 7,349 by mid-morning. The 10-year yield ticked up 1bp to 5.08% and WTI crude fell 2.4% to $77.05, pressuring energy names. Nasdaq 100 futures +0.3%; Stoxx Europe 600 at record on year-end momentum.",
       "tickers": [],
       "source_item_ids": [
-        "gmail:1a2c71da4a046873",
-        "gmail:1a2c6db253b4fb71"
+        "gmail:1a2c74fe61e6c2d9",
+        "gmail:1a2c7576995e011b"
       ]
     },
     {
-      "title": "Macro correction may be largely over; SPX risk range reset to 7005\u20137540",
-      "body": "McCullough shifted SPX risk range with the low-end popping to 7005 and top-end VIX range down to 22.98, prompting him to add US equity ETF exposure (XLRE, IYC, XLU, IBB) while covering macro shorts. Separately, Roth notes that positive equity risk premiums and healthy credit markets suggest the bulk of any correction is behind us, as S&P corrections of 15\u201316% typically follow second-derivative earnings slowdowns.",
+      "title": "Cybersecurity complex broadly bid; Google/Gemini breach is the catalyst",
+      "body": "Google Cloud's Gemini model infrastructure was breached Dec 24-25 with AI code stolen, sparking a broad rally across the cyber complex \u2014 NET, PANW, CRWD, CSCO among the beneficiaries. SentinelOne (S) surged +12.1% with options volume +112% above average; Tenable (TENB) saw +115% unusual volume. Congress expected to increase AI security oversight in 1H27, sustaining the thematic bid.",
       "tickers": [
-        "SPY"
+        "NET",
+        "CSCO"
       ],
       "source_item_ids": [
-        "gmail:1a2c6e2631ef433e",
-        "gmail:1a2c7073f159a729"
+        "gmail:1a2c7576995e011b",
+        "gmail:1a2c74f4af930533"
       ]
     },
     {
-      "title": "December payrolls preview: Wolfe sees 85k vs 75k consensus; print unlikely to shift Fed path",
-      "body": "Wolfe forecasts December NFP at 85k vs 75k consensus, rebounding from -6k prior, with unemployment steady at 4.1% and AHE +0.28% MoM (~3.2% YoY trend). Payrolls would need to come in below 20k or unemployment above 4.3% to materially alter Fed tightening expectations; Chair Warsh's stated error band of \u00b1120k per print further widens the acceptable range.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2c6a7efd32921e"
-      ]
-    },
-    {
-      "title": "PSC 2027 base case: 3% GDP, sub-4% unemployment, capex broadening to non-tech",
-      "body": "PSC forecasts 3% real GDP growth in 2027 with sticky core inflation, Fed funds staying below nominal GDP, and capex rising ~10% with broadening into non-tech sectors. Private payroll gains expected to average 110k/month vs ~70k in 2026, unemployment slipping below 4%, and AHE moving toward 4%. Housing remains the weak link; M2, bank loans, and federal outlays are expected to accelerate.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2c6b7e8fe0750e"
-      ]
-    },
-    {
-      "title": "AI capex supercycle: Big Tech set to spend $1.2T in 2027; Google targeting Nvidia-scale chip output",
-      "body": "Amazon, Alphabet, Meta, Microsoft, and Oracle are collectively forecast to spend $1.2T on AI in 2027. Google is targeting 2027 contract-manufacturer chip volumes roughly matching Nvidia's output, while Oracle secured ~$16B in Broadcom financing to purchase OpenAI's Jalapeno inference chips \u2014 which SemiAnalysis reports beats Nvidia and AMD on open-source model inference.",
+      "title": "Tech/AI names dominate 52-week high list; market concentration in semis and software",
+      "body": "51 stocks hit 52-week highs vs. 22 lows as of Dec 30, with Technology Services accounting for 29 highs vs. 2 lows. Cloudflare (NET) +109.6% YTD, Cisco (CSCO) +77.7% YTD, Palantir (PLTR) +17.1% YTD all printed new highs. RH led the lows at -71.2% YTD, underscoring extreme dispersion between AI/tech winners and consumer cyclicals.",
       "tickers": [
-        "NVDA",
+        "NET",
+        "CSCO",
+        "PLTR",
+        "RH"
+      ],
+      "source_item_ids": [
+        "gmail:1a2c778680b1630a"
+      ]
+    },
+    {
+      "title": "Hedgeye macro: S&P, Nasdaq, Russell all in bearish trends; valuations stretched",
+      "body": "Despite a recent low-volume rally, Hedgeye flags S&P 500, Nasdaq, and Russell 2000 as remaining in bearish trends. Shiller CAPE is ~38 vs. an 18 average; market cap to GDP exceeds 200% vs. an 88% average since 1970. Energy and semiconductors \u2014 the two sectors that drove S&P margin improvement in the past year \u2014 both face headwinds in 2027.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2c7b58a54081a0"
+      ]
+    },
+    {
+      "title": "US fiscal trajectory: 10-12 years of runway before EM-style crisis, JPM warns",
+      "body": "CBO raised its 2026 growth forecast to 2.6% (from 2.2%), crediting AI and data center investment for +70bps to GDP, but the structural deficit picture is worsening. The US deficit sits at ~6% of GDP; a primary adjustment of 1.5% of GDP is needed now, rising to 2.5-3% as rates stay high. JPM models debt-to-GDP reaching 124.4% by 2036 under a higher-rate scenario and advises a tactical tilt toward fixed income over equities over a 5-10 year horizon.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2c743c41785486"
+      ]
+    },
+    {
+      "title": "Dollar +5% YTD, 10Y headed toward 4.9% in 2027 \u2014 hawkish rate backdrop persists",
+      "body": "The US Dollar Index is in a bullish trend, straining liquidity heading into Q4. JPM forecasts the 10-year Treasury yield rising to 4.9% in 2027 (from current ~5.08% spot, with a 4.8% long-run estimate) driven by an energy price shock. Brent crude weakened despite Middle East escalation, with a crude build of +8.5 mmbbls per API and USD strength compounding pressure on oil-levered equities.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2c7576995e011b",
+        "gmail:1a2c743c41785486"
+      ]
+    },
+    {
+      "title": "MS derivatives: hedge thematic/factor risk over index in 2027; HF gross leverage near historic lows",
+      "body": "Morgan Stanley's derivatives desk notes HF gross leverage is in the 14th percentile \u2014 historically, January sees an average +8.5% increase when exiting below the 15th percentile, a potential tailwind for gross-up. Correlations are at historically low levels (sector-vs-sector below intra-sector for the first time), making custom thematic basket hedges more effective than index puts. Momentum drawdowns were twice as frequent as SPX selloffs in 2026.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2c72a4d35c81f4"
+      ]
+    },
+    {
+      "title": "JPM capex nowcaster: 4Q26 tracking at 9.0%, EM ex-China accelerating",
+      "body": "JPM's global capex nowcast for 4Q26 came in at 9.0%, down from 9.6% in 3Q26, with investment goods PMI stable at 53.8. Capital goods exports were revised up 3.95ppts week-over-week to 27.6%. EM ex-China capex accelerated to 17.3% (from 14.7% in 3Q), while DM capex slowed to 8.3% (from 12.1%).",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2c78082638a244"
+      ]
+    },
+    {
+      "title": "RBC 2027 tech outlook: AI margin gains captured by platform incumbents, not pure-play ad names",
+      "body": "RBC argues AI cost savings are unevenly distributed in 2027 \u2014 companies running proprietary agents (GOOGL, META, AMZN) are best positioned for multiple expansion, while pure-play ad platforms (PINS, SNAP, MTCH) face headwinds. Marketplaces with physical inventory or unique supply (CVNA, ABNB, DASH, UBER) gain from agentic commerce. Enterprise GenAI adoption is accelerating, favoring vendors with proprietary datasets and embedded workflows.",
+      "tickers": [
         "GOOGL",
         "META",
         "AMZN",
-        "ORCL",
-        "AVGO",
-        "MSFT"
+        "CVNA",
+        "DASH",
+        "UBER",
+        "ABNB",
+        "SNAP",
+        "PINS",
+        "RDDT"
       ],
       "source_item_ids": [
-        "gmail:1a2c6a7c5ce2ff8f",
-        "gmail:1a2c51b4844c7b83"
+        "gmail:1a2c7576995e011b"
       ]
     },
     {
-      "title": "Nvidia faces structural competitive shift: customers actively exploring Google TPUs, AMD; order cancellations rising",
-      "body": "Nvidia's customers, previously reluctant to discuss alternatives, are now actively evaluating Google TPUs and AMD chips; Meta agreed to lease most of its 2027 capacity for Google TPUs via Crux AI. Nvidia distributors report a pickup in order cancellations, with Congressional probes expected to last a year or more and leadership turmoil adding to headwinds. AI-driven software development is also reducing dependence on CUDA.",
+      "title": "Axiom (AXM) spinoff from FLEX enters S&P 500 Jan 4 \u2014 DC power/cooling play with 40%+ CAGR",
+      "body": "Axiom spins tax-free from Flextronics on a 1-for-1 basis and joins the S&P 500 before the Jan 4 open (replacing Aptiv), creating forced index buying. AXM's power segment is growing 40%+ CAGR with mid-20s EBITDA margins, backed by contracted revenue from Amazon and Google through 2030. When-issued AXMVV closed at ~$60.60; implied EV of ~$30B compares to a $37.5B Koch preferred conversion strike, and the name trades at a significant EV/EBIT discount to VRT, NVT, and ETN.",
       "tickers": [
-        "NVDA",
         "GOOGL",
-        "AMD",
+        "AMZN"
+      ],
+      "source_item_ids": [
+        "gmail:1a2c792e24207f11",
+        "gmail:1a2c74f4af930533"
+      ]
+    },
+    {
+      "title": "US chip export controls structurally advantage TSMC/ASEH; cyber/infra SW benefits from AI scaling budgets",
+      "body": "US export controls on advanced AI chips and packaging tech extend TSMC's competitive moat by constraining China's advanced-node and CoWoS capabilities. 2027 cybersecurity and infrastructure software budgets are seeing multi-year step-function increases driven by AI adoption and post-quantum cryptography concerns; NET, PANW, and DDOG are highlighted as AI-scaling scaffolding plays. AT&T ended its 4+ line discount on Dec 29, raising prices $5/line.",
+      "tickers": [
         "TSM",
-        "META"
-      ],
-      "source_item_ids": [
-        "gmail:1a2c474fb82ec97e"
-      ]
-    },
-    {
-      "title": "Cybersecurity sector: BUG ETF +107% YTD; Citi sees multi-year budget step-up driven by AI risk surface",
-      "body": "Citi forecasts cyber sector multiples remain near all-time highs in 2027 as AI adoption structurally expands enterprise risk surface and post-quantum cryptography (Q-Day) readiness creates new technical debt costs. Incumbent platforms leveraging scale/distribution to dominate M&A and exclude upstarts; enterprise cyber budgets expected to see multi-year step-function increases. Cybersecurity stocks broadly higher in pre-market (NET +2.9%).",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2c6fd98d34ce3e"
-      ]
-    },
-    {
-      "title": "IGV underperforms badly: SaaS index -1% YTD vs S&P +8%; Wolfe favors AI infra over horizontal SaaS in 2027",
-      "body": "Wolfe's 2027 outlook recommends owning 'generational disruptor' AI and infrastructure over security (already priced in) and favors vertical SaaS over horizontal SaaS. The Wolfe All-SaaS index trades at 5.8x FY+2 EV/Sales vs All-Security at 10.5x and All-Vertical at 6.2x. IGV has returned -1% YTD vs the S&P 500 +8%.",
-      "tickers": [
-        "CRM",
-        "ADBE"
-      ],
-      "source_item_ids": [
-        "gmail:1a2c6332782cc271"
-      ]
-    },
-    {
-      "title": "Bloomberg Commodity Index flashes negative momentum trifecta; technicals point to -25% decline",
-      "body": "The Bloomberg Commodity Spot Index is below its 12-month moving average, its 18-month rate-of-change has turned down, and monthly MACD is cresting \u2014 a trifecta that has occurred five times since 2000, with subsequent declines of -18.5% to -46%. Analyst target is 500, implying a -25% decline from current levels, even as US yields remain firm.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2c6ef2db9e7499"
-      ]
-    },
-    {
-      "title": "Gold down 35% from Quad1 ATH, signaling further cycle lows; oil down 27% from inflation peak",
-      "body": "Gold is down 35% from its all-time high \u2014 worse than the 2008 crash decline \u2014 with its inverse correlation to USD at -0.90 and signals pointing to lower cycle lows in the last 48 hours. Oil is down 27% from its inflation cycle peak, described as resuming a Quad4 crash pattern, though geopolitical risk (Houthi-Saudi conflict, Israeli military activity) is expected to maintain an elevated risk premium.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2c6e2631ef433e"
-      ]
-    },
-    {
-      "title": "Federal judge halts single-stock perpetuals trading; bearish for Coinbase, mixed for Robinhood",
-      "body": "A NY federal judge granted a preliminary injunction staying CFTC approval of single-stock perpetuals, requiring Coinbase, Kalshi, and Bitnomial to halt trading within seven days. The judge ruled CFTC likely exceeded its authority by classifying these as futures rather than SEC-regulated security-based swaps. Coinbase sees a roadblock to a nascent but strategic growth product; Robinhood doesn't offer perpetuals so faces a mixed impact.",
-      "tickers": [
-        "HOOD"
-      ],
-      "source_item_ids": [
-        "gmail:1a2c415bb37bfee0"
-      ]
-    },
-    {
-      "title": "Citi card data: Dec. week 4 retail rebounded sharply; Electronics +5.5%, Off-Price +5.9%; Apparel -13.8%",
-      "body": "Citi credit card data for Dec. week 4 (ended 12/26) showed total retail spending +1.4% YoY vs -2.8% the prior week; ex-food +2.2%. Best performers: Off-Price +5.9%, Electronics +5.5%, Cosmetics +4.4%. Largest declines: Athletic Footwear -23.2%, Apparel -13.8%, Sporting Goods -9.0%. Full Nov./Dec. combined holiday spending remains -2.2% YoY.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2c5f8aa06954c6"
-      ]
-    },
-    {
-      "title": "China extends EV purchase subsidies into 2027; gasoline vehicles excluded",
-      "body": "China is extending its auto trade-in subsidy program into 2027 and introducing a new direct purchase incentive of up to CNY13K (6% subsidy cap) for new EVs bought without a trade-in. New energy pickup trucks are newly eligible; gasoline vehicles are explicitly excluded from both programs going forward.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2c4e695a19846d"
-      ]
-    },
-    {
-      "title": "Global M&A hit $5T in 2026 with record 75 megadeals; financial services and asset management M&A at multi-decade highs",
-      "body": "Global M&A topped $5tn in 2026, with a record 75 megadeals of $10bn+ and Q4 alone seeing $1.2tn announced. Jefferies expects continued financial services sector M&A in 2027 driven by AI consolidation pressures, with asset management M&A at 30-year highs and CAD/JPY banking groups expected to be active internationally.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2c62c50c1cd33c"
-      ]
-    },
-    {
-      "title": "Brazil soybean crop weather risk rising; near-term grain prices skewed upside on potential supply losses",
-      "body": "Morgan Stanley cut its Brazil 2026/27 soybean forecast to 177Mt vs the USDA's 186Mt, citing dryness in Center-West/Northeast and flooding in the South during critical flowering and grain fill. Asian soybean rust cases jumped to 280 vs a 5-year average of 51, compounding risk. Near-term grain price risk is skewed to the upside on deteriorating weather and potential supply losses.",
-      "tickers": [],
-      "source_item_ids": [
-        "gmail:1a2c720eedc3ae8e"
-      ]
-    },
-    {
-      "title": "Data center cooling demand visible through 2Q29; $450M Munters order supports HVAC names",
-      "body": "Munters secured a $450M data center cooling order with deliveries running 1Q28\u20132Q29, providing visibility for CARR, TT, JCI, and VRT. The key debate in the sector is whether the backlog is sustainable and whether a shift to higher-coolant-temperature architectures could displace chillers.",
-      "tickers": [
-        "VRT"
-      ],
-      "source_item_ids": [
-        "gmail:1a2c6b7e585257ec"
-      ]
-    },
-    {
-      "title": "Piper macro view: market breadth and sentiment out of sync; favors cybersecurity, select energy, healthcare, staples",
-      "body": "Piper's morning note flags market breadth and sentiment as out of sync and recommends positioning in cybersecurity, select energy, healthcare, staples, and services. Prediction market volumes declined 2% WoW to ~$40.3B.",
-      "tickers": [
+        "NET",
+        "T",
+        "NVDA",
         "MU"
       ],
       "source_item_ids": [
-        "gmail:1a2c70f5637a5b03"
+        "gmail:1a2c72ebdee51065"
+      ]
+    },
+    {
+      "title": "Semis flows mixed: NVDA net bought, memory supply pressure from CXMT delisting",
+      "body": "RBC notes semis flows are mixed heading into year-end \u2014 NVDA remains a net buy while memory faces supply overhang after CXMT's delisting. Demand remains in semicaps, neocloud, and optical. AVGO is backing a $16B ORCL loan for OpenAI's Jalape\u00f1o chips; SK Hynix is investing $7B in ASML ultraviolet lithography to compete with Samsung.",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "MRVL",
+        "INTC",
+        "AVGO"
+      ],
+      "source_item_ids": [
+        "gmail:1a2c7576995e011b"
+      ]
+    },
+    {
+      "title": "Power/nuclear deals: NRG 1.2GW BYOG, Fermi 605MW hyperscaler sublease",
+      "body": "NRG announced a 1.2GW build-your-own-generation project with a hyperscaler and is in advanced discussions for an additional 2.4GW in Texas; it is also beginning a $1B accelerated share repurchase. Separately, Fermi announced a 605MW sublease with a hyperscaler and amended its ground lease with Texas Tech (expandable to ~1GW), though the deal is contingent on additional terms being agreed by March 31.",
+      "tickers": [
+        "CEG"
+      ],
+      "source_item_ids": [
+        "gmail:1a2c769ca9c44cdc"
+      ]
+    },
+    {
+      "title": "HFs net buying Industrials and covering Capital Goods shorts; net selling Energy despite outperformance",
+      "body": "MS prime reports HFs are net buyers of Industrials (net exposure at 77th percentile), with Capital Goods the most net-bought sub-sector and Defense at 12-month/5-year peak longs. Conversely, HFs remained net sellers of Energy despite sector outperformance, continuing to sell crude-levered equities and refiners while covering gas/gas infrastructure shorts.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2c769ca9c44cdc"
+      ]
+    },
+    {
+      "title": "JPM 2026 internet sentiment survey: ABNB biggest upside surprise; RDDT, APP, BKNG biggest misses",
+      "body": "JPM's annual buy-side internet survey reveals the S&P 500 returned +8% in 2026 (in-line with expectations), but the market-cap-weighted internet sector returned only +3% vs. 83% of investors expecting +5% or more. ABNB was the biggest surprise at +34% vs. 7% expected; RDDT fell -51% despite 43% of investors picking it as the best mid-cap. Online ad names broadly disappointed: GOOGL -7%, APP -26%, RDDT -51%.",
+      "tickers": [
+        "ABNB",
+        "DASH",
+        "UBER",
+        "BKNG",
+        "SNAP",
+        "RDDT",
+        "META",
+        "GOOGL",
+        "AMZN"
+      ],
+      "source_item_ids": [
+        "gmail:1a2c743d79e359d2"
+      ]
+    },
+    {
+      "title": "China extends NEV subsidies into 2027 with new direct-purchase tier; ICE subsidies fully removed",
+      "body": "China renewed its passenger vehicle trade-in subsidy for 2027 (NEV scrappage 12% of price, max 20k RMB; replacement 8%, max 15k RMB) and added a new direct-purchase tier at 6% with no trade-in requirement, expanding the eligible buyer pool. Critically, all ICE subsidies were fully removed \u2014 a more aggressive step than the market expected \u2014 which should accelerate NEV penetration from 72% in Nov-26 toward 80-90% in 2027. BYD, XPeng, and Leapmotor are analysts' preferred names given sub-200k RMB price positioning.",
+      "tickers": [],
+      "source_item_ids": [
+        "gmail:1a2c773958e77ab4"
+      ]
+    },
+    {
+      "title": "SNAP settles child safety lawsuit for ~$350M across 38 states",
+      "body": "Snap disclosed a settlement of up to $500M (currently ~$350M based on participating jurisdictions) with 38 state AGs, payable in 8 equal annual installments from Feb 2027 through Jan 2034. The settlement requires enhanced age assurance, default daily time limits for teens, automatic photo nudity blurring within 18 months, and 10 years of independent oversight \u2014 adding meaningful compliance cost and product constraints.",
+      "tickers": [
+        "SNAP"
+      ],
+      "source_item_ids": [
+        "gmail:1a2c7451dde3ffe7"
       ]
     }
   ]
